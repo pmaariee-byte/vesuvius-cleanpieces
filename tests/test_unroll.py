@@ -82,7 +82,14 @@ def test_too_little_memory_is_said_at_once(plan, monkeypatch, capsys):
 def test_another_system_is_told_at_once(plan, monkeypatch, capsys):
     go, calls, names, stop, d = plan; monkeypatch.setattr(unroll, 'LINUX', False)
     with pytest.raises(SystemExit) as e: go()
-    assert e.value.code == 2 and not calls and 'needs a Linux machine as root' in capsys.readouterr().out
+    assert e.value.code == 2 and not calls and 'this is not a Linux machine' in capsys.readouterr().out
+
+
+def test_names_and_files_are_looked_at_first(plan, capsys):
+    go, calls, names, stop, d = plan; assert [unroll.scroll_name(s) for s in ('PHerc1218', 'PHerc. 1218', '1218', 'pherc1218')] == ['PHerc1218'] * 4 and not set(unroll.TOO_LARGE) & set(unroll.SCROLLS)
+    for a, says in ((['PHerc. 0268'], 'needs 17.7 GB of memory'), (['PHerc1218', '--fit', str(d / 'no.npz')], 'no.npz is not there'), (['1447'], 'add --only pieces')):
+        with pytest.raises(SystemExit) as e: unroll.main([*a, '--out', str(d / 'out')])
+        assert e.value.code == 2 and not calls and says in capsys.readouterr().err
 
 
 def test_few_processors_are_only_a_warning(plan, monkeypatch, capsys):
@@ -119,8 +126,8 @@ def test_without_the_pieces_nothing_of_them_is_read(plan):
 
 
 def test_a_finished_fit_only_gets_the_last_step(plan):
-    go, calls, names, stop, d = plan; assert go('--fit', 'state.npz', '--pack', str(d / 'P.parquet')) == 0; assert [x for x in names() if x not in ('-', 'cut')] == ['last_step.py']; c = calls[-1]; assert c[2] == 'state.npz' and c[c.index('--pieces') + 1] == str(d / 'P.parquet') and '--score' in c
-    with pytest.raises(SystemExit): go('--fit', 'state.npz', '--only', 'none')
+    go, calls, names, stop, d = plan; f = str(d / 'state.npz'); open(f, 'wb').close(); assert go('--fit', f, '--pack', str(d / 'P.parquet')) == 0; assert [x for x in names() if x not in ('-', 'cut')] == ['last_step.py']; c = calls[-1]; assert c[2] == f and c[c.index('--pieces') + 1] == str(d / 'P.parquet') and '--score' in c
+    with pytest.raises(SystemExit): go('--fit', f, '--only', 'none')
 
 
 def test_a_scroll_without_public_strips_says_what_to_do():
