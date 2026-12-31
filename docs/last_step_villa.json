@@ -1,0 +1,128 @@
+{
+ "what": "The last step as a checkpoint of the organisers' fit holds it (fit/villa, refine_spiral_checkpoint.py), read like docs/last_step.json: share of the area of the public test sheets that lies on one winding, in %. The windings are those of fit/last_step.py: 0.03 voxels apart at the median and 0.35 at the 99th percentile (slices 9,500-10,500). A checkpoint holds one distance from each winding to the next, so between two windings the shift goes straight from one to the other; last_step.py applies it at every point, and that reads a little higher (after_by_last_step_py). Turned pieces: every piece half a turn round the centre line, so in a wrong place; null = not read in this way",
+ "ranges": "95 % of 4,000 draws of blocks of 1,500 voxels, sheet by sheet",
+ "mean_gain": 6.47,
+ "mean_gain_by_last_step_py": 7.36,
+ "fits": [
+  {
+   "scroll": "PHerc. 1218",
+   "slices": "9,500-10,500",
+   "fit_with": "strips",
+   "test_sheets": 89,
+   "before": 65.44,
+   "after": 72.47,
+   "gain": 7.03,
+   "gain_range": [
+    3.85,
+    9.37
+   ],
+   "after_with_turned_pieces": 66.19,
+   "after_by_last_step_py": 73.12
+  },
+  {
+   "scroll": "PHerc. 1218",
+   "slices": "14,500-15,500",
+   "fit_with": "strips",
+   "test_sheets": 111,
+   "before": 67.72,
+   "after": 73.41,
+   "gain": 5.68,
+   "gain_range": [
+    4.33,
+    6.94
+   ],
+   "after_with_turned_pieces": 68.23,
+   "after_by_last_step_py": 74.68
+  },
+  {
+   "scroll": "PHerc. 0826",
+   "slices": "10,500-11,500",
+   "fit_with": "strips",
+   "test_sheets": 108,
+   "before": 61.09,
+   "after": 67.61,
+   "gain": 6.51,
+   "gain_range": [
+    4.79,
+    9.14
+   ],
+   "after_with_turned_pieces": 59.94,
+   "after_by_last_step_py": 68.46
+  },
+  {
+   "scroll": "PHerc. 0826",
+   "slices": "11,500-12,500",
+   "fit_with": "strips",
+   "test_sheets": 133,
+   "before": 55.72,
+   "after": 63.82,
+   "gain": 8.11,
+   "gain_range": [
+    5.57,
+    9.93
+   ],
+   "after_with_turned_pieces": 56.72,
+   "after_by_last_step_py": 64.14
+  },
+  {
+   "scroll": "PHerc. 1218",
+   "slices": "9,500-10,500",
+   "fit_with": "strips and pieces",
+   "test_sheets": 89,
+   "before": 72.35,
+   "after": 79.46,
+   "gain": 7.11,
+   "gain_range": [
+    5.16,
+    8.63
+   ],
+   "after_with_turned_pieces": null,
+   "after_by_last_step_py": 80.53
+  },
+  {
+   "scroll": "PHerc. 1218",
+   "slices": "14,500-15,500",
+   "fit_with": "strips and pieces",
+   "test_sheets": 111,
+   "before": 69.15,
+   "after": 72.9,
+   "gain": 3.76,
+   "gain_range": [
+    1.79,
+    5.47
+   ],
+   "after_with_turned_pieces": 69.33,
+   "after_by_last_step_py": 74.72
+  },
+  {
+   "scroll": "PHerc. 0826",
+   "slices": "10,500-11,500",
+   "fit_with": "strips and pieces",
+   "test_sheets": 108,
+   "before": 61.49,
+   "after": 68.28,
+   "gain": 6.79,
+   "gain_range": [
+    5.6,
+    9.25
+   ],
+   "after_with_turned_pieces": 60.78,
+   "after_by_last_step_py": 69.06
+  },
+  {
+   "scroll": "PHerc. 0826",
+   "slices": "11,500-12,500",
+   "fit_with": "strips and pieces",
+   "test_sheets": 133,
+   "before": 59.63,
+   "after": 66.37,
+   "gain": 6.74,
+   "gain_range": [
+    4.72,
+    7.91
+   ],
+   "after_with_turned_pieces": 59.02,
+   "after_by_last_step_py": 66.77
+  }
+ ]
+}

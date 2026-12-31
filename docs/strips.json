@@ -1,0 +1,177 @@
+{
+ "steps": 10000,
+ "computed_on": "processors",
+ "points_asked": 3.0,
+ "windows_asked": 3,
+ "windows_reached": 2,
+ "pooled_together_minus_strips": 3.05,
+ "pooled_range": [
+  1.79,
+  4.57
+ ],
+ "strips": "AFV v2 strips, praveenperera, CC BY-NC 4.0, https://huggingface.co/datasets/praveenperera/afv-v2-strips",
+ "version": "f0b31fcc61e629fc40d4f44b81bafd27f34cb770, 26 November 2026",
+ "without_strips": [
+  "PHerc0009B",
+  "PHerc0139",
+  "PHerc0306B",
+  "PHerc0332",
+  "PHerc0343",
+  "PHerc0814",
+  "PHerc0841",
+  "PHerc1299",
+  "PHerc1447",
+  "PHerc1451",
+  "PHerc1667",
+  "PHercMAN5",
+  "PHercMANB",
+  "PHercParis3",
+  "PHercParis4"
+ ],
+ "windows": [
+  {
+   "scroll": "PHerc. 1218",
+   "slices": "9,500-10,500",
+   "turns": "CW",
+   "neither": 30.908,
+   "pieces": 59.908,
+   "strips": 65.439,
+   "together": 72.348,
+   "neither_range": [
+    14.0,
+    39.1
+   ],
+   "pieces_range": [
+    39.5,
+    66.9
+   ],
+   "strips_range": [
+    58.3,
+    68.6
+   ],
+   "together_range": [
+    62.9,
+    77.5
+   ],
+   "together_minus_strips": 6.909,
+   "together_minus_strips_range": [
+    4.6,
+    9.3
+   ],
+   "sheets": 89,
+   "blocks": 6,
+   "pieces_given": 4002,
+   "pieces_cm2": 170.6,
+   "strips_given": 33181,
+   "strips_cm2": 1180.5
+  },
+  {
+   "scroll": "PHerc. 1218",
+   "slices": "14,500-15,500",
+   "turns": "CW",
+   "neither": 28.592,
+   "pieces": 56.596,
+   "strips": 67.723,
+   "together": 69.15,
+   "neither_range": [
+    21.8,
+    33.8
+   ],
+   "pieces_range": [
+    45.3,
+    64.4
+   ],
+   "strips_range": [
+    61.3,
+    73.5
+   ],
+   "together_range": [
+    63.4,
+    74.1
+   ],
+   "together_minus_strips": 1.427,
+   "together_minus_strips_range": [
+    -0.2,
+    3.3
+   ],
+   "sheets": 111,
+   "blocks": 10,
+   "pieces_given": 3482,
+   "pieces_cm2": 147.3,
+   "strips_given": 29908,
+   "strips_cm2": 1047.0
+  },
+  {
+   "scroll": "PHerc. 0826",
+   "slices": "10,500-11,500",
+   "turns": "ACW",
+   "neither": 14.795,
+   "pieces": 39.096,
+   "strips": 61.093,
+   "together": 61.492,
+   "neither_range": [
+    7.4,
+    17.8
+   ],
+   "pieces_range": [
+    10.7,
+    49.4
+   ],
+   "strips_range": [
+    46.9,
+    64.6
+   ],
+   "together_range": [
+    47.2,
+    64.8
+   ],
+   "together_minus_strips": 0.399,
+   "together_minus_strips_range": [
+    -2.7,
+    5.4
+   ],
+   "sheets": 108,
+   "blocks": 6,
+   "pieces_given": 4874,
+   "pieces_cm2": 237.8,
+   "strips_given": 31092,
+   "strips_cm2": 1190.9
+  },
+  {
+   "scroll": "PHerc. 0826",
+   "slices": "11,500-12,500",
+   "turns": "ACW",
+   "neither": 15.651,
+   "pieces": 34.945,
+   "strips": 55.717,
+   "together": 59.627,
+   "neither_range": [
+    10.9,
+    22.3
+   ],
+   "pieces_range": [
+    23.8,
+    50.2
+   ],
+   "strips_range": [
+    48.6,
+    60.4
+   ],
+   "together_range": [
+    53.4,
+    64.0
+   ],
+   "together_minus_strips": 3.909,
+   "together_minus_strips_range": [
+    1.9,
+    6.1
+   ],
+   "sheets": 133,
+   "blocks": 10,
+   "pieces_given": 4536,
+   "pieces_cm2": 220.5,
+   "strips_given": 32208,
+   "strips_cm2": 1296.6
+  }
+ ]
+}

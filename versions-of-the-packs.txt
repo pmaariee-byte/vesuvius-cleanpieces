@@ -1,0 +1,4 @@
+# The versions the published packs were cut with. Python 3.12: pip install . -r versions-of-the-packs.txt
+numba==0.61.2
+numpy==2.1.3
+scipy==1.16.3

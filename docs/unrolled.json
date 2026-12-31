@@ -1,0 +1,277 @@
+{
+ "page": "https://www.kaggle.com/datasets/arathypm26/cleanpieces-unrolled",
+ "windows": [
+  {
+   "scroll": "PHerc. 0125",
+   "slices": "4,500-5,500",
+   "windings": 174,
+   "cm2": 1541,
+   "cut_percent": 9.9,
+   "megabytes": 31.8
+  },
+  {
+   "scroll": "PHerc. 0125",
+   "slices": "9,000-10,000",
+   "windings": 163,
+   "cm2": 1201,
+   "cut_percent": 17.4,
+   "megabytes": 25.1
+  },
+  {
+   "scroll": "PHerc. 0139",
+   "slices": "9,500-10,500",
+   "windings": 113,
+   "cm2": 935,
+   "cut_percent": 9.6,
+   "megabytes": 20.7
+  },
+  {
+   "scroll": "PHerc. 0211",
+   "slices": "4,500-5,500",
+   "windings": 145,
+   "cm2": 985,
+   "cut_percent": 8.4,
+   "megabytes": 22.5
+  },
+  {
+   "scroll": "PHerc. 0211",
+   "slices": "8,500-9,500",
+   "windings": 112,
+   "cm2": 755,
+   "cut_percent": 3.3,
+   "megabytes": 16.9
+  },
+  {
+   "scroll": "PHerc. 0257",
+   "slices": "10,500-11,500",
+   "windings": 133,
+   "cm2": 948,
+   "cut_percent": 9.8,
+   "megabytes": 21.1
+  },
+  {
+   "scroll": "PHerc. 0332",
+   "slices": "3,500-4,500",
+   "windings": 49,
+   "cm2": 231,
+   "cut_percent": 0.3,
+   "megabytes": 6.4
+  },
+  {
+   "scroll": "PHerc. 0358",
+   "slices": "3,500-4,500",
+   "windings": 191,
+   "cm2": 1708,
+   "cut_percent": 5.2,
+   "megabytes": 35.1
+  },
+  {
+   "scroll": "PHerc. 0800",
+   "slices": "11,000-12,500",
+   "windings": 151,
+   "cm2": 1858,
+   "cut_percent": 9.4,
+   "megabytes": 48.2
+  },
+  {
+   "scroll": "PHerc. 0813",
+   "slices": "10,500-11,500",
+   "windings": 164,
+   "cm2": 1346,
+   "cut_percent": 15.6,
+   "megabytes": 30.4
+  },
+  {
+   "scroll": "PHerc. 0813",
+   "slices": "4,500-5,500",
+   "windings": 190,
+   "cm2": 1763,
+   "cut_percent": 20.6,
+   "megabytes": 36.8
+  },
+  {
+   "scroll": "PHerc. 0813",
+   "slices": "6,000-7,000",
+   "windings": 176,
+   "cm2": 1312,
+   "cut_percent": 19.0,
+   "megabytes": 28.9
+  },
+  {
+   "scroll": "PHerc. 0826",
+   "slices": "11,500-12,500",
+   "windings": 101,
+   "cm2": 524,
+   "cut_percent": 23.0,
+   "megabytes": 13.3
+  },
+  {
+   "scroll": "PHerc. 0826",
+   "slices": "3,000-4,000",
+   "windings": 134,
+   "cm2": 923,
+   "cut_percent": 17.4,
+   "megabytes": 21.9
+  },
+  {
+   "scroll": "PHerc. 1203",
+   "slices": "12,000-13,000",
+   "windings": 115,
+   "cm2": 831,
+   "cut_percent": 1.1,
+   "megabytes": 18.7
+  },
+  {
+   "scroll": "PHerc. 1203",
+   "slices": "4,500-5,500",
+   "windings": 154,
+   "cm2": 1241,
+   "cut_percent": 5.8,
+   "megabytes": 26.5
+  },
+  {
+   "scroll": "PHerc. 1218",
+   "slices": "14,500-15,500",
+   "windings": 122,
+   "cm2": 584,
+   "cut_percent": 13.2,
+   "megabytes": 16.4
+  },
+  {
+   "scroll": "PHerc. 1218",
+   "slices": "6,000-7,000",
+   "windings": 144,
+   "cm2": 789,
+   "cut_percent": 12.5,
+   "megabytes": 21.2
+  },
+  {
+   "scroll": "PHerc. 1218",
+   "slices": "9,500-10,500",
+   "windings": 109,
+   "cm2": 577,
+   "cut_percent": 8.7,
+   "megabytes": 15.4
+  },
+  {
+   "scroll": "PHerc. 1447",
+   "slices": "5,000-7,000",
+   "windings": 106,
+   "cm2": 1256,
+   "cut_percent": 8.7,
+   "megabytes": 34.4
+  },
+  {
+   "scroll": "PHerc. 1447",
+   "slices": "5,500-6,500",
+   "windings": 104,
+   "cm2": 644,
+   "cut_percent": 4.7,
+   "megabytes": 16.9
+  },
+  {
+   "scroll": "PHerc. 1447",
+   "slices": "9,500-10,500",
+   "windings": 127,
+   "cm2": 815,
+   "cut_percent": 6.6,
+   "megabytes": 21.4
+  },
+  {
+   "scroll": "PHerc. 1545",
+   "slices": "10,000-11,000",
+   "windings": 133,
+   "cm2": 646,
+   "cut_percent": 11.5,
+   "megabytes": 15.5
+  },
+  {
+   "scroll": "PHerc. 1545",
+   "slices": "12,000-13,000",
+   "windings": 146,
+   "cm2": 861,
+   "cut_percent": 9.1,
+   "megabytes": 19.7
+  },
+  {
+   "scroll": "PHerc. 1545",
+   "slices": "8,500-9,500",
+   "windings": 137,
+   "cm2": 811,
+   "cut_percent": 11.0,
+   "megabytes": 18.7
+  },
+  {
+   "scroll": "PHerc. MANB",
+   "slices": "10,500-11,500",
+   "windings": 59,
+   "cm2": 269,
+   "cut_percent": 18.0,
+   "megabytes": 6.4
+  },
+  {
+   "scroll": "PHerc. MANB",
+   "slices": "2,000-3,000",
+   "windings": 65,
+   "cm2": 296,
+   "cut_percent": 7.9,
+   "megabytes": 7.7
+  },
+  {
+   "scroll": "PHerc. MANB",
+   "slices": "3,000-4,000",
+   "windings": 64,
+   "cm2": 294,
+   "cut_percent": 14.8,
+   "megabytes": 7.2
+  },
+  {
+   "scroll": "PHerc. MANB",
+   "slices": "4,000-5,000",
+   "windings": 58,
+   "cm2": 251,
+   "cut_percent": 8.8,
+   "megabytes": 6.4
+  },
+  {
+   "scroll": "PHerc. MANB",
+   "slices": "5,000-6,000",
+   "windings": 58,
+   "cm2": 299,
+   "cut_percent": 11.0,
+   "megabytes": 6.6
+  },
+  {
+   "scroll": "PHerc. MANB",
+   "slices": "6,000-7,000",
+   "windings": 59,
+   "cm2": 275,
+   "cut_percent": 5.8,
+   "megabytes": 6.6
+  },
+  {
+   "scroll": "PHerc. MANB",
+   "slices": "7,000-8,000",
+   "windings": 51,
+   "cm2": 256,
+   "cut_percent": 13.2,
+   "megabytes": 5.7
+  },
+  {
+   "scroll": "PHerc. MANB",
+   "slices": "8,500-9,500",
+   "windings": 59,
+   "cm2": 281,
+   "cut_percent": 15.0,
+   "megabytes": 6.4
+  },
+  {
+   "scroll": "PHerc. MANB",
+   "slices": "9,500-10,500",
+   "windings": 58,
+   "cm2": 296,
+   "cut_percent": 12.1,
+   "megabytes": 6.2
+  }
+ ]
+}

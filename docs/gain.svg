@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 679" width="860" height="679" role="img" aria-label="Hidden sheet area that the organisers' spiral fit lays on one winding, in %" font-family="system-ui,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="860" height="679" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#191919">Hidden sheet area that the organisers' spiral fit lays on one winding, in %</text>
+<circle cx="22" cy="54" r="5.5" fill="#8c8c8c"/><text x="34" y="58.5" font-size="13" fill="#191919">without the pieces</text>
+<circle cx="170" cy="54" r="5.5" fill="#257de0"/><text x="182" y="58.5" font-size="13" fill="#191919">with the pieces</text>
+<line x1="236.0" x2="236.0" y1="84" y2="617" stroke="#e4e4e4"/>
+<text x="236.0" y="635" font-size="12" text-anchor="middle" fill="#666666">0</text>
+<line x1="354.8" x2="354.8" y1="84" y2="617" stroke="#e4e4e4"/>
+<text x="354.8" y="635" font-size="12" text-anchor="middle" fill="#666666">20</text>
+<line x1="473.6" x2="473.6" y1="84" y2="617" stroke="#e4e4e4"/>
+<text x="473.6" y="635" font-size="12" text-anchor="middle" fill="#666666">40</text>
+<line x1="592.4" x2="592.4" y1="84" y2="617" stroke="#e4e4e4"/>
+<text x="592.4" y="635" font-size="12" text-anchor="middle" fill="#666666">60</text>
+<line x1="711.2" x2="711.2" y1="84" y2="617" stroke="#e4e4e4"/>
+<text x="711.2" y="635" font-size="12" text-anchor="middle" fill="#666666">80</text>
+<line x1="830.0" x2="830.0" y1="84" y2="617" stroke="#e4e4e4"/>
+<text x="830.0" y="635" font-size="12" text-anchor="middle" fill="#666666">100</text>
+<text x="16" y="107.0" font-size="13" font-weight="600" fill="#191919">PHerc. 0125</text>
+<g><title>PHerc. 0125, slices 4,500-5,500, 10,000 steps: 19.5 without, 48.9 with the pieces</title>
+<text x="222" y="107.0" font-size="12" text-anchor="end" fill="#666666">4,500-5,500</text>
+<line x1="351.6" x2="526.7" y1="102.5" y2="102.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="351.6" cy="102.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="526.7" cy="102.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="539.7" y="107.0" font-size="13" fill="#191919">48.9</text></g>
+<g><title>PHerc. 0125, slices 9,000-10,000, 10,000 steps: 19.6 without, 35.7 with the pieces</title>
+<text x="222" y="128.0" font-size="12" text-anchor="end" fill="#666666">9,000-10,000</text>
+<line x1="352.3" x2="447.8" y1="123.5" y2="123.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="352.3" cy="123.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="447.8" cy="123.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="460.8" y="128.0" font-size="13" fill="#191919">35.7</text></g>
+<text x="16" y="149.0" font-size="13" font-weight="600" fill="#191919">PHerc. 0191</text>
+<g><title>PHerc. 0191, slices 6,500-7,500, 10,000 steps: 20.2 without, 33.5 with the pieces</title>
+<text x="222" y="149.0" font-size="12" text-anchor="end" fill="#666666">6,500-7,500</text>
+<line x1="355.8" x2="434.9" y1="144.5" y2="144.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="355.8" cy="144.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="434.9" cy="144.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="447.9" y="149.0" font-size="13" fill="#191919">33.5</text></g>
+<text x="16" y="170.0" font-size="13" font-weight="600" fill="#191919">PHerc. 0211</text>
+<g><title>PHerc. 0211, slices 4,500-5,500, 10,000 steps: 15.8 without, 61.7 with the pieces</title>
+<text x="222" y="170.0" font-size="12" text-anchor="end" fill="#666666">4,500-5,500</text>
+<line x1="330.0" x2="602.6" y1="165.5" y2="165.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="330.0" cy="165.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="602.6" cy="165.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="615.6" y="170.0" font-size="13" fill="#191919">61.7</text></g>
+<g><title>PHerc. 0211, slices 8,500-9,500, 10,000 steps: 9.0 without, 57.1 with the pieces</title>
+<text x="222" y="191.0" font-size="12" text-anchor="end" fill="#666666">8,500-9,500</text>
+<line x1="289.7" x2="575.2" y1="186.5" y2="186.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="289.7" cy="186.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="575.2" cy="186.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="588.2" y="191.0" font-size="13" fill="#191919">57.1</text></g>
+<text x="16" y="212.0" font-size="13" font-weight="600" fill="#191919">PHerc. 0257</text>
+<g><title>PHerc. 0257, slices 10,500-11,500, 10,000 steps: 13.9 without, 43.3 with the pieces</title>
+<text x="222" y="212.0" font-size="12" text-anchor="end" fill="#666666">10,500-11,500</text>
+<line x1="318.7" x2="493.1" y1="207.5" y2="207.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="318.7" cy="207.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="493.1" cy="207.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="506.1" y="212.0" font-size="13" fill="#191919">43.3</text></g>
+<text x="16" y="233.0" font-size="13" font-weight="600" fill="#191919">PHerc. 0358</text>
+<g><title>PHerc. 0358, slices 3,500-4,500, 10,000 steps: 11.1 without, 48.7 with the pieces</title>
+<text x="222" y="233.0" font-size="12" text-anchor="end" fill="#666666">3,500-4,500</text>
+<line x1="302.2" x2="525.0" y1="228.5" y2="228.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="302.2" cy="228.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="525.0" cy="228.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="538.0" y="233.0" font-size="13" fill="#191919">48.7</text></g>
+<text x="16" y="254.0" font-size="13" font-weight="600" fill="#191919">PHerc. 0800</text>
+<g><title>PHerc. 0800, slices 11,000-12,500, 30,000 steps: 34.6 without, 70.6 with the pieces</title>
+<text x="222" y="254.0" font-size="12" text-anchor="end" fill="#666666">11,000-12,500</text>
+<line x1="441.8" x2="655.1" y1="249.5" y2="249.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="441.8" cy="249.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="655.1" cy="249.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="668.1" y="254.0" font-size="13" fill="#191919">70.6</text></g>
+<text x="16" y="275.0" font-size="13" font-weight="600" fill="#191919">PHerc. 0813</text>
+<g><title>PHerc. 0813, slices 4,500-5,500, 10,000 steps: 11.9 without, 46.2 with the pieces</title>
+<text x="222" y="275.0" font-size="12" text-anchor="end" fill="#666666">4,500-5,500</text>
+<line x1="306.8" x2="510.2" y1="270.5" y2="270.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="306.8" cy="270.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="510.2" cy="270.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="523.2" y="275.0" font-size="13" fill="#191919">46.2</text></g>
+<g><title>PHerc. 0813, slices 6,000-7,000, 10,000 steps: 7.2 without, 24.0 with the pieces</title>
+<text x="222" y="296.0" font-size="12" text-anchor="end" fill="#666666">6,000-7,000</text>
+<line x1="278.8" x2="378.8" y1="291.5" y2="291.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="278.8" cy="291.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="378.8" cy="291.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="391.8" y="296.0" font-size="13" fill="#191919">24.0</text></g>
+<g><title>PHerc. 0813, slices 10,500-11,500, 10,000 steps: 16.6 without, 45.1 with the pieces</title>
+<text x="222" y="317.0" font-size="12" text-anchor="end" fill="#666666">10,500-11,500</text>
+<line x1="334.8" x2="503.7" y1="312.5" y2="312.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="334.8" cy="312.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="503.7" cy="312.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="516.7" y="317.0" font-size="13" fill="#191919">45.1</text></g>
+<text x="16" y="338.0" font-size="13" font-weight="600" fill="#191919">PHerc. 0826</text>
+<g><title>PHerc. 0826, slices 3,000-4,000, 10,000 steps: 18.1 without, 52.0 with the pieces</title>
+<text x="222" y="338.0" font-size="12" text-anchor="end" fill="#666666">3,000-4,000</text>
+<line x1="343.4" x2="544.6" y1="333.5" y2="333.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="343.4" cy="333.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="544.6" cy="333.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="557.6" y="338.0" font-size="13" fill="#191919">52.0</text></g>
+<g><title>PHerc. 0826, slices 10,500-11,500, 10,000 steps: 14.1 without, 35.2 with the pieces</title>
+<text x="222" y="359.0" font-size="12" text-anchor="end" fill="#666666">10,500-11,500</text>
+<line x1="319.9" x2="445.1" y1="354.5" y2="354.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="319.9" cy="354.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="445.1" cy="354.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="458.1" y="359.0" font-size="13" fill="#191919">35.2</text></g>
+<g><title>PHerc. 0826, slices 11,500-12,500, 10,000 steps: 14.8 without, 31.8 with the pieces</title>
+<text x="222" y="380.0" font-size="12" text-anchor="end" fill="#666666">11,500-12,500</text>
+<line x1="323.8" x2="424.6" y1="375.5" y2="375.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="323.8" cy="375.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="424.6" cy="375.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="437.6" y="380.0" font-size="13" fill="#191919">31.8</text></g>
+<text x="16" y="401.0" font-size="13" font-weight="600" fill="#191919">PHerc. 1203</text>
+<g><title>PHerc. 1203, slices 4,500-5,500, 10,000 steps: 25.3 without, 51.3 with the pieces</title>
+<text x="222" y="401.0" font-size="12" text-anchor="end" fill="#666666">4,500-5,500</text>
+<line x1="386.3" x2="541.0" y1="396.5" y2="396.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="386.3" cy="396.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="541.0" cy="396.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="554.0" y="401.0" font-size="13" fill="#191919">51.3</text></g>
+<g><title>PHerc. 1203, slices 12,000-13,000, 10,000 steps: 13.6 without, 53.5 with the pieces</title>
+<text x="222" y="422.0" font-size="12" text-anchor="end" fill="#666666">12,000-13,000</text>
+<line x1="316.9" x2="554.0" y1="417.5" y2="417.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="316.9" cy="417.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="554.0" cy="417.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="567.0" y="422.0" font-size="13" fill="#191919">53.5</text></g>
+<text x="16" y="443.0" font-size="13" font-weight="600" fill="#191919">PHerc. 1218</text>
+<g><title>PHerc. 1218, slices 6,000-7,000, 10,000 steps: 7.4 without, 28.2 with the pieces</title>
+<text x="222" y="443.0" font-size="12" text-anchor="end" fill="#666666">6,000-7,000</text>
+<line x1="279.9" x2="403.4" y1="438.5" y2="438.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="279.9" cy="438.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="403.4" cy="438.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="416.4" y="443.0" font-size="13" fill="#191919">28.2</text></g>
+<g><title>PHerc. 1218, slices 9,500-10,500, 10,000 steps: 32.2 without, 61.6 with the pieces</title>
+<text x="222" y="464.0" font-size="12" text-anchor="end" fill="#666666">9,500-10,500</text>
+<line x1="427.1" x2="601.7" y1="459.5" y2="459.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="427.1" cy="459.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="601.7" cy="459.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="614.7" y="464.0" font-size="13" fill="#191919">61.6</text></g>
+<g><title>PHerc. 1218, slices 14,500-15,500, 10,000 steps: 28.5 without, 57.8 with the pieces</title>
+<text x="222" y="485.0" font-size="12" text-anchor="end" fill="#666666">14,500-15,500</text>
+<line x1="405.5" x2="579.1" y1="480.5" y2="480.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="405.5" cy="480.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="579.1" cy="480.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="592.1" y="485.0" font-size="13" fill="#191919">57.8</text></g>
+<text x="16" y="506.0" font-size="13" font-weight="600" fill="#191919">PHerc. 1447</text>
+<g><title>PHerc. 1447, slices 5,000-7,000, 10,000 steps: 19.3 without, 69.1 with the pieces</title>
+<text x="222" y="506.0" font-size="12" text-anchor="end" fill="#666666">5,000-7,000</text>
+<line x1="350.5" x2="646.3" y1="501.5" y2="501.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="350.5" cy="501.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="646.3" cy="501.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="659.3" y="506.0" font-size="13" fill="#191919">69.1</text></g>
+<g><title>PHerc. 1447, slices 5,500-6,500, 10,000 steps: 24.7 without, 65.9 with the pieces</title>
+<text x="222" y="527.0" font-size="12" text-anchor="end" fill="#666666">5,500-6,500</text>
+<line x1="382.7" x2="627.4" y1="522.5" y2="522.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="382.7" cy="522.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="627.4" cy="522.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="640.4" y="527.0" font-size="13" fill="#191919">65.9</text></g>
+<g><title>PHerc. 1447, slices 9,500-10,500, 10,000 steps: 29.1 without, 67.5 with the pieces</title>
+<text x="222" y="548.0" font-size="12" text-anchor="end" fill="#666666">9,500-10,500</text>
+<line x1="409.0" x2="637.2" y1="543.5" y2="543.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="409.0" cy="543.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="637.2" cy="543.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="650.2" y="548.0" font-size="13" fill="#191919">67.5</text></g>
+<text x="16" y="569.0" font-size="13" font-weight="600" fill="#191919">PHerc. 1545</text>
+<g><title>PHerc. 1545, slices 8,500-9,500, 10,000 steps: 22.6 without, 53.9 with the pieces</title>
+<text x="222" y="569.0" font-size="12" text-anchor="end" fill="#666666">8,500-9,500</text>
+<line x1="370.5" x2="556.2" y1="564.5" y2="564.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="370.5" cy="564.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="556.2" cy="564.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="569.2" y="569.0" font-size="13" fill="#191919">53.9</text></g>
+<g><title>PHerc. 1545, slices 10,000-11,000, 10,000 steps: 12.4 without, 27.7 with the pieces</title>
+<text x="222" y="590.0" font-size="12" text-anchor="end" fill="#666666">10,000-11,000</text>
+<line x1="309.8" x2="400.4" y1="585.5" y2="585.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="309.8" cy="585.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="400.4" cy="585.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="413.4" y="590.0" font-size="13" fill="#191919">27.7</text></g>
+<g><title>PHerc. 1545, slices 12,000-13,000, 10,000 steps: 13.7 without, 30.0 with the pieces</title>
+<text x="222" y="611.0" font-size="12" text-anchor="end" fill="#666666">12,000-13,000</text>
+<line x1="317.4" x2="413.9" y1="606.5" y2="606.5" stroke="#257de0" stroke-opacity=".35" stroke-width="4"/>
+<circle cx="317.4" cy="606.5" r="6.5" fill="#8c8c8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="413.9" cy="606.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="426.9" y="611.0" font-size="13" fill="#191919">30.0</text></g>
+<text x="16" y="663" font-size="12" fill="#666666">Same fit, same settings; only the pieces differ. 10,000 steps, PHerc. 0800 30,000. Public test sheets that I did not make.</text>
+</svg>

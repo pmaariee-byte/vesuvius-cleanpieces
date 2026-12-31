@@ -1,0 +1,288 @@
+[
+ {
+  "scroll": "PHerc. 0139",
+  "slices": "9,500-10,500",
+  "turns": "ACW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 28.24,
+  "without_range": [
+   17.8,
+   34.5
+  ],
+  "with": 68.64,
+  "with_range": [
+   50.6,
+   79.0
+  ],
+  "gain": 40.4,
+  "gain_range": [
+   29.1,
+   47.8
+  ],
+  "sheets": 191,
+  "cm2": 28.9,
+  "blocks": 9,
+  "test_sheets": "older"
+ },
+ {
+  "scroll": "PHerc. 0332",
+  "slices": "3,500-4,500",
+  "turns": "ACW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 46.01,
+  "without_range": [
+   17.8,
+   54.6
+  ],
+  "with": 90.31,
+  "with_range": [
+   69.5,
+   95.8
+  ],
+  "gain": 44.3,
+  "gain_range": [
+   37.2,
+   56.7
+  ],
+  "sheets": 51,
+  "cm2": 3.7,
+  "blocks": 6,
+  "test_sheets": "larger"
+ },
+ {
+  "scroll": "PHerc. MANB",
+  "slices": "2,000-3,000",
+  "turns": "CW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 25.77,
+  "without_range": [
+   13.0,
+   35.9
+  ],
+  "with": 47.9,
+  "with_range": [
+   34.5,
+   57.0
+  ],
+  "gain": 22.13,
+  "gain_range": [
+   17.7,
+   29.0
+  ],
+  "sheets": 342,
+  "cm2": 28.0,
+  "blocks": 13,
+  "test_sheets": "larger"
+ },
+ {
+  "scroll": "PHerc. MANB",
+  "slices": "3,000-4,000",
+  "turns": "CW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 35.89,
+  "without_range": [
+   24.5,
+   43.9
+  ],
+  "with": 59.03,
+  "with_range": [
+   33.1,
+   69.0
+  ],
+  "gain": 23.14,
+  "gain_range": [
+   0.5,
+   32.1
+  ],
+  "sheets": 417,
+  "cm2": 38.2,
+  "blocks": 13,
+  "test_sheets": "larger"
+ },
+ {
+  "scroll": "PHerc. MANB",
+  "slices": "4,000-5,000",
+  "turns": "CW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 24.22,
+  "without_range": [
+   10.4,
+   32.8
+  ],
+  "with": 53.6,
+  "with_range": [
+   41.1,
+   63.8
+  ],
+  "gain": 29.38,
+  "gain_range": [
+   24.8,
+   35.6
+  ],
+  "sheets": 393,
+  "cm2": 35.0,
+  "blocks": 17,
+  "test_sheets": "larger"
+ },
+ {
+  "scroll": "PHerc. MANB",
+  "slices": "5,000-6,000",
+  "turns": "CW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 37.15,
+  "without_range": [
+   27.1,
+   43.3
+  ],
+  "with": 64.37,
+  "with_range": [
+   50.7,
+   71.6
+  ],
+  "gain": 27.22,
+  "gain_range": [
+   21.0,
+   34.2
+  ],
+  "sheets": 546,
+  "cm2": 48.4,
+  "blocks": 17,
+  "test_sheets": "larger"
+ },
+ {
+  "scroll": "PHerc. MANB",
+  "slices": "6,000-7,000",
+  "turns": "CW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 27.68,
+  "without_range": [
+   10.2,
+   36.2
+  ],
+  "with": 60.48,
+  "with_range": [
+   39.8,
+   71.6
+  ],
+  "gain": 32.8,
+  "gain_range": [
+   25.9,
+   42.9
+  ],
+  "sheets": 441,
+  "cm2": 38.9,
+  "blocks": 15,
+  "test_sheets": "larger"
+ },
+ {
+  "scroll": "PHerc. MANB",
+  "slices": "7,000-8,000",
+  "turns": "CW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 30.7,
+  "without_range": [
+   19.5,
+   37.4
+  ],
+  "with": 58.47,
+  "with_range": [
+   45.6,
+   66.4
+  ],
+  "gain": 27.77,
+  "gain_range": [
+   24.4,
+   30.3
+  ],
+  "sheets": 529,
+  "cm2": 50.9,
+  "blocks": 17,
+  "test_sheets": "larger"
+ },
+ {
+  "scroll": "PHerc. MANB",
+  "slices": "8,500-9,500",
+  "turns": "CW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 29.1,
+  "without_range": [
+   16.2,
+   37.5
+  ],
+  "with": 57.13,
+  "with_range": [
+   40.0,
+   68.2
+  ],
+  "gain": 28.03,
+  "gain_range": [
+   22.6,
+   31.5
+  ],
+  "sheets": 533,
+  "cm2": 45.4,
+  "blocks": 16,
+  "test_sheets": "larger"
+ },
+ {
+  "scroll": "PHerc. MANB",
+  "slices": "9,500-10,500",
+  "turns": "CW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 30.59,
+  "without_range": [
+   19.7,
+   38.6
+  ],
+  "with": 62.12,
+  "with_range": [
+   46.3,
+   72.1
+  ],
+  "gain": 31.53,
+  "gain_range": [
+   24.5,
+   37.7
+  ],
+  "sheets": 494,
+  "cm2": 44.9,
+  "blocks": 13,
+  "test_sheets": "larger"
+ },
+ {
+  "scroll": "PHerc. MANB",
+  "slices": "10,500-11,500",
+  "turns": "CW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 26.79,
+  "without_range": [
+   17.7,
+   34.2
+  ],
+  "with": 48.45,
+  "with_range": [
+   34.5,
+   57.2
+  ],
+  "gain": 21.66,
+  "gain_range": [
+   12.4,
+   25.2
+  ],
+  "sheets": 406,
+  "cm2": 38.4,
+  "blocks": 14,
+  "test_sheets": "larger"
+ }
+]

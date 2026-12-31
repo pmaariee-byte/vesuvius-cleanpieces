@@ -1,0 +1,171 @@
+{
+ "PHerc0125": {
+  "volume": "20250821151825",
+  "um": 9.362,
+  "shape": [
+   20840,
+   8387,
+   8387
+  ],
+  "sense": null,
+  "normals": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/representations/predictions/lasagna/20250821151825-lasagna-20260419180421/PHerc0125.lasagna.json",
+  "centre_line": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/representations/umbilicus/20250821151825-umbilicus-20260808111524.json",
+  "scan": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/volumes/20250821151825-9.362um-1.2m-113keV-masked.zarr"
+ },
+ "PHerc0191": {
+  "volume": "20250821151635",
+  "um": 9.362,
+  "shape": [
+   18977,
+   8387,
+   8387
+  ],
+  "sense": "CW",
+  "normals": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0191/representations/predictions/lasagna/20250821151635-lasagna-20260419180421/PHerc0191.lasagna.json",
+  "centre_line": "https://raw.githubusercontent.com/AlexeyDrobkovStrikesBack/herculaneum-umbilici/de7642ac9b38266e95192489e22fb13b7e2d13b6/PHerc0191_umbilicus.json",
+  "scan": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0191/volumes/20250821151635-9.362um-1.2m-113keV-masked.zarr"
+ },
+ "PHerc0211": {
+  "volume": "20250821151803",
+  "um": 9.362,
+  "shape": [
+   19416,
+   7948,
+   7948
+  ],
+  "sense": "ACW",
+  "normals": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0211/representations/predictions/lasagna/20250821151803-lasagna-20260419180421/PHerc0211.lasagna.json",
+  "centre_line": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0211/representations/umbilicus/20250821151803-umbilicus-20260808112626.json",
+  "scan": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr"
+ },
+ "PHerc0257": {
+  "volume": "20250821151750",
+  "um": 9.362,
+  "shape": [
+   18872,
+   8388,
+   8388
+  ],
+  "sense": "CW",
+  "normals": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0257/representations/predictions/lasagna/20250821151750-lasagna-20260419180421/PHerc0257.lasagna.json",
+  "centre_line": "https://raw.githubusercontent.com/AlexeyDrobkovStrikesBack/herculaneum-umbilici/de7642ac9b38266e95192489e22fb13b7e2d13b6/PHerc0257_umbilicus.json",
+  "scan": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0257/volumes/20250821151750-9.362um-1.2m-113keV-masked.zarr"
+ },
+ "PHerc0268": {
+  "volume": "20251110183117",
+  "um": 8.64,
+  "shape": [
+   14833,
+   12145,
+   12145
+  ],
+  "sense": "CW",
+  "normals": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0268/representations/predictions/lasagna/20251110183117-lasagna-20260419180421/PHerc0268.lasagna.json",
+  "centre_line": "https://raw.githubusercontent.com/AlexeyDrobkovStrikesBack/herculaneum-umbilici/de7642ac9b38266e95192489e22fb13b7e2d13b6/PHerc0268_umbilicus.json",
+  "scan": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0268/volumes/20251110183117-8.640um-1.2m-116keV-masked.zarr"
+ },
+ "PHerc0358": {
+  "volume": "20250821151737",
+  "um": 9.362,
+  "shape": [
+   14744,
+   7783,
+   7783
+  ],
+  "sense": "ACW",
+  "normals": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/representations/predictions/lasagna/20250821151737-lasagna-20260419180421/PHerc0358.lasagna.json",
+  "centre_line": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/representations/umbilicus/20250821151737-umbilicus-20260922235631.json",
+  "scan": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/volumes/20250821151737-9.362um-1.2m-113keV-masked.zarr"
+ },
+ "PHerc0800": {
+  "volume": "20250521135224",
+  "um": 8.64,
+  "shape": [
+   24298,
+   9867,
+   9867
+  ],
+  "sense": "CW",
+  "normals": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0800/representations/predictions/lasagna/20250521135224-lasagna-20260419180421/PHerc0800.lasagna.json",
+  "centre_line": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0800/representations/umbilicus/20250521135224-umbilicus-20260924033751.json",
+  "scan": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr"
+ },
+ "PHerc0813": {
+  "volume": "20250821151723",
+  "um": 9.362,
+  "shape": [
+   16993,
+   7947,
+   7947
+  ],
+  "sense": "CW",
+  "normals": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0813/representations/predictions/lasagna/20250821151723-lasagna-20260419180421/PHerc0813.lasagna.json",
+  "centre_line": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0813/representations/umbilicus/20250821151723-umbilicus-20260924033203.json",
+  "scan": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0813/volumes/20250821151723-9.362um-1.2m-113keV-masked.zarr"
+ },
+ "PHerc0826": {
+  "volume": "20250821151701",
+  "um": 9.362,
+  "shape": [
+   16920,
+   8169,
+   8169
+  ],
+  "sense": "ACW",
+  "normals": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0826/representations/predictions/lasagna/20250821151701-lasagna-20260419180421/PHerc0826.lasagna.json",
+  "centre_line": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0826/representations/umbilicus/20250821151701-umbilicus-20260808113303.json",
+  "scan": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0826/volumes/20250821151701-9.362um-1.2m-113keV-masked.zarr"
+ },
+ "PHerc1203": {
+  "volume": "20250820131727",
+  "um": 9.362,
+  "shape": [
+   18977,
+   6844,
+   6844
+  ],
+  "sense": null,
+  "normals": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1203/representations/predictions/lasagna/20250820131727-lasagna-20260419180421/PHerc1203.lasagna.json",
+  "centre_line": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1203/representations/umbilicus/20250820131727-umbilicus-20260924035533.json",
+  "scan": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1203/volumes/20250820131727-9.362um-1.2m-113keV-masked.zarr"
+ },
+ "PHerc1218": {
+  "volume": "20250521120456",
+  "um": 8.64,
+  "shape": [
+   23247,
+   7593,
+   7593
+  ],
+  "sense": "CW",
+  "normals": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1218/representations/predictions/lasagna/20250521120456-lasagna-20260419180421/PHerc1218.lasagna.json",
+  "centre_line": "https://raw.githubusercontent.com/AlexeyDrobkovStrikesBack/herculaneum-umbilici/de7642ac9b38266e95192489e22fb13b7e2d13b6/PHerc1218_umbilicus.json",
+  "scan": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1218/volumes/20250521120456-8.640um-1.2m-116keV-masked.zarr"
+ },
+ "PHerc1447": {
+  "volume": "20250521151220",
+  "um": 8.64,
+  "shape": [
+   24297,
+   8343,
+   8343
+  ],
+  "sense": "ACW",
+  "normals": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/representations/predictions/lasagna/20250521151220-lasagna-20260419180421/PHerc1447.lasagna.json",
+  "centre_line": "https://raw.githubusercontent.com/AlexeyDrobkovStrikesBack/herculaneum-umbilici/de7642ac9b38266e95192489e22fb13b7e2d13b6/PHerc1447_umbilicus.json",
+  "scan": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr"
+ },
+ "PHerc1545": {
+  "volume": "20250821151648",
+  "um": 9.362,
+  "shape": [
+   20961,
+   7506,
+   7506
+  ],
+  "sense": "ACW",
+  "normals": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1545/representations/predictions/lasagna/20250821151648-lasagna-20260419180421/PHerc1545.lasagna.json",
+  "centre_line": "https://raw.githubusercontent.com/AlexeyDrobkovStrikesBack/herculaneum-umbilici/de7642ac9b38266e95192489e22fb13b7e2d13b6/PHerc1545_umbilicus.json",
+  "scan": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1545/volumes/20250821151648-9.362um-1.2m-113keV-masked.zarr"
+ }
+}

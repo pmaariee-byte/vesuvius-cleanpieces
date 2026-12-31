@@ -1,0 +1,16 @@
+[
+{"scroll": "PHerc. 0125", "slices": "4,500-5,500", "turns": "CW", "first": [19.463, 48.946], "again": [19.301, 47.706], "gain": 28.41, "gain_range": [22.5, 35.3]},
+{"scroll": "PHerc. 0191", "slices": "6,500-7,500", "turns": "CW", "first": [20.16, 33.48], "again": [19.475, 34.85], "gain": 15.38, "gain_range": [14.1, 16.9]},
+{"scroll": "PHerc. 0211", "slices": "4,500-5,500", "turns": "ACW", "first": [15.83, 61.72], "again": [14.954, 64.821], "gain": 49.87, "gain_range": [28.3, 52.5]},
+{"scroll": "PHerc. 0257", "slices": "10,500-11,500", "turns": "CW", "first": [13.93, 43.28], "again": [13.67, 40.98], "gain": 27.31, "gain_range": [12.1, 33.4]},
+{"scroll": "PHerc. 0358", "slices": "3,500-4,500", "turns": "ACW", "first": [11.14, 48.655], "again": [10.032, 47.425], "gain": 37.39, "gain_range": [35.8, 43.0]},
+{"scroll": "PHerc. 0813", "slices": "10,500-11,500", "turns": "ACW, not the catalogue's", "first": [17.9, 42.1], "again": [16.3, 43.9], "gain": 27.6, "gain_range": [18.5, 34.4]},
+{"scroll": "PHerc. 0826", "slices": "10,500-11,500", "turns": "ACW", "first": [14.12, 35.21], "again": [14.779, 36.405], "gain": 21.63, "gain_range": [6.0, 27.6], "first_on": "graphics card", "again_on": "processors"},
+{"scroll": "PHerc. 0826", "slices": "11,500-12,500", "turns": "ACW", "first": [14.78, 31.75], "again": [14.84, 33.18], "gain": 18.34, "gain_range": [9.7, 30.9]},
+{"scroll": "PHerc. 0826", "slices": "11,500-12,500", "turns": "CW, not the catalogue's", "first": [15.91, 30.02], "again": [14.45, 33.15], "gain": 18.7, "gain_range": [11.4, 28.3]},
+{"scroll": "PHerc. 1203", "slices": "12,000-13,000", "turns": "ACW, not the table's", "first": [12.7, 57.2], "again": [12.3, 52.4], "gain": 40.1, "gain_range": [31.1, 45.3]},
+{"scroll": "PHerc. 1218", "slices": "9,500-10,500", "turns": "CW", "first": [32.17, 61.56], "again": [31.7, 60.13], "gain": 28.43, "gain_range": [20.6, 33.6]},
+{"scroll": "PHerc. 1218", "slices": "14,500-15,500", "turns": "CW", "first": [28.53, 57.76], "again": [29.823, 57.172], "gain": 27.35, "gain_range": [23.3, 31.7], "first_on": "graphics card", "again_on": "processors"},
+{"scroll": "PHerc. 1447", "slices": "5,500-6,500", "turns": "ACW", "first": [24.73, 65.88], "again": [26.69, 66.98], "gain": 40.29, "gain_range": [35.5, 51.7]},
+{"scroll": "PHerc. 1545", "slices": "10,000-11,000", "turns": "ACW", "first": [12.4, 27.7], "again": [11.8, 29.9], "gain": 18.1, "gain_range": [13.4, 21.9]}
+]

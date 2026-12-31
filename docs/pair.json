@@ -1,0 +1,209 @@
+{
+ "scroll": "PHerc. 1447",
+ "slices": "5,000-7,000",
+ "winding_with": 62,
+ "winding_without": 61,
+ "apart_at_the_middle_voxels": 3.7,
+ "without": [
+  {
+   "share": 29.2,
+   "right": false,
+   "cm2_on_this_surface": 0.041,
+   "cm2": 0.154
+  },
+  {
+   "share": 15.9,
+   "right": false,
+   "cm2_on_this_surface": 0.029,
+   "cm2": 0.153
+  },
+  {
+   "share": 18.7,
+   "right": false,
+   "cm2_on_this_surface": 0.028,
+   "cm2": 0.135
+  },
+  {
+   "share": 15.1,
+   "right": false,
+   "cm2_on_this_surface": 0.022,
+   "cm2": 0.135
+  },
+  {
+   "share": 47.8,
+   "right": false,
+   "cm2_on_this_surface": 0.088,
+   "cm2": 0.131
+  },
+  {
+   "share": 48.3,
+   "right": false,
+   "cm2_on_this_surface": 0.023,
+   "cm2": 0.126
+  },
+  {
+   "share": 19.1,
+   "right": false,
+   "cm2_on_this_surface": 0.029,
+   "cm2": 0.123
+  },
+  {
+   "share": 27.5,
+   "right": false,
+   "cm2_on_this_surface": 0.03,
+   "cm2": 0.182
+  },
+  {
+   "share": 16.4,
+   "right": false,
+   "cm2_on_this_surface": 0.03,
+   "cm2": 0.121
+  },
+  {
+   "share": 11.2,
+   "right": false,
+   "cm2_on_this_surface": 0.025,
+   "cm2": 0.128
+  },
+  {
+   "share": 10.1,
+   "right": false,
+   "cm2_on_this_surface": 0.031,
+   "cm2": 0.194
+  },
+  {
+   "share": 10.2,
+   "right": false,
+   "cm2_on_this_surface": 0.035,
+   "cm2": 0.194
+  },
+  {
+   "share": 10.1,
+   "right": false,
+   "cm2_on_this_surface": 0.032,
+   "cm2": 0.194
+  },
+  {
+   "share": 11.6,
+   "right": false,
+   "cm2_on_this_surface": 0.02,
+   "cm2": 0.133
+  },
+  {
+   "share": 8.2,
+   "right": false,
+   "cm2_on_this_surface": 0.037,
+   "cm2": 0.182
+  },
+  {
+   "share": 12.1,
+   "right": false,
+   "cm2_on_this_surface": 0.032,
+   "cm2": 0.194
+  },
+  {
+   "share": 9.5,
+   "right": false,
+   "cm2_on_this_surface": 0.03,
+   "cm2": 0.194
+  },
+  {
+   "share": 9.0,
+   "right": false,
+   "cm2_on_this_surface": 0.031,
+   "cm2": 0.143
+  },
+  {
+   "share": 13.2,
+   "right": false,
+   "cm2_on_this_surface": 0.02,
+   "cm2": 0.188
+  },
+  {
+   "share": 16.2,
+   "right": false,
+   "cm2_on_this_surface": 0.03,
+   "cm2": 0.123
+  }
+ ],
+ "with": [
+  {
+   "share": 96.0,
+   "right": true,
+   "cm2_on_this_surface": 0.155,
+   "cm2": 0.182
+  },
+  {
+   "share": 88.3,
+   "right": true,
+   "cm2_on_this_surface": 0.163,
+   "cm2": 0.17
+  },
+  {
+   "share": 94.7,
+   "right": true,
+   "cm2_on_this_surface": 0.154,
+   "cm2": 0.159
+  },
+  {
+   "share": 100.0,
+   "right": true,
+   "cm2_on_this_surface": 0.082,
+   "cm2": 0.103
+  },
+  {
+   "share": 59.6,
+   "right": true,
+   "cm2_on_this_surface": 0.022,
+   "cm2": 0.128
+  },
+  {
+   "share": 56.7,
+   "right": true,
+   "cm2_on_this_surface": 0.044,
+   "cm2": 0.182
+  },
+  {
+   "share": 55.9,
+   "right": true,
+   "cm2_on_this_surface": 0.021,
+   "cm2": 0.194
+  },
+  {
+   "share": 63.9,
+   "right": true,
+   "cm2_on_this_surface": 0.026,
+   "cm2": 0.143
+  },
+  {
+   "share": 71.4,
+   "right": true,
+   "cm2_on_this_surface": 0.034,
+   "cm2": 0.194
+  },
+  {
+   "share": 62.8,
+   "right": true,
+   "cm2_on_this_surface": 0.05,
+   "cm2": 0.188
+  },
+  {
+   "share": 62.5,
+   "right": true,
+   "cm2_on_this_surface": 0.048,
+   "cm2": 0.176
+  },
+  {
+   "share": 15.3,
+   "right": false,
+   "cm2_on_this_surface": 0.023,
+   "cm2": 0.123
+  },
+  {
+   "share": 66.6,
+   "right": true,
+   "cm2_on_this_surface": 0.077,
+   "cm2": 0.123
+  }
+ ]
+}

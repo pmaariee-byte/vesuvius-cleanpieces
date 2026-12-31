@@ -1,0 +1,27 @@
+{
+ "scroll": "PHerc. 1447",
+ "slices": "5,000-7,000",
+ "slice": 6000,
+ "crop_mm": 8,
+ "crop_voxels": 926,
+ "rule": "slice, size and place were fixed before anything was drawn: where most test sheets cross the slice (count only)",
+ "followed": "one single winding lies within 6 voxels of at least half of the sheet's line in the crop; it does not say that the winding's number is right",
+ "places": [
+  {
+   "picture": "cross_1447.jpg",
+   "corner_x": 2550,
+   "corner_y": 3200,
+   "test_sheets": 36,
+   "without": {
+    "windings_in_the_crop": 79,
+    "sheets_followed": 10,
+    "windings_crossing_a_sheet": 47
+   },
+   "with": {
+    "windings_in_the_crop": 77,
+    "sheets_followed": 36,
+    "windings_crossing_a_sheet": 35
+   }
+  }
+ ]
+}

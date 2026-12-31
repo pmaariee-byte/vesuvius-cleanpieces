@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these pieces, please credit: Arathy P M, cleanpieces (2026)."
+title: "cleanpieces: clean single-sheet pieces of papyrus from Herculaneum scans"
+type: software
+authors:
+  - name: "Arathy P M"
+license: MIT
+preferred-citation:
+  type: data
+  title: "cleanpieces: clean single-sheet pieces of papyrus from 35 Herculaneum scans"
+  authors:
+    - name: "Arathy P M"
+  year: 2026
+  license: CC-BY-NC-4.0

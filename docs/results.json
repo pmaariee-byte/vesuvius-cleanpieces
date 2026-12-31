@@ -1,0 +1,4 @@
+[
+  {"scroll": "PHercParis4", "test": "z 9,900 to 10,900; 30,000 steps, one random start", "measure": "hidden points right, mean of the three kinds", "without": 28.2, "with": 53.7, "gain": "+25.6 (20.5 to 30.3)", "checked": 58.6},
+  {"scroll": "PHercParis4", "test": "z 8,000 to 9,000; 30,000 steps, one random start", "measure": "hidden points right, mean of the three kinds", "without": 40.6, "with": 56.7, "gain": "+16.1 (11.9 to 20.5)", "checked": null}
+]

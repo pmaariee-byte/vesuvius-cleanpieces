@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cleanpieces</title>
+<style>
+body{font:16px/1.55 system-ui,sans-serif;max-width:60rem;margin:2rem auto;padding:0 1rem;color:#1a1a1a;background:#fff}
+h1,h2{line-height:1.25} table{border-collapse:collapse;width:100%;font-size:.92rem;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.3rem .55rem;text-align:left} th{background:#f2f2f2}
+pre{background:#f4f4f4;padding:.8rem;overflow-x:auto} img{max-width:100%} .note{color:#555} .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem;align-items:end;font-size:.88rem} .grid p{margin:.3rem 0 0} td code span{white-space:nowrap}
+</style>
+<h1>cleanpieces</h1>
+{top}
+
+<h2>Use it</h2>
+<p>Python 3.10 or newer. Get the pieces of a scroll (no account):</p>
+<pre>python packs/get.py PHerc1218</pre>
+<p>Move a fit that you already have onto them, without a graphics card (what must be installed for it stands in the README):</p>
+<pre>{move}</pre>
+<p>Unroll 1,000 slices with one command: the pieces and publicly available fibre strips, the organisers' fit, then the last step. It needs a Linux machine with four processors and no graphics card, and takes 7 to 15 hours, on slow processors up to 28:</p>
+<pre>python fit/unroll.py PHerc1218 --z 9500</pre>
+<p>Run a new fit without and with the pieces, on two T4 cards in 35 minutes:</p>
+<pre>python fit/fit_scroll.py PHerc1218 pieces/PHerc1218.parquet</pre>
+<p>Cut pieces yourself, here one block streamed from the open bucket (patches, <code>same_windings.json</code>, a table and a picture; <code>--box z0:z1,y0:y1,x0:x1</code> chooses another place):</p>
+<pre>pip install .
+cleanpieces PHerc0125</pre>
+{files}
+
+{strips}
+
+{prize}
+
+<h2>How the pieces are made</h2>
+<p>In the published surface prediction neighbouring sheets of a Herculaneum scroll often hang together. <code>cleanpieces</code> cuts them apart once plainly
+and eight more times with shaken input, keeps what all eight shaken cuts agree on, and hands the pieces to the organisers' spiral fit as tifxyz patches,
+with a note of which patches lie on one winding.</p>
+{six}
+<h3>What it looks like</h3>
+<p><img src="example.jpg" alt="one slice: the published prediction and the kept pieces"></p>
+<p class="note">One block of PHerc. 0125: the published prediction on the left, the kept pieces on the right. Scan and prediction: Vesuvius Challenge (Angelotti et al.), CC BY-NC 4.0; colours and lines added.</p>
+
+<h3>Four places by lot</h3>
+<p>Four places drawn by lot, not picked: four of the seven prize scrolls that the table held then and one place in each, by a fixed random seed. Left the published prediction, one colour per region that hangs together; right the pieces, one colour per joined piece. Where the prediction runs together (0813: the largest region holds 89 % of it, 1545: 99.5 %) few pieces are kept; where it is clear (1447) most sheets get one.</p>
+<p><img src="section_0813.jpg" alt="PHerc. 0813: the published prediction and the pieces at a place drawn by lot"></p>
+<p><img src="section_0826.jpg" alt="PHerc. 0826: the published prediction and the pieces at a place drawn by lot"></p>
+<p><img src="section_1447.jpg" alt="PHerc. 1447: the published prediction and the pieces at a place drawn by lot"></p>
+<p><img src="section_1545.jpg" alt="PHerc. 1545: the published prediction and the pieces at a place drawn by lot"></p>
+
+<h2>Pieces of whole scrolls</h2>
+<p>Cut by the programs this package was made from. Area without the outer rim (wrapping, edge of the masked scan). PHerc. 1667 and PHerc. Paris 3 have no published prediction of the kind the others were cut from. The same cutter took them from the organisers' other published map of the sheets there, the <code>cos</code> map that comes with their normals. 17 of the 35 scrolls have no public centre line (0009B, 0175A, 0175B, 0306B, 0343, 0483A, 0483B, 0490A, 0490B, 0814, 0841, 0846A, 0846B, 1299, 1667, MAN5 and Paris 3), so for them it is a guess, for the whole scroll, which side of the pieces faces the inside.</p>
+{rolls}
+<p>{average}</p>
+<p>"Off" is a mistake: two points of one true sheet lie on one of the pieces, and the piece has left the sheet between them. "Sheets" are public traced sheets: a point counts as on the sheet within 6 voxels and as off it from 9 voxels on (looked for up to 47 voxels from the sheet), and sheets are weighted by their size and by the share the pieces answer (a weighting chosen after a first reading). The rows marked * were read on a later, larger set of traced sheets, on the prize scrolls only on sheets below the highest third; its maker chose places where several fibres are clearly visible, so the rates hold for such places. How the places of the older set were chosen is not stated. The eight scrolls read on it were read on the larger set too, and both readings are in <code>docs/rolls.json</code>: at 1-2 mm it gives lower rates on seven of them and a higher one on 0826 (3.5 % against 2.6 %, on 38 sheets). The table keeps the first reading, so that nothing is chosen after the fact. How the sheets of either set were traced is not known to me, so they may share mistakes with the prediction. "Strips" are long narrow test strips. {sentence} The strips were themselves traced by a model and can slip, and they were read before the outer rim was taken out. "-": no figure from test sheets, or too few places. <code>packs/errors.py</code> reads a pack on the sheets again and fetches them from their public address; the script for the strips is not in the package.</p>
+<p>{conditions}</p>
+{patches}
+{edges}
+{frames}
+
+{figure}
+
+<h2>Scroll 1</h2>
+<p>In both tests below the fit did better with the pieces than without them.</p>
+{results}
+<ul>
+<li>Both runs of a row are the organisers' spiral fit with the same settings; only the pieces differ. Neither gets tracks or fibres. Both also have the organisers' winding model, which no fit of the table of prize scrolls has.</li>
+<li>PHerc. Paris 4 is Scroll 1. The fit has its defaults, with the erosion of patches off where there are patches. The count is the share of hidden human points, never given to the fit, that it gets right (within 0.45 of a winding and 6 voxels).</li>
+</ul>
+
+<h3>Scroll 1 by the three kinds of hidden points</h3>
+<p>The fit with the organisers' winding model, without and with the pieces (30,000 steps, one random start each). Hidden human points it gets right, in %. The second window, z 8,000 to 9,000, was chosen before anything was known about it, with the reading fixed before the runs.</p>
+{first}
+<p>The pieces of the second window come from the finished pack of the whole scroll; those of the first came from a cut of that window alone, by the same program.</p>
+
+{outside}
+{claims}
+
+{gallery}
+
+<h2>Give them to the spiral fit</h2>
+<p>The settings of the Scroll 1 run above, with villa's <code>spiral-fitting</code> at commit <code>5a4388f</code> (newer versions read patches from an object store, see docs/DETAILS.md).
+In a dataset folder with the organisers' umbilicus, outer shell, normals and winding inference: copy the patch folders into <code>verified_patches/</code>, put <code>same_windings.json</code> beside it, and run</p>
+<pre>FIT_SPIRAL_CONFIG_OVERRIDES='{"z_begin": 9900, "z_end": 10900,
+  "patch_erode_patches": 0, "input_use_pcl_same_winding": true,
+  "input_use_tracks": false, "input_use_fibers": false, "input_use_fiber_directions": false,
+  "input_use_gradient_magnitude": false, "input_use_pcl_absolute": false,
+  "input_use_pcl_relative": false, "input_use_pcl_drawn_control_points": false}' \
+python fit_spiral.py --dataset DATASET</pre>
+<p>The patches must be in the voxel frame of the fit.</p>
+
+<h2>Licence and credit</h2>
+<p>Code: MIT. The pieces, the unrolled windows and the pictures: CC BY-NC 4.0. <b>If you use these pieces, please credit: Arathy P M, cleanpieces (2026).</b></p>
+<p>Made from: Vesuvius Challenge - CT Scans of Herculaneum Papyri (Angelotti et al.), CC BY-NC 4.0; what you make from them with this program is CC BY-NC 4.0 too. Centre lines of PHerc. 0191, 0257, 0268, 1218, 1447 and 1545: Alexey Drobkov, <a href="https://github.com/AlexeyDrobkovStrikesBack/herculaneum-umbilici">herculaneum-umbilici</a>, MIT.</p>

@@ -1,0 +1,1066 @@
+{
+ "what": "fit/last_step.py on finished fits of PHerc. Paris 4 (Scroll 1), read by the share (%) of hidden human points right, by kind and as the mean of the three kinds; ranges: 95 %, whole marks drawn again 4,000 times. gain_by_kind: the same for each kind by itself. whole_marks: how many marks have at least half of their points right, before and after, and how many change. turned: the same pieces turned by half a turn around the centre line. best_constant: the best of 21 constant shifts, chosen with the marks themselves. new_windows_together: the fits with the hand-checked patches and the traces at 8,000 and 13,400, their marks counted as one. nearest_to_their_winding: the share (%) of the points of the marks that lie nearest to the winding their mark says, [before the step, after it]",
+ "new_windows_together": {
+  "fits": [
+   "BOTH8000",
+   "BOTH13400"
+  ],
+  "marks": {
+   "arcs": 54,
+   "fibres": 466,
+   "marks": 51
+  },
+  "points": 61443,
+  "fit": {
+   "mean": 73.272,
+   "arcs": 90.283,
+   "fibres": 49.93,
+   "marks": 79.604
+  },
+  "last_step": {
+   "mean": 76.207,
+   "arcs": 92.782,
+   "fibres": 50.493,
+   "marks": 85.347,
+   "gain": [
+    2.935,
+    1.726,
+    4.207
+   ]
+  },
+  "turned": {
+   "mean": 69.98,
+   "arcs": 84.62,
+   "fibres": 49.083,
+   "marks": 76.238,
+   "gain": [
+    -3.292,
+    -5.913,
+    -0.852
+   ]
+  },
+  "step_minus_turned": [
+   6.227,
+   3.878,
+   8.845
+  ]
+ },
+ "fits": [
+  {
+   "fit_got": "the automatic fibre traces",
+   "slices": "8,000-9,000",
+   "steps": 30000,
+   "marks": {
+    "arcs": 46,
+    "marks": 32,
+    "fibres": 194
+   },
+   "points": 27784,
+   "pieces": 12998,
+   "fit": {
+    "mean": 48.907,
+    "arcs": 56.741,
+    "marks": 44.044,
+    "fibres": 45.936
+   },
+   "last_step": {
+    "mean": 65.323,
+    "arcs": 78.403,
+    "marks": 71.191,
+    "fibres": 46.376,
+    "gain": [
+     16.416,
+     12.934,
+     19.53
+    ],
+    "gain_by_kind": {
+     "arcs": [
+      21.66,
+      15.58,
+      27.62
+     ],
+     "marks": [
+      27.15,
+      18.58,
+      34.47
+     ],
+     "fibres": [
+      0.44,
+      -0.75,
+      1.64
+     ]
+    },
+    "folded_pct": 0.38,
+    "whole_marks": {
+     "arcs": {
+      "right_before": 30,
+      "right_after": 41,
+      "wrong_to_right": 12,
+      "right_to_wrong": 1
+     },
+     "marks": {
+      "right_before": 13,
+      "right_after": 26,
+      "wrong_to_right": 14,
+      "right_to_wrong": 1
+     },
+     "fibres": {
+      "right_before": 100,
+      "right_after": 106,
+      "wrong_to_right": 13,
+      "right_to_wrong": 7
+     }
+    }
+   },
+   "turned": {
+    "mean": 55.548,
+    "arcs": 65.314,
+    "marks": 55.125,
+    "fibres": 46.206,
+    "gain": [
+     6.641,
+     4.227,
+     8.905
+    ],
+    "gain_by_kind": {
+     "arcs": [
+      8.57,
+      3.96,
+      12.9
+     ],
+     "marks": [
+      11.08,
+      5.71,
+      16.32
+     ],
+     "fibres": [
+      0.27,
+      -0.73,
+      1.28
+     ]
+    },
+    "folded_pct": 0.01,
+    "whole_marks": {
+     "arcs": {
+      "right_before": 30,
+      "right_after": 35,
+      "wrong_to_right": 5,
+      "right_to_wrong": 0
+     },
+     "marks": {
+      "right_before": 13,
+      "right_after": 20,
+      "wrong_to_right": 8,
+      "right_to_wrong": 1
+     },
+     "fibres": {
+      "right_before": 100,
+      "right_after": 102,
+      "wrong_to_right": 11,
+      "right_to_wrong": 9
+     }
+    }
+   },
+   "step_minus_turned": [
+    9.775,
+    7.127,
+    12.219
+   ],
+   "turned_by": {
+    "90": 2.339,
+    "120": 3.697,
+    "240": 6.195,
+    "270": 6.125,
+    "180": 6.641
+   },
+   "best_constant": {
+    "turns": 0.2,
+    "mean": 63.04,
+    "step_minus_it": [
+     2.29,
+     0.65,
+     3.87
+    ]
+   },
+   "constant_of_005": 54.29
+  },
+  {
+   "fit_got": "the automatic fibre traces",
+   "slices": "9,900-10,900",
+   "steps": 30000,
+   "marks": {
+    "arcs": 47,
+    "marks": 34,
+    "fibres": 292
+   },
+   "points": 38707,
+   "pieces": 10065,
+   "fit": {
+    "mean": 44.567,
+    "arcs": 50.725,
+    "marks": 44.578,
+    "fibres": 38.398
+   },
+   "last_step": {
+    "mean": 53.2,
+    "arcs": 60.568,
+    "marks": 60.241,
+    "fibres": 38.791,
+    "gain": [
+     8.633,
+     5.691,
+     11.657
+    ],
+    "gain_by_kind": {
+     "arcs": [
+      9.84,
+      5.07,
+      14.64
+     ],
+     "marks": [
+      15.66,
+      8.23,
+      23.37
+     ],
+     "fibres": [
+      0.39,
+      -0.33,
+      1.07
+     ]
+    },
+    "folded_pct": 0.29,
+    "whole_marks": {
+     "arcs": {
+      "right_before": 26,
+      "right_after": 30,
+      "wrong_to_right": 8,
+      "right_to_wrong": 4
+     },
+     "marks": {
+      "right_before": 17,
+      "right_after": 21,
+      "wrong_to_right": 5,
+      "right_to_wrong": 1
+     },
+     "fibres": {
+      "right_before": 113,
+      "right_after": 107,
+      "wrong_to_right": 14,
+      "right_to_wrong": 20
+     }
+    }
+   },
+   "turned": {
+    "mean": 46.585,
+    "arcs": 53.2,
+    "marks": 48.193,
+    "fibres": 38.362,
+    "gain": [
+     2.018,
+     -0.548,
+     4.781
+    ],
+    "gain_by_kind": {
+     "arcs": [
+      2.48,
+      -1.12,
+      6.14
+     ],
+     "marks": [
+      3.61,
+      -3.02,
+      11.17
+     ],
+     "fibres": [
+      -0.04,
+      -0.85,
+      0.79
+     ]
+    },
+    "folded_pct": 0.01,
+    "whole_marks": {
+     "arcs": {
+      "right_before": 26,
+      "right_after": 26,
+      "wrong_to_right": 3,
+      "right_to_wrong": 3
+     },
+     "marks": {
+      "right_before": 17,
+      "right_after": 18,
+      "wrong_to_right": 2,
+      "right_to_wrong": 1
+     },
+     "fibres": {
+      "right_before": 113,
+      "right_after": 102,
+      "wrong_to_right": 7,
+      "right_to_wrong": 18
+     }
+    }
+   },
+   "step_minus_turned": [
+    6.615,
+    3.496,
+    9.646
+   ],
+   "turned_by": {
+    "90": 2.862,
+    "120": 2.346,
+    "240": 2.024,
+    "270": 1.283,
+    "180": 2.018
+   },
+   "best_constant": {
+    "turns": 0.25,
+    "mean": 51.59,
+    "step_minus_it": [
+     1.61,
+     -2.23,
+     5.67
+    ]
+   },
+   "constant_of_005": 45.58
+  },
+  {
+   "fit_got": "the hand-checked patches",
+   "slices": "9,900-10,900",
+   "steps": 30000,
+   "marks": {
+    "arcs": 47,
+    "marks": 34,
+    "fibres": 292
+   },
+   "points": 38707,
+   "pieces": 10065,
+   "fit": {
+    "mean": 58.554,
+    "arcs": 77.114,
+    "marks": 69.88,
+    "fibres": 28.667
+   },
+   "last_step": {
+    "mean": 59.664,
+    "arcs": 80.072,
+    "marks": 70.482,
+    "fibres": 28.437,
+    "gain": [
+     1.11,
+     0.032,
+     2.274
+    ],
+    "gain_by_kind": {
+     "arcs": [
+      2.96,
+      1.21,
+      4.86
+     ],
+     "marks": [
+      0.6,
+      -1.92,
+      3.4
+     ],
+     "fibres": [
+      -0.23,
+      -0.85,
+      0.35
+     ]
+    },
+    "folded_pct": 0.27,
+    "whole_marks": {
+     "arcs": {
+      "right_before": 38,
+      "right_after": 39,
+      "wrong_to_right": 1,
+      "right_to_wrong": 0
+     },
+     "marks": {
+      "right_before": 24,
+      "right_after": 25,
+      "wrong_to_right": 1,
+      "right_to_wrong": 0
+     },
+     "fibres": {
+      "right_before": 50,
+      "right_after": 53,
+      "wrong_to_right": 10,
+      "right_to_wrong": 7
+     }
+    }
+   },
+   "turned": {
+    "mean": 58.051,
+    "arcs": 76.208,
+    "marks": 69.88,
+    "fibres": 28.066,
+    "gain": [
+     -0.503,
+     -1.834,
+     0.867
+    ],
+    "gain_by_kind": {
+     "arcs": [
+      -0.91,
+      -3.84,
+      1.7
+     ],
+     "marks": [
+      0.0,
+      -2.78,
+      3.09
+     ],
+     "fibres": [
+      -0.6,
+      -1.14,
+      -0.05
+     ]
+    },
+    "folded_pct": 0.0,
+    "whole_marks": {
+     "arcs": {
+      "right_before": 38,
+      "right_after": 38,
+      "wrong_to_right": 0,
+      "right_to_wrong": 0
+     },
+     "marks": {
+      "right_before": 24,
+      "right_after": 25,
+      "wrong_to_right": 1,
+      "right_to_wrong": 0
+     },
+     "fibres": {
+      "right_before": 50,
+      "right_after": 46,
+      "wrong_to_right": 7,
+      "right_to_wrong": 11
+     }
+    }
+   },
+   "step_minus_turned": [
+    1.613,
+    0.602,
+    2.71
+   ],
+   "turned_by": {
+    "90": -2.158,
+    "120": -2.204,
+    "240": -2.42,
+    "270": -1.719,
+    "180": -0.503
+   },
+   "best_constant": {
+    "turns": 0.0,
+    "mean": 58.55,
+    "step_minus_it": [
+     1.11,
+     0.03,
+     2.27
+    ]
+   },
+   "constant_of_005": 57.41
+  },
+  {
+   "fit_got": "the hand-checked patches and the traces",
+   "slices": "9,900-10,900",
+   "steps": 29000,
+   "marks": {
+    "arcs": 47,
+    "marks": 34,
+    "fibres": 292
+   },
+   "points": 38707,
+   "pieces": 10065,
+   "fit": {
+    "mean": 58.997,
+    "arcs": 70.773,
+    "marks": 66.867,
+    "fibres": 39.349
+   },
+   "last_step": {
+    "mean": 66.078,
+    "arcs": 79.952,
+    "marks": 78.313,
+    "fibres": 39.97,
+    "gain": [
+     7.082,
+     4.791,
+     9.432
+    ],
+    "gain_by_kind": {
+     "arcs": [
+      9.18,
+      5.16,
+      14.06
+     ],
+     "marks": [
+      11.45,
+      6.12,
+      16.79
+     ],
+     "fibres": [
+      0.62,
+      -0.13,
+      1.36
+     ]
+    },
+    "folded_pct": 0.37,
+    "whole_marks": {
+     "arcs": {
+      "right_before": 36,
+      "right_after": 39,
+      "wrong_to_right": 3,
+      "right_to_wrong": 0
+     },
+     "marks": {
+      "right_before": 25,
+      "right_after": 29,
+      "wrong_to_right": 4,
+      "right_to_wrong": 0
+     },
+     "fibres": {
+      "right_before": 113,
+      "right_after": 112,
+      "wrong_to_right": 10,
+      "right_to_wrong": 11
+     }
+    },
+    "nearest_to_their_winding": {
+     "arcs": [
+      93.0,
+      96.5
+     ],
+     "marks": [
+      85.54,
+      86.14
+     ],
+     "fibres": [
+      61.79,
+      62.29
+     ]
+    }
+   },
+   "turned": {
+    "mean": 57.487,
+    "arcs": 69.324,
+    "marks": 63.855,
+    "fibres": 39.282,
+    "gain": [
+     -1.51,
+     -4.009,
+     0.961
+    ],
+    "gain_by_kind": {
+     "arcs": [
+      -1.45,
+      -7.21,
+      4.05
+     ],
+     "marks": [
+      -3.01,
+      -7.81,
+      1.95
+     ],
+     "fibres": [
+      -0.07,
+      -0.82,
+      0.7
+     ]
+    },
+    "folded_pct": 0.0,
+    "whole_marks": {
+     "arcs": {
+      "right_before": 36,
+      "right_after": 36,
+      "wrong_to_right": 3,
+      "right_to_wrong": 3
+     },
+     "marks": {
+      "right_before": 25,
+      "right_after": 26,
+      "wrong_to_right": 2,
+      "right_to_wrong": 1
+     },
+     "fibres": {
+      "right_before": 113,
+      "right_after": 115,
+      "wrong_to_right": 19,
+      "right_to_wrong": 17
+     }
+    }
+   },
+   "step_minus_turned": [
+    8.591,
+    5.884,
+    11.5
+   ],
+   "turned_by": {
+    "90": -1.5,
+    "120": -1.542,
+    "240": -0.072,
+    "270": 1.252,
+    "180": -1.51
+   },
+   "best_constant": {
+    "turns": 0.1,
+    "mean": 60.52,
+    "step_minus_it": [
+     5.56,
+     2.94,
+     8.1
+    ]
+   },
+   "constant_of_005": 60.37
+  },
+  {
+   "fit_got": "the hand-checked patches and the traces",
+   "slices": "8,000-9,000",
+   "steps": 30000,
+   "marks": {
+    "arcs": 46,
+    "marks": 32,
+    "fibres": 194
+   },
+   "points": 27784,
+   "pieces": 12998,
+   "fit": {
+    "mean": 73.707,
+    "arcs": 93.586,
+    "marks": 75.346,
+    "fibres": 52.188
+   },
+   "last_step": {
+    "mean": 76.903,
+    "arcs": 94.961,
+    "marks": 82.548,
+    "fibres": 53.199,
+    "gain": [
+     3.196,
+     1.74,
+     4.686
+    ],
+    "gain_by_kind": {
+     "arcs": [
+      1.37,
+      -0.21,
+      3.12
+     ],
+     "marks": [
+      7.2,
+      3.31,
+      11.2
+     ],
+     "fibres": [
+      1.01,
+      0.13,
+      1.83
+     ]
+    },
+    "folded_pct": 0.37,
+    "whole_marks": {
+     "arcs": {
+      "right_before": 45,
+      "right_after": 45,
+      "wrong_to_right": 0,
+      "right_to_wrong": 0
+     },
+     "marks": {
+      "right_before": 29,
+      "right_after": 29,
+      "wrong_to_right": 0,
+      "right_to_wrong": 0
+     },
+     "fibres": {
+      "right_before": 116,
+      "right_after": 122,
+      "wrong_to_right": 11,
+      "right_to_wrong": 5
+     }
+    },
+    "nearest_to_their_winding": {
+     "arcs": [
+      99.15,
+      99.02
+     ],
+     "marks": [
+      88.09,
+      88.92
+     ],
+     "fibres": [
+      70.91,
+      71.88
+     ]
+    }
+   },
+   "turned": {
+    "mean": 70.433,
+    "arcs": 86.78,
+    "marks": 72.022,
+    "fibres": 52.497,
+    "gain": [
+     -3.274,
+     -6.426,
+     -0.347
+    ],
+    "gain_by_kind": {
+     "arcs": [
+      -6.81,
+      -14.96,
+      0.29
+     ],
+     "marks": [
+      -3.32,
+      -8.29,
+      1.33
+     ],
+     "fibres": [
+      0.31,
+      -0.72,
+      1.36
+     ]
+    },
+    "folded_pct": 0.02,
+    "whole_marks": {
+     "arcs": {
+      "right_before": 45,
+      "right_after": 42,
+      "wrong_to_right": 1,
+      "right_to_wrong": 4
+     },
+     "marks": {
+      "right_before": 29,
+      "right_after": 29,
+      "wrong_to_right": 0,
+      "right_to_wrong": 0
+     },
+     "fibres": {
+      "right_before": 116,
+      "right_after": 114,
+      "wrong_to_right": 11,
+      "right_to_wrong": 13
+     }
+    }
+   },
+   "step_minus_turned": [
+    6.47,
+    3.658,
+    9.547
+   ],
+   "turned_by": {
+    "90": -2.721,
+    "120": -5.05,
+    "240": -2.175,
+    "270": -5.549,
+    "180": -3.274
+   },
+   "best_constant": {
+    "turns": 0.05,
+    "mean": 74.64,
+    "step_minus_it": [
+     2.26,
+     1.09,
+     3.52
+    ]
+   },
+   "constant_of_005": 74.64,
+   "first_start_ended_at": 17600
+  },
+  {
+   "fit_got": "the hand-checked patches and the traces",
+   "slices": "13,400-14,400",
+   "steps": 30000,
+   "marks": {
+    "arcs": 8,
+    "marks": 19,
+    "fibres": 272
+   },
+   "points": 33659,
+   "pieces": 15352,
+   "fit": {
+    "mean": 70.081,
+    "arcs": 71.795,
+    "marks": 90.278,
+    "fibres": 48.171
+   },
+   "last_step": {
+    "mean": 73.777,
+    "arcs": 80.586,
+    "marks": 92.361,
+    "fibres": 48.385,
+    "gain": [
+     3.696,
+     1.033,
+     7.839
+    ],
+    "gain_by_kind": {
+     "arcs": [
+      8.79,
+      1.98,
+      19.91
+     ],
+     "marks": [
+      2.08,
+      -1.54,
+      7.46
+     ],
+     "fibres": [
+      0.21,
+      -0.63,
+      1.01
+     ]
+    },
+    "folded_pct": 0.63,
+    "whole_marks": {
+     "arcs": {
+      "right_before": 7,
+      "right_after": 8,
+      "wrong_to_right": 1,
+      "right_to_wrong": 0
+     },
+     "marks": {
+      "right_before": 17,
+      "right_after": 18,
+      "wrong_to_right": 1,
+      "right_to_wrong": 0
+     },
+     "fibres": {
+      "right_before": 137,
+      "right_after": 135,
+      "wrong_to_right": 14,
+      "right_to_wrong": 16
+     }
+    },
+    "nearest_to_their_winding": {
+     "arcs": [
+      89.01,
+      89.01
+     ],
+     "marks": [
+      96.53,
+      95.83
+     ],
+     "fibres": [
+      69.48,
+      68.95
+     ]
+    },
+    "held_open": {
+     "mean": 73.78,
+     "arcs": 80.59,
+     "marks": 92.36,
+     "fibres": 48.41,
+     "thinnest_cell": 0.25
+    }
+   },
+   "turned": {
+    "mean": 68.585,
+    "arcs": 72.527,
+    "marks": 86.806,
+    "fibres": 46.423,
+    "gain": [
+     -1.496,
+     -3.773,
+     0.883
+    ],
+    "gain_by_kind": {
+     "arcs": [
+      0.73,
+      -3.03,
+      3.95
+     ],
+     "marks": [
+      -3.47,
+      -8.84,
+      2.8
+     ],
+     "fibres": [
+      -1.75,
+      -2.65,
+      -0.88
+     ]
+    },
+    "folded_pct": 0.02,
+    "whole_marks": {
+     "arcs": {
+      "right_before": 7,
+      "right_after": 6,
+      "wrong_to_right": 0,
+      "right_to_wrong": 1
+     },
+     "marks": {
+      "right_before": 17,
+      "right_after": 18,
+      "wrong_to_right": 1,
+      "right_to_wrong": 0
+     },
+     "fibres": {
+      "right_before": 137,
+      "right_after": 135,
+      "wrong_to_right": 17,
+      "right_to_wrong": 19
+     }
+    }
+   },
+   "step_minus_turned": [
+    5.192,
+    2.151,
+    9.62
+   ],
+   "turned_by": {
+    "90": -0.366,
+    "120": -2.849,
+    "240": -0.924,
+    "270": 0.245,
+    "180": -1.496
+   },
+   "best_constant": {
+    "turns": 0.05,
+    "mean": 71.41,
+    "step_minus_it": [
+     2.37,
+     0.26,
+     5.88
+    ]
+   },
+   "constant_of_005": 71.41
+  },
+  {
+   "fit_got": "the pieces",
+   "slices": "8,000-9,000",
+   "steps": 30000,
+   "marks": {
+    "arcs": 46,
+    "marks": 32,
+    "fibres": 194
+   },
+   "points": 27784,
+   "pieces": 12998,
+   "fit": {
+    "mean": 56.701,
+    "arcs": 86.846,
+    "marks": 52.078,
+    "fibres": 31.18
+   },
+   "last_step": {
+    "mean": 59.725,
+    "arcs": 91.95,
+    "marks": 55.956,
+    "fibres": 31.269,
+    "gain": [
+     3.024,
+     1.521,
+     4.789
+    ],
+    "gain_by_kind": {
+     "arcs": [
+      5.1,
+      1.69,
+      9.71
+     ],
+     "marks": [
+      3.88,
+      1.38,
+      6.8
+     ],
+     "fibres": [
+      0.09,
+      -0.46,
+      0.62
+     ]
+    },
+    "folded_pct": 0.29,
+    "whole_marks": {
+     "arcs": {
+      "right_before": 42,
+      "right_after": 45,
+      "wrong_to_right": 3,
+      "right_to_wrong": 0
+     },
+     "marks": {
+      "right_before": 22,
+      "right_after": 23,
+      "wrong_to_right": 1,
+      "right_to_wrong": 0
+     },
+     "fibres": {
+      "right_before": 79,
+      "right_after": 80,
+      "wrong_to_right": 7,
+      "right_to_wrong": 6
+     }
+    }
+   },
+   "turned": {
+    "mean": 53.772,
+    "arcs": 78.207,
+    "marks": 51.524,
+    "fibres": 31.585,
+    "gain": [
+     -2.929,
+     -5.707,
+     -0.48
+    ],
+    "gain_by_kind": {
+     "arcs": [
+      -8.64,
+      -16.72,
+      -1.74
+     ],
+     "marks": [
+      -0.55,
+      -2.76,
+      1.55
+     ],
+     "fibres": [
+      0.41,
+      -0.31,
+      1.09
+     ]
+    },
+    "folded_pct": 0.01,
+    "whole_marks": {
+     "arcs": {
+      "right_before": 42,
+      "right_after": 40,
+      "wrong_to_right": 1,
+      "right_to_wrong": 3
+     },
+     "marks": {
+      "right_before": 22,
+      "right_after": 21,
+      "wrong_to_right": 1,
+      "right_to_wrong": 2
+     },
+     "fibres": {
+      "right_before": 79,
+      "right_after": 72,
+      "wrong_to_right": 8,
+      "right_to_wrong": 15
+     }
+    }
+   },
+   "step_minus_turned": [
+    5.953,
+    3.335,
+    8.995
+   ],
+   "turned_by": {
+    "90": -3.243,
+    "120": -4.899,
+    "240": -4.13,
+    "270": -7.595,
+    "180": -2.929
+   },
+   "best_constant": {
+    "turns": 0.0,
+    "mean": 56.7,
+    "step_minus_it": [
+     3.02,
+     1.52,
+     4.79
+    ]
+   },
+   "constant_of_005": 54.55
+  }
+ ]
+}

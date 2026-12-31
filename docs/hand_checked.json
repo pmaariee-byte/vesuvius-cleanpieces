@@ -1,0 +1,17 @@
+{
+ "what": "The pieces read against the organisers' own hand-checked patches on Scroll 1, all of them in places drawn by lot before they were read. off: per cent of the point pairs of one patch that lie on one of the pieces which has left the patch between them; range: 90 %",
+ "scroll": "PHercParis4",
+ "patches": 341,
+ "places": 12,
+ "off_1_2mm": 2.15,
+ "range_1_2mm": [
+  1.58,
+  2.79
+ ],
+ "off_3_4mm": 3.02,
+ "range_3_4mm": [
+  1.09,
+  5.54
+ ],
+ "patches_with_a_wrong_pair_3_4mm": 17
+}

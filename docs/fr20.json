@@ -1,0 +1,107 @@
+{
+ "fit": "the organisers' own finished fit of PHerc. 0332 (FR20), slices 690 to 8,395, not made by me",
+ "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505/fr20/ (their terms: https://dl.ash2txt.org/LICENSE.txt); fetched inside the run, nothing of it is in this repository",
+ "read_on": "points every 8th along 51 lines that they cut from two traced sheets; 597 patches that they kept out of the fit; the 172 fibres that the fit was trained on. The 22 fibres that they held back were not read",
+ "decides": "the pieces that touch no line and no held-back patch, within a quarter of a winding, one point more in both starts",
+ "passed": false,
+ "pieces": {
+  "all": 13590,
+  "touch_nothing": 7433
+ },
+ "traced_sheets": 2,
+ "held_back_patches": 597,
+ "training_fibres": 172,
+ "asked_points": 1,
+ "starts": [
+  {
+   "random_start": 1,
+   "lines": 51,
+   "points": 152139,
+   "as_published": {
+    "within_a_quarter_of_a_winding": 59.98737647685358,
+    "within_half_a_winding": 88.03132211680705,
+    "held_back_patches_on_one_winding": 74.94079156479948,
+    "training_fibres_off_their_winding": 7.179,
+    "jumps_of_over_half_a_winding": 161,
+    "folded_pct": null
+   },
+   "pieces_that_touch_nothing": {
+    "within_a_quarter_of_a_winding": 59.91,
+    "within_half_a_winding": 87.745,
+    "held_back_patches_on_one_winding": 78.334,
+    "training_fibres_off_their_winding": 7.656,
+    "jumps_of_over_half_a_winding": 166,
+    "folded_pct": 0.0
+   },
+   "those_turned": {
+    "within_a_quarter_of_a_winding": 60.352,
+    "within_half_a_winding": 88.229,
+    "held_back_patches_on_one_winding": 73.922,
+    "training_fibres_off_their_winding": 7.226,
+    "jumps_of_over_half_a_winding": 161,
+    "folded_pct": 0.0
+   },
+   "all_pieces": {
+    "within_a_quarter_of_a_winding": 63.784,
+    "within_half_a_winding": 88.326,
+    "held_back_patches_on_one_winding": 81.795,
+    "training_fibres_off_their_winding": 7.985,
+    "jumps_of_over_half_a_winding": 192,
+    "folded_pct": 0.0
+   },
+   "all_turned": {
+    "within_a_quarter_of_a_winding": 60.375,
+    "within_half_a_winding": 88.275,
+    "held_back_patches_on_one_winding": 73.025,
+    "training_fibres_off_their_winding": 7.348,
+    "jumps_of_over_half_a_winding": 168,
+    "folded_pct": 0.0
+   }
+  },
+  {
+   "random_start": 2,
+   "lines": 51,
+   "points": 152139,
+   "as_published": {
+    "within_a_quarter_of_a_winding": 60.03563374818379,
+    "within_half_a_winding": 88.00418137709315,
+    "held_back_patches_on_one_winding": 75.35112812681479,
+    "training_fibres_off_their_winding": 7.118,
+    "jumps_of_over_half_a_winding": 170,
+    "folded_pct": null
+   },
+   "pieces_that_touch_nothing": {
+    "within_a_quarter_of_a_winding": 59.943,
+    "within_half_a_winding": 87.759,
+    "held_back_patches_on_one_winding": 78.597,
+    "training_fibres_off_their_winding": 7.415,
+    "jumps_of_over_half_a_winding": 180,
+    "folded_pct": 0.0
+   },
+   "those_turned": {
+    "within_a_quarter_of_a_winding": 60.367,
+    "within_half_a_winding": 88.176,
+    "held_back_patches_on_one_winding": 74.368,
+    "training_fibres_off_their_winding": 7.207,
+    "jumps_of_over_half_a_winding": 169,
+    "folded_pct": 0.0
+   },
+   "all_pieces": {
+    "within_a_quarter_of_a_winding": 63.884,
+    "within_half_a_winding": 88.388,
+    "held_back_patches_on_one_winding": 81.808,
+    "training_fibres_off_their_winding": 7.729,
+    "jumps_of_over_half_a_winding": 201,
+    "folded_pct": 0.0
+   },
+   "all_turned": {
+    "within_a_quarter_of_a_winding": 60.156,
+    "within_half_a_winding": 88.14,
+    "held_back_patches_on_one_winding": 73.745,
+    "training_fibres_off_their_winding": 7.302,
+    "jumps_of_over_half_a_winding": 167,
+    "folded_pct": 0.001
+   }
+  }
+ ]
+}

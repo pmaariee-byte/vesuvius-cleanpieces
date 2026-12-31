@@ -1,0 +1,8 @@
+[
+{"steps": 0, "cm2": 96852, "off_1_2mm": 0.0198, "pairs_on_one_piece_1_2mm": 0.6544, "scrolls_1_2mm": 33, "lower_than_at_0_1_2mm": 0, "off_3_4mm": 0.02716, "pairs_on_one_piece_3_4mm": 0.5181, "scrolls_3_4mm": 32, "lower_than_at_0_3_4mm": 0},
+{"steps": 1, "cm2": 81984, "off_1_2mm": 0.01623, "pairs_on_one_piece_1_2mm": 0.6185, "scrolls_1_2mm": 33, "lower_than_at_0_1_2mm": 33, "off_3_4mm": 0.02178, "pairs_on_one_piece_3_4mm": 0.4866, "scrolls_3_4mm": 32, "lower_than_at_0_3_4mm": 31},
+{"steps": 2, "cm2": 63694, "off_1_2mm": 0.01302, "pairs_on_one_piece_1_2mm": 0.5577, "scrolls_1_2mm": 33, "lower_than_at_0_1_2mm": 33, "off_3_4mm": 0.01759, "pairs_on_one_piece_3_4mm": 0.434, "scrolls_3_4mm": 32, "lower_than_at_0_3_4mm": 30},
+{"steps": 3, "cm2": 51075, "off_1_2mm": 0.01144, "pairs_on_one_piece_1_2mm": 0.4981, "scrolls_1_2mm": 33, "lower_than_at_0_1_2mm": 33, "off_3_4mm": 0.01491, "pairs_on_one_piece_3_4mm": 0.3831, "scrolls_3_4mm": 32, "lower_than_at_0_3_4mm": 30},
+{"steps": 4, "cm2": 39574, "off_1_2mm": 0.0101, "pairs_on_one_piece_1_2mm": 0.4313, "scrolls_1_2mm": 33, "lower_than_at_0_1_2mm": 32, "off_3_4mm": 0.01213, "pairs_on_one_piece_3_4mm": 0.3269, "scrolls_3_4mm": 32, "lower_than_at_0_3_4mm": 31},
+{"steps": 5, "cm2": 29794, "off_1_2mm": 0.00875, "pairs_on_one_piece_1_2mm": 0.356, "scrolls_1_2mm": 33, "lower_than_at_0_1_2mm": 32, "off_3_4mm": 0.00994, "pairs_on_one_piece_3_4mm": 0.2648, "scrolls_3_4mm": 32, "lower_than_at_0_3_4mm": 31}
+]

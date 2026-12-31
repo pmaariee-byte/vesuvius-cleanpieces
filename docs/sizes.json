@@ -1,0 +1,14 @@
+{
+ "what": "How large the pieces are, counted over all packs. A joined piece hangs together out of one or more patches; areas in cm2",
+ "least_joined": 0.05,
+ "least_patch": 0.01,
+ "middle_joined": [
+  0.05,
+  0.09
+ ],
+ "half_of_the_area_from": 0.3,
+ "quarter_of_the_area_from": 1,
+ "half_and_quarter_on": "the scroll in the middle of the 35",
+ "largest": 63,
+ "largest_on": "PHerc. MAN B"
+}

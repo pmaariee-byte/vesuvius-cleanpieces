@@ -1,0 +1,11 @@
+[
+{"scroll": "PHerc. 0332", "slices": "3,500-4,500", "turns": "ACW", "steps": 10000, "seed": 1, "computed_on": "processors",
+ "lines": 14, "lines_by_sheet": [2, 12], "points": 36830,
+ "half": {"without": 35.0, "with": 57.0, "gain": 22.1, "gain_range": [16.5, 29.2], "gain_by_stretch": [14.2, 24.2, 34.0, 18.8, 26.3]},
+ "quarter": {"without": 17.7, "with": 32.7, "gain": 15.0, "gain_range": [10.3, 21.6], "gain_by_stretch": [8.8, 16.5, 26.3, 12.2, 14.7]},
+ "half_by_sheet": [{"without": 49.6, "with": 52.2, "gain": 2.6}, {"without": 33.7, "with": 57.5, "gain": 23.9}],
+ "quarter_by_sheet": [{"without": 27.9, "with": 26.3, "gain": -1.6}, {"without": 16.8, "with": 33.5, "gain": 16.6}],
+ "read_percent": {"without": 94.8, "with": 97.3}, "over_3_windings_not_scored": {"without": 2739, "with": 42},
+ "torn_squares_taken_out_percent": {"without": 8.75, "with": 0.3},
+ "stretch_slices": 200, "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505/slice_lines/"}
+]

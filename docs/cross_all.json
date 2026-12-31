@@ -1,0 +1,138 @@
+{
+ "rule": "one place a scroll, 8 x 8 mm, on the middle slice of the window with the largest area of test sheets among the windows whose two surfaces were kept: where most test sheets cross; fixed before drawing, all shown",
+ "followed": "one single winding lies within 6 voxels of at least half of the sheet's line in the crop; it does not say that the winding's number is right",
+ "scrolls": [
+  {
+   "scroll": "PHerc. 0125",
+   "slices": "4,500-5,500",
+   "slice": 5000,
+   "corner_x": 3650,
+   "corner_y": 4100,
+   "test_sheets": 25,
+   "followed_without": 18,
+   "followed_with": 25,
+   "picture": "cross/0125.jpg"
+  },
+  {
+   "scroll": "PHerc. 0139",
+   "slices": "9,500-10,500",
+   "slice": 10000,
+   "corner_x": 1300,
+   "corner_y": 3400,
+   "test_sheets": 29,
+   "followed_without": 21,
+   "followed_with": 29,
+   "picture": "cross/0139.jpg"
+  },
+  {
+   "scroll": "PHerc. 0211",
+   "slices": "4,500-5,500",
+   "slice": 5000,
+   "corner_x": 1850,
+   "corner_y": 3350,
+   "test_sheets": 20,
+   "followed_without": 7,
+   "followed_with": 19,
+   "picture": "cross/0211.jpg"
+  },
+  {
+   "scroll": "PHerc. 0257",
+   "slices": "10,500-11,500",
+   "slice": 11000,
+   "corner_x": 2400,
+   "corner_y": 1700,
+   "test_sheets": 9,
+   "followed_without": 4,
+   "followed_with": 7,
+   "picture": "cross/0257.jpg"
+  },
+  {
+   "scroll": "PHerc. 0332",
+   "slices": "3,500-4,500",
+   "slice": 4000,
+   "corner_x": 1150,
+   "corner_y": 1000,
+   "test_sheets": 17,
+   "followed_without": 16,
+   "followed_with": 17,
+   "picture": "cross/0332.jpg"
+  },
+  {
+   "scroll": "PHerc. 0358",
+   "slices": "3,500-4,500",
+   "slice": 4000,
+   "corner_x": 1350,
+   "corner_y": 1950,
+   "test_sheets": 43,
+   "followed_without": 5,
+   "followed_with": 37,
+   "picture": "cross/0358.jpg"
+  },
+  {
+   "scroll": "PHerc. 0813",
+   "slices": "6,000-7,000",
+   "slice": 6500,
+   "corner_x": 3050,
+   "corner_y": 5150,
+   "test_sheets": 45,
+   "followed_without": 0,
+   "followed_with": 28,
+   "picture": "cross/0813.jpg"
+  },
+  {
+   "scroll": "PHerc. 0826",
+   "slices": "11,500-12,500",
+   "slice": 12000,
+   "corner_x": 4550,
+   "corner_y": 4250,
+   "test_sheets": 42,
+   "followed_without": 10,
+   "followed_with": 20,
+   "picture": "cross/0826.jpg"
+  },
+  {
+   "scroll": "PHerc. 1203",
+   "slices": "12,000-13,000",
+   "slice": 12500,
+   "corner_x": 1500,
+   "corner_y": 3000,
+   "test_sheets": 29,
+   "followed_without": 7,
+   "followed_with": 19,
+   "picture": "cross/1203.jpg"
+  },
+  {
+   "scroll": "PHerc. 1218",
+   "slices": "14,500-15,500",
+   "slice": 15000,
+   "corner_x": 4400,
+   "corner_y": 3900,
+   "test_sheets": 29,
+   "followed_without": 26,
+   "followed_with": 28,
+   "picture": "cross/1218.jpg"
+  },
+  {
+   "scroll": "PHerc. 1447",
+   "slices": "5,000-7,000",
+   "slice": 6000,
+   "corner_x": 2550,
+   "corner_y": 3200,
+   "test_sheets": 36,
+   "followed_without": 10,
+   "followed_with": 36,
+   "picture": "cross_1447.jpg"
+  },
+  {
+   "scroll": "PHerc. MANB",
+   "slices": "7,000-8,000",
+   "slice": 7500,
+   "corner_x": 2600,
+   "corner_y": 3000,
+   "test_sheets": 49,
+   "followed_without": 29,
+   "followed_with": 45,
+   "picture": "cross/MANB.jpg"
+  }
+ ]
+}

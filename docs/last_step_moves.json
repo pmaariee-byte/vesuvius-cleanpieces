@@ -1,0 +1,81 @@
+{
+ "what": "How far fit/last_step.py moves the windings of the four finished fits with fibre strips only: read at a point every 20 voxels of every winding, as the shift in windings and as the way in the scan in voxels (median, 95 %, largest). Points that would move by more than 50 voxels are not written by the program; they are not counted in these figures, their share is not_written_pct. No test sheet is read.",
+ "fits": [
+  {
+   "scroll": "PHerc. 1218",
+   "slices": "9,500-10,500",
+   "windings_median_95_largest": [
+    0.052,
+    0.168,
+    0.33
+   ],
+   "voxels_median_95_largest": [
+    0.663,
+    2.863,
+    49.186
+   ],
+   "not_written_pct": 0.0036
+  },
+  {
+   "scroll": "PHerc. 1218",
+   "slices": "14,500-15,500",
+   "windings_median_95_largest": [
+    0.038,
+    0.14,
+    0.291
+   ],
+   "voxels_median_95_largest": [
+    0.432,
+    2.288,
+    49.491
+   ],
+   "not_written_pct": 0.0072
+  },
+  {
+   "scroll": "PHerc. 0826",
+   "slices": "10,500-11,500",
+   "windings_median_95_largest": [
+    0.04,
+    0.145,
+    0.292
+   ],
+   "voxels_median_95_largest": [
+    0.561,
+    3.043,
+    49.938
+   ],
+   "not_written_pct": 0.0138
+  },
+  {
+   "scroll": "PHerc. 0826",
+   "slices": "11,500-12,500",
+   "windings_median_95_largest": [
+    0.047,
+    0.169,
+    0.354
+   ],
+   "voxels_median_95_largest": [
+    0.686,
+    3.452,
+    49.27
+   ],
+   "not_written_pct": 0.0055
+  }
+ ],
+ "all": {
+  "points": 6335282,
+  "windings_median_95_largest": [
+   0.044,
+   0.157,
+   0.354
+  ],
+  "voxels_median_95_largest": [
+   0.574,
+   2.926,
+   49.938
+  ],
+  "not_written_pct": 0.0075,
+  "over_a_quarter_of_a_winding_pct": 0.21,
+  "over_half_a_winding_pct": 0
+ }
+}

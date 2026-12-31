@@ -1,0 +1,15 @@
+{
+ "page": "https://www.kaggle.com/datasets/arathypm26/cleanpieces-unrolled",
+ "fits": {
+  "PHerc1218_z9500_strips": {
+   "what": "PHerc. 1218, slices 9,500-10,500, the organisers' spiral fit with publicly available fibre strips (AFV v2 by praveenperera, CC BY-NC 4.0) and without the pieces, 10,000 steps",
+   "state": {"file": "PHerc1218_z9500_strips.npz", "megabytes": 25.37, "sha256": "93ecba39f6fb4f3fe9370228da545637356b3c1fa31d2cffcdc96ccc78ce8ff3"},
+   "pieces": {"file": "PHerc1218_z9500_pieces.pz", "megabytes": 3.23, "sha256": "91f790624b4dec4f61aa54784ea785a10cded3485018c0b9c1f63b3da8b50978"}
+  },
+  "PHerc1218_z14500_strips": {
+   "what": "PHerc. 1218, slices 14,500-15,500, the organisers' spiral fit with publicly available fibre strips (AFV v2 by praveenperera, CC BY-NC 4.0) and without the pieces, 10,000 steps",
+   "state": {"file": "PHerc1218_z14500_strips.npz", "megabytes": 23.96, "sha256": "fe316951382c82a1f9ff70c204c5cfd8e1aceaf14cedf16283eefcfb239a89ab"},
+   "pieces": {"file": "PHerc1218_z14500_pieces.pz", "megabytes": 2.92, "sha256": "c3401b189f5f706a3497e26789128cddaea8c38aff1c5229def45e137ce06fc6"}
+  }
+ }
+}

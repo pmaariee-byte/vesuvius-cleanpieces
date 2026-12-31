@@ -1,0 +1,627 @@
+[
+ {
+  "scroll": "PHerc. 0125",
+  "slices": "4,500-5,500",
+  "turns": "CW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 19.463,
+  "without_range": [
+   15.5,
+   22.3
+  ],
+  "with": 48.946,
+  "with_range": [
+   39.7,
+   59.9
+  ],
+  "gain": 29.48,
+  "gain_range": [
+   19.8,
+   41.3
+  ],
+  "sheets": 101,
+  "cm2": 15.7,
+  "blocks": 8
+ },
+ {
+  "scroll": "PHerc. 0125",
+  "slices": "9,000-10,000",
+  "turns": "CW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 19.577,
+  "without_range": [
+   8.6,
+   29.7
+  ],
+  "with": 35.654,
+  "with_range": [
+   20.0,
+   50.1
+  ],
+  "gain": 16.08,
+  "gain_range": [
+   8.6,
+   25.9
+  ],
+  "sheets": 104,
+  "cm2": 15.0,
+  "blocks": 10
+ },
+ {
+  "scroll": "PHerc. 0191",
+  "slices": "6,500-7,500",
+  "turns": "CW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 20.16,
+  "without_range": [
+   0.5,
+   43.8
+  ],
+  "with": 33.48,
+  "with_range": [
+   11.4,
+   60.0
+  ],
+  "gain": 13.32,
+  "gain_range": [
+   10.9,
+   16.2
+  ],
+  "sheets": 29,
+  "cm2": 4.7,
+  "blocks": 2
+ },
+ {
+  "scroll": "PHerc. 0211",
+  "slices": "4,500-5,500",
+  "turns": "ACW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 15.83,
+  "without_range": [
+   13.6,
+   16.1
+  ],
+  "with": 61.72,
+  "with_range": [
+   43.4,
+   64.2
+  ],
+  "gain": 45.89,
+  "gain_range": [
+   29.1,
+   48.1
+  ],
+  "sheets": 33,
+  "cm2": 5.5,
+  "blocks": 3
+ },
+ {
+  "scroll": "PHerc. 0211",
+  "slices": "8,500-9,500",
+  "turns": "ACW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 9.04,
+  "without_range": [
+   8.6,
+   13.3
+  ],
+  "with": 57.1,
+  "with_range": [
+   44.5,
+   58.3
+  ],
+  "gain": 48.06,
+  "gain_range": [
+   31.2,
+   49.6
+  ],
+  "sheets": 23,
+  "cm2": 3.8,
+  "blocks": 4
+ },
+ {
+  "scroll": "PHerc. 0257",
+  "slices": "10,500-11,500",
+  "turns": "CW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 13.93,
+  "without_range": [
+   13.3,
+   14.2
+  ],
+  "with": 43.28,
+  "with_range": [
+   38.9,
+   45.0
+  ],
+  "gain": 29.35,
+  "gain_range": [
+   25.5,
+   30.9
+  ],
+  "sheets": 11,
+  "cm2": 1.8,
+  "blocks": 2
+ },
+ {
+  "scroll": "PHerc. 0358",
+  "slices": "3,500-4,500",
+  "turns": "ACW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 11.14,
+  "without_range": [
+   8.7,
+   11.8
+  ],
+  "with": 48.655,
+  "with_range": [
+   43.5,
+   50.1
+  ],
+  "gain": 37.51,
+  "gain_range": [
+   34.8,
+   38.3
+  ],
+  "sheets": 59,
+  "cm2": 9.7,
+  "blocks": 2
+ },
+ {
+  "scroll": "PHerc. 0800",
+  "slices": "11,000-12,500",
+  "turns": "CW",
+  "steps": 30000,
+  "without": 34.65,
+  "without_range": [
+   26.4,
+   40.3
+  ],
+  "with": 70.56,
+  "with_range": [
+   65.1,
+   76.1
+  ],
+  "gain": 35.91,
+  "gain_range": [
+   27.5,
+   45.6
+  ],
+  "computed_on": "graphics card",
+  "sheets": 862,
+  "cm2": 106.9
+ },
+ {
+  "scroll": "PHerc. 0813",
+  "slices": "4,500-5,500",
+  "turns": "CW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 11.916,
+  "without_range": [
+   8.4,
+   18.3
+  ],
+  "with": 46.16,
+  "with_range": [
+   33.3,
+   57.1
+  ],
+  "gain": 34.24,
+  "gain_range": [
+   20.4,
+   46.0
+  ],
+  "sheets": 59,
+  "cm2": 8.7,
+  "blocks": 9,
+  "rounded": {
+   "without": 5000
+  }
+ },
+ {
+  "scroll": "PHerc. 0813",
+  "slices": "6,000-7,000",
+  "turns": "CW",
+  "steps": 10000,
+  "without": 7.2,
+  "without_range": [
+   3.4,
+   17.2
+  ],
+  "with": 24.04,
+  "with_range": [
+   17.2,
+   40.0
+  ],
+  "gain": 16.84,
+  "gain_range": [
+   13.4,
+   23.3
+  ],
+  "sheets": 121,
+  "cm2": 17.7,
+  "computed_on": "graphics card"
+ },
+ {
+  "scroll": "PHerc. 0813",
+  "slices": "10,500-11,500",
+  "turns": "CW",
+  "steps": 10000,
+  "without": 16.64,
+  "without_range": [
+   11.9,
+   21.9
+  ],
+  "with": 45.06,
+  "with_range": [
+   31.5,
+   56.3
+  ],
+  "gain": 28.42,
+  "gain_range": [
+   19.0,
+   34.9
+  ],
+  "sheets": 120,
+  "cm2": 15.4,
+  "computed_on": "graphics card"
+ },
+ {
+  "scroll": "PHerc. 0826",
+  "slices": "3,000-4,000",
+  "turns": "ACW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 18.077,
+  "without_range": [
+   10.4,
+   24.1
+  ],
+  "with": 51.955,
+  "with_range": [
+   38.7,
+   64.4
+  ],
+  "gain": 33.88,
+  "gain_range": [
+   26.1,
+   40.8
+  ],
+  "sheets": 107,
+  "cm2": 14.3,
+  "blocks": 8,
+  "rounded": {
+   "without": 5000
+  }
+ },
+ {
+  "scroll": "PHerc. 0826",
+  "slices": "10,500-11,500",
+  "turns": "ACW",
+  "steps": 10000,
+  "without": 14.12,
+  "without_range": [
+   6.8,
+   17.0
+  ],
+  "with": 35.21,
+  "with_range": [
+   12.8,
+   42.4
+  ],
+  "gain": 21.09,
+  "gain_range": [
+   5.4,
+   25.4
+  ],
+  "sheets": 108,
+  "cm2": 14.6,
+  "computed_on": "graphics card"
+ },
+ {
+  "scroll": "PHerc. 0826",
+  "slices": "11,500-12,500",
+  "turns": "ACW",
+  "steps": 10000,
+  "without": 14.78,
+  "without_range": [
+   9.9,
+   21.5
+  ],
+  "with": 31.75,
+  "with_range": [
+   21.1,
+   47.0
+  ],
+  "gain": 16.97,
+  "gain_range": [
+   9.4,
+   27.9
+  ],
+  "sheets": 133,
+  "cm2": 18.2,
+  "computed_on": "graphics card"
+ },
+ {
+  "scroll": "PHerc. 1203",
+  "slices": "4,500-5,500",
+  "turns": "CW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 25.31,
+  "without_range": [
+   17.9,
+   30.3
+  ],
+  "with": 51.346,
+  "with_range": [
+   41.9,
+   59.9
+  ],
+  "gain": 26.04,
+  "gain_range": [
+   16.3,
+   35.8
+  ],
+  "sheets": 93,
+  "cm2": 13.5,
+  "blocks": 7
+ },
+ {
+  "scroll": "PHerc. 1203",
+  "slices": "12,000-13,000",
+  "turns": "CW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 13.625,
+  "without_range": [
+   9.3,
+   16.9
+  ],
+  "with": 53.54,
+  "with_range": [
+   46.0,
+   59.5
+  ],
+  "gain": 39.91,
+  "gain_range": [
+   32.0,
+   44.0
+  ],
+  "sheets": 126,
+  "cm2": 18.6,
+  "blocks": 9
+ },
+ {
+  "scroll": "PHerc. 1218",
+  "slices": "6,000-7,000",
+  "turns": "CW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 7.398,
+  "without_range": [
+   5.4,
+   8.6
+  ],
+  "with": 28.185,
+  "with_range": [
+   15.8,
+   35.1
+  ],
+  "gain": 20.79,
+  "gain_range": [
+   9.7,
+   27.3
+  ],
+  "sheets": 85,
+  "cm2": 9.0,
+  "blocks": 7,
+  "rounded": {
+   "without": 5000
+  }
+ },
+ {
+  "scroll": "PHerc. 1218",
+  "slices": "9,500-10,500",
+  "turns": "CW",
+  "steps": 10000,
+  "without": 32.17,
+  "without_range": [
+   16.2,
+   37.6
+  ],
+  "with": 61.56,
+  "with_range": [
+   41.1,
+   68.8
+  ],
+  "gain": 29.39,
+  "gain_range": [
+   24.4,
+   32.8
+  ],
+  "sheets": 89,
+  "cm2": 10.0,
+  "computed_on": "graphics card"
+ },
+ {
+  "scroll": "PHerc. 1218",
+  "slices": "14,500-15,500",
+  "turns": "CW",
+  "steps": 10000,
+  "without": 28.53,
+  "without_range": [
+   21.9,
+   34.5
+  ],
+  "with": 57.76,
+  "with_range": [
+   48.0,
+   64.8
+  ],
+  "gain": 29.23,
+  "gain_range": [
+   25.1,
+   32.0
+  ],
+  "sheets": 111,
+  "cm2": 11.6,
+  "computed_on": "graphics card"
+ },
+ {
+  "scroll": "PHerc. 1447",
+  "slices": "5,000-7,000",
+  "turns": "ACW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 19.28,
+  "without_range": [
+   12.8,
+   30.1
+  ],
+  "with": 69.08,
+  "with_range": [
+   60.1,
+   83.9
+  ],
+  "gain": 49.8,
+  "gain_range": [
+   45.3,
+   58.3
+  ],
+  "sheets": 481,
+  "cm2": 63.0,
+  "blocks": 10,
+  "overlaps": "5,500-6,500"
+ },
+ {
+  "scroll": "PHerc. 1447",
+  "slices": "5,500-6,500",
+  "turns": "ACW",
+  "steps": 10000,
+  "without": 24.7,
+  "without_range": [
+   17.2,
+   39.3
+  ],
+  "with": 65.9,
+  "with_range": [
+   54.2,
+   86.2
+  ],
+  "gain": 41.2,
+  "gain_range": [
+   36.2,
+   51.1
+  ],
+  "sheets": 347,
+  "cm2": 36.4,
+  "computed_on": "graphics card"
+ },
+ {
+  "scroll": "PHerc. 1447",
+  "slices": "9,500-10,500",
+  "turns": "ACW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 29.13,
+  "without_range": [
+   21.4,
+   43.6
+  ],
+  "with": 67.54,
+  "with_range": [
+   56.9,
+   81.7
+  ],
+  "gain": 38.41,
+  "gain_range": [
+   33.4,
+   51.0
+  ],
+  "sheets": 160,
+  "cm2": 18.1,
+  "blocks": 6
+ },
+ {
+  "scroll": "PHerc. 1545",
+  "slices": "8,500-9,500",
+  "turns": "ACW",
+  "steps": 10000,
+  "without": 22.65,
+  "without_range": [
+   20.0,
+   26.1
+  ],
+  "with": 53.9,
+  "with_range": [
+   43.9,
+   60.4
+  ],
+  "gain": 31.25,
+  "gain_range": [
+   21.7,
+   37.9
+  ],
+  "sheets": 115,
+  "cm2": 14.1,
+  "computed_on": "graphics card"
+ },
+ {
+  "scroll": "PHerc. 1545",
+  "slices": "10,000-11,000",
+  "turns": "ACW",
+  "steps": 10000,
+  "without": 12.42,
+  "without_range": [
+   8.4,
+   15.7
+  ],
+  "with": 27.68,
+  "with_range": [
+   18.5,
+   35.3
+  ],
+  "gain": 15.26,
+  "gain_range": [
+   9.5,
+   20.5
+  ],
+  "sheets": 104,
+  "cm2": 13.4,
+  "computed_on": "graphics card"
+ },
+ {
+  "scroll": "PHerc. 1545",
+  "slices": "12,000-13,000",
+  "turns": "ACW",
+  "steps": 10000,
+  "computed_on": "processors",
+  "without": 13.697,
+  "without_range": [
+   7.8,
+   16.6
+  ],
+  "with": 29.956,
+  "with_range": [
+   20.4,
+   40.2
+  ],
+  "gain": 16.26,
+  "gain_range": [
+   10.5,
+   29.3
+  ],
+  "sheets": 105,
+  "cm2": 11.1,
+  "blocks": 9
+ }
+]

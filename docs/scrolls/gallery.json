@@ -1,0 +1,492 @@
+[
+ {
+  "scroll": "PHercMAN5",
+  "slice": 4258,
+  "joined_pieces": 206,
+  "patches": 408,
+  "sheet_cm": 56.9,
+  "cm2": 294.5,
+  "width_mm": 26.8,
+  "px": [
+   1184,
+   1394
+  ],
+  "seconds": 15
+ },
+ {
+  "scroll": "PHerc1299",
+  "slice": 6394,
+  "joined_pieces": 204,
+  "patches": 308,
+  "sheet_cm": 43.2,
+  "cm2": 330.6,
+  "width_mm": 29.8,
+  "px": [
+   1600,
+   1392
+  ],
+  "seconds": 16
+ },
+ {
+  "scroll": "PHerc0009B",
+  "slice": 4202,
+  "joined_pieces": 180,
+  "patches": 365,
+  "sheet_cm": 56.8,
+  "cm2": 380.2,
+  "width_mm": 49.7,
+  "px": [
+   392,
+   1600
+  ],
+  "seconds": 16
+ },
+ {
+  "scroll": "PHerc0490B",
+  "slice": 5326,
+  "joined_pieces": 373,
+  "patches": 469,
+  "sheet_cm": 65.4,
+  "cm2": 333.3,
+  "width_mm": 56.9,
+  "px": [
+   1372,
+   1600
+  ],
+  "seconds": 41
+ },
+ {
+  "scroll": "PHerc1667",
+  "slice": 4874,
+  "joined_pieces": 93,
+  "patches": 304,
+  "sheet_cm": 59.1,
+  "cm2": 480.2,
+  "width_mm": 21.6,
+  "px": [
+   1372,
+   1126
+  ],
+  "seconds": 8
+ },
+ {
+  "scroll": "PHerc0332",
+  "slice": 4538,
+  "joined_pieces": 176,
+  "patches": 459,
+  "sheet_cm": 97.8,
+  "cm2": 754.7,
+  "width_mm": 28.7,
+  "px": [
+   1046,
+   1498
+  ],
+  "seconds": 10
+ },
+ {
+  "scroll": "PHerc0490A",
+  "slice": 5826,
+  "joined_pieces": 699,
+  "patches": 1024,
+  "sheet_cm": 159.3,
+  "cm2": 863.9,
+  "width_mm": 60.7,
+  "px": [
+   1261,
+   1600
+  ],
+  "seconds": 33
+ },
+ {
+  "scroll": "PHerc0846B",
+  "slice": 7206,
+  "joined_pieces": 458,
+  "patches": 784,
+  "sheet_cm": 116.5,
+  "cm2": 1509.2,
+  "width_mm": 48.3,
+  "px": [
+   981,
+   1600
+  ],
+  "seconds": 21
+ },
+ {
+  "scroll": "PHerc0257",
+  "slice": 10238,
+  "joined_pieces": 461,
+  "patches": 707,
+  "sheet_cm": 107.4,
+  "cm2": 1439.7,
+  "width_mm": 37.3,
+  "px": [
+   1600,
+   1098
+  ],
+  "seconds": 21
+ },
+ {
+  "scroll": "PHerc0483B",
+  "slice": 6442,
+  "joined_pieces": 696,
+  "patches": 1255,
+  "sheet_cm": 188.5,
+  "cm2": 1290.4,
+  "width_mm": 60.0,
+  "px": [
+   1300,
+   1600
+  ],
+  "seconds": 34
+ },
+ {
+  "scroll": "PHerc0846A",
+  "slice": 6966,
+  "joined_pieces": 489,
+  "patches": 730,
+  "sheet_cm": 100.7,
+  "cm2": 1567.8,
+  "width_mm": 52.3,
+  "px": [
+   960,
+   1600
+  ],
+  "seconds": 19
+ },
+ {
+  "scroll": "PHerc1451",
+  "slice": 7810,
+  "joined_pieces": 281,
+  "patches": 656,
+  "sheet_cm": 109.4,
+  "cm2": 1774.6,
+  "width_mm": 33.3,
+  "px": [
+   1286,
+   1600
+  ],
+  "seconds": 13
+ },
+ {
+  "scroll": "PHercMANB",
+  "slice": 9550,
+  "joined_pieces": 213,
+  "patches": 893,
+  "sheet_cm": 187.6,
+  "cm2": 2488.0,
+  "width_mm": 58.3,
+  "px": [
+   1003,
+   1518
+  ],
+  "seconds": 42
+ },
+ {
+  "scroll": "PHerc0268",
+  "slice": 7290,
+  "joined_pieces": 615,
+  "patches": 1103,
+  "sheet_cm": 188.2,
+  "cm2": 1595.0,
+  "width_mm": 83.7,
+  "px": [
+   1337,
+   1600
+  ],
+  "seconds": 72
+ },
+ {
+  "scroll": "PHerc1218",
+  "slice": 11606,
+  "joined_pieces": 412,
+  "patches": 775,
+  "sheet_cm": 120.6,
+  "cm2": 1736.2,
+  "width_mm": 46.0,
+  "px": [
+   734,
+   1600
+  ],
+  "seconds": 16
+ },
+ {
+  "scroll": "PHerc0814",
+  "slice": 10070,
+  "joined_pieces": 393,
+  "patches": 639,
+  "sheet_cm": 87.2,
+  "cm2": 2282.8,
+  "width_mm": 36.7,
+  "px": [
+   1314,
+   1600
+  ],
+  "seconds": 14
+ },
+ {
+  "scroll": "PHerc1545",
+  "slice": 11194,
+  "joined_pieces": 296,
+  "patches": 453,
+  "sheet_cm": 68.9,
+  "cm2": 2344.2,
+  "width_mm": 45.2,
+  "px": [
+   849,
+   1600
+  ],
+  "seconds": 15
+ },
+ {
+  "scroll": "PHerc0826",
+  "slice": 8842,
+  "joined_pieces": 484,
+  "patches": 980,
+  "sheet_cm": 162.6,
+  "cm2": 2506.6,
+  "width_mm": 55.0,
+  "px": [
+   939,
+   1600
+  ],
+  "seconds": 23
+ },
+ {
+  "scroll": "PHerc0483A",
+  "slice": 7898,
+  "joined_pieces": 692,
+  "patches": 1165,
+  "sheet_cm": 156.2,
+  "cm2": 2107.3,
+  "width_mm": 56.2,
+  "px": [
+   919,
+   1600
+  ],
+  "seconds": 23
+ },
+ {
+  "scroll": "PHerc0358",
+  "slice": 7610,
+  "joined_pieces": 597,
+  "patches": 949,
+  "sheet_cm": 156.9,
+  "cm2": 2515.7,
+  "width_mm": 48.3,
+  "px": [
+   1600,
+   1462
+  ],
+  "seconds": 25
+ },
+ {
+  "scroll": "PHerc0813",
+  "slice": 9326,
+  "joined_pieces": 657,
+  "patches": 1091,
+  "sheet_cm": 163.7,
+  "cm2": 2564.9,
+  "width_mm": 43.7,
+  "px": [
+   1600,
+   1388
+  ],
+  "seconds": 25
+ },
+ {
+  "scroll": "PHerc0211",
+  "slice": 10194,
+  "joined_pieces": 468,
+  "patches": 1061,
+  "sheet_cm": 186.8,
+  "cm2": 2912.6,
+  "width_mm": 52.4,
+  "px": [
+   890,
+   1600
+  ],
+  "seconds": 20
+ },
+ {
+  "scroll": "PHerc0841",
+  "slice": 9838,
+  "joined_pieces": 473,
+  "patches": 1094,
+  "sheet_cm": 214.9,
+  "cm2": 2876.5,
+  "width_mm": 30.9,
+  "px": [
+   1600,
+   964
+  ],
+  "seconds": 22
+ },
+ {
+  "scroll": "PHerc1203",
+  "slice": 10234,
+  "joined_pieces": 497,
+  "patches": 844,
+  "sheet_cm": 138.9,
+  "cm2": 3231.1,
+  "width_mm": 41.5,
+  "px": [
+   1379,
+   1600
+  ],
+  "seconds": 19
+ },
+ {
+  "scroll": "PHerc0175B",
+  "slice": 8034,
+  "joined_pieces": 858,
+  "patches": 1561,
+  "sheet_cm": 279.1,
+  "cm2": 2829.0,
+  "width_mm": 64.7,
+  "px": [
+   1401,
+   1600
+  ],
+  "seconds": 42
+ },
+ {
+  "scroll": "PHerc0343",
+  "slice": 8982,
+  "joined_pieces": 545,
+  "patches": 1025,
+  "sheet_cm": 195.2,
+  "cm2": 2974.9,
+  "width_mm": 57.9,
+  "px": [
+   1124,
+   1600
+  ],
+  "seconds": 30
+ },
+ {
+  "scroll": "PHerc0191",
+  "slice": 9998,
+  "joined_pieces": 616,
+  "patches": 1117,
+  "sheet_cm": 182.5,
+  "cm2": 3438.8,
+  "width_mm": 53.3,
+  "px": [
+   1487,
+   1600
+  ],
+  "seconds": 31
+ },
+ {
+  "scroll": "PHerc0306B",
+  "slice": 7950,
+  "joined_pieces": 954,
+  "patches": 2514,
+  "sheet_cm": 460.1,
+  "cm2": 3718.0,
+  "width_mm": 55.3,
+  "px": [
+   1383,
+   1600
+  ],
+  "seconds": 33
+ },
+ {
+  "scroll": "PHerc0125",
+  "slice": 10866,
+  "joined_pieces": 723,
+  "patches": 1403,
+  "sheet_cm": 234.9,
+  "cm2": 4238.6,
+  "width_mm": 63.1,
+  "px": [
+   760,
+   1600
+  ],
+  "seconds": 22
+ },
+ {
+  "scroll": "PHerc0175A",
+  "slice": 6378,
+  "joined_pieces": 914,
+  "patches": 3037,
+  "sheet_cm": 614.4,
+  "cm2": 4493.4,
+  "width_mm": 60.0,
+  "px": [
+   1399,
+   1600
+  ],
+  "seconds": 39
+ },
+ {
+  "scroll": "PHerc0139",
+  "slice": 10250,
+  "joined_pieces": 640,
+  "patches": 2075,
+  "sheet_cm": 444.4,
+  "cm2": 5773.4,
+  "width_mm": 49.1,
+  "px": [
+   1402,
+   1600
+  ],
+  "seconds": 27
+ },
+ {
+  "scroll": "PHerc1447",
+  "slice": 12150,
+  "joined_pieces": 513,
+  "patches": 1587,
+  "sheet_cm": 339.5,
+  "cm2": 5462.5,
+  "width_mm": 52.9,
+  "px": [
+   967,
+   1531
+  ],
+  "seconds": 26
+ },
+ {
+  "scroll": "PHercParis4",
+  "slice": 9702,
+  "joined_pieces": 1036,
+  "patches": 2213,
+  "sheet_cm": 349.4,
+  "cm2": 7571.2,
+  "width_mm": 56.8,
+  "px": [
+   1364,
+   1600
+  ],
+  "seconds": 31
+ },
+ {
+  "scroll": "PHerc0800",
+  "slice": 12150,
+  "joined_pieces": 832,
+  "patches": 2077,
+  "sheet_cm": 410.3,
+  "cm2": 6735.2,
+  "width_mm": 43.6,
+  "px": [
+   1600,
+   1078
+  ],
+  "seconds": 36
+ },
+ {
+  "scroll": "PHercParis3",
+  "slice": 8594,
+  "joined_pieces": 1547,
+  "patches": 2925,
+  "sheet_cm": 527.8,
+  "cm2": 9436.7,
+  "width_mm": 87.2,
+  "px": [
+   1077,
+   1600
+  ],
+  "seconds": 53
+ }
+]

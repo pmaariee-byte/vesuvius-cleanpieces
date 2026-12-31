@@ -1,0 +1,21 @@
+[
+{"scroll": "PHerc. 0813", "slices": "6,000-7,000", "pieces": "without", "graphics_card": 7.2, "processors": 6.62},
+{"scroll": "PHerc. 0813", "slices": "6,000-7,000", "pieces": "with", "graphics_card": 24.04, "processors": 26.54},
+{"scroll": "PHerc. 0813", "slices": "10,500-11,500", "pieces": "without", "graphics_card": 16.64, "processors": 17.93},
+{"scroll": "PHerc. 0813", "slices": "10,500-11,500", "pieces": "with", "graphics_card": 45.06, "processors": 44.56},
+{"scroll": "PHerc. 0826", "slices": "10,500-11,500", "pieces": "without", "graphics_card": 14.12, "processors": 14.79},
+{"scroll": "PHerc. 0826", "slices": "10,500-11,500", "pieces": "with", "graphics_card": 35.21, "processors": 39.1},
+{"scroll": "PHerc. 0826", "slices": "11,500-12,500", "pieces": "without", "graphics_card": 14.78, "processors": 15.65},
+{"scroll": "PHerc. 0826", "slices": "11,500-12,500", "pieces": "with", "graphics_card": 31.75, "processors": 34.95},
+{"scroll": "PHerc. 1203", "slices": "4,500-5,500", "pieces": "without", "graphics_card": 25.13, "processors": 24.57},
+{"scroll": "PHerc. 1203", "slices": "4,500-5,500", "pieces": "with", "graphics_card": 49.6, "processors": 50.6},
+{"scroll": "PHerc. 1203", "slices": "12,000-13,000", "pieces": "without", "graphics_card": 12.73, "processors": 13.51},
+{"scroll": "PHerc. 1203", "slices": "12,000-13,000", "pieces": "with", "graphics_card": 57.23, "processors": 52.61},
+{"scroll": "PHerc. 1218", "slices": "9,500-10,500", "pieces": "without", "graphics_card": 32.17, "processors": 30.91},
+{"scroll": "PHerc. 1218", "slices": "9,500-10,500", "pieces": "with", "graphics_card": 61.56, "processors": 59.91},
+{"scroll": "PHerc. 1218", "slices": "14,500-15,500", "pieces": "without", "graphics_card": 28.53, "processors": 28.59},
+{"scroll": "PHerc. 1218", "slices": "14,500-15,500", "pieces": "with", "graphics_card": 57.76, "processors": 56.6},
+{"scroll": "PHerc. 1447", "slices": "5,500-6,500", "pieces": "with", "graphics_card": 65.9, "processors": 66.09},
+{"scroll": "PHerc. 1545", "slices": "8,500-9,500", "pieces": "with", "graphics_card": 53.9, "processors": 52.87},
+{"scroll": "PHerc. 1545", "slices": "10,000-11,000", "pieces": "with", "graphics_card": 27.68, "processors": 28.65}
+]

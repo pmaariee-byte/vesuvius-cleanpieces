@@ -1,0 +1,24 @@
+{
+ "what": "Windows of the prize scrolls that were started and are not in prize.json, because one or both of their two fits were not over when the tables were closed. without, with: the share (%) of hidden sheet area on one winding of the fit that is over",
+ "closed": "31 December 2026, 22:00 IST",
+ "windows": [
+  {"scroll": "PHerc. 0211", "slices": "7,000-8,000", "without": 11.54, "with": null},
+  {"scroll": "PHerc. 0800", "slices": "9,500-10,500", "without": null, "with": 63.04},
+  {"scroll": "PHerc. 1447", "slices": "11,000-12,000", "without": null, "with": 78.95},
+  {"scroll": "PHerc. 1545", "slices": "4,500-5,500", "without": 25.15, "with": null}
+ ],
+ "neither_over": [
+  {"scroll": "PHerc. 0800", "slices": "12,500-13,500"},
+  {"scroll": "PHerc. 1447", "slices": "4,000-5,000"},
+  {"scroll": "PHerc. 1447", "slices": "7,500-8,500"},
+  {"scroll": "PHerc. 1447", "slices": "13,000-14,000"},
+  {"scroll": "PHerc. 1447", "slices": "14,000-15,000"}
+ ],
+ "other_direction": [
+  {"scroll": "PHerc. 0125", "slices": "6,500-7,500"},
+  {"scroll": "PHerc. 0125", "slices": "10,500-11,500"},
+  {"scroll": "PHerc. 0125", "slices": "12,500-13,500"},
+  {"scroll": "PHerc. 1203", "slices": "6,500-7,500"},
+  {"scroll": "PHerc. 1203", "slices": "9,500-10,500"}
+ ]
+}

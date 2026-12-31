@@ -1,0 +1,529 @@
+{
+ "program": "fit/last_step.py",
+ "setting": "chosen on Scroll 1, slices 9,900-10,900, with automatic fibres; for the best twenty the hidden marks of that window were read before it was fixed. Since then it is left as it is",
+ "pooled_gain_strips_fit": 7.66,
+ "pooled_gain_strips_fit_range": [
+  6.57,
+  8.81
+ ],
+ "pieces_minus_all_strips": 6.46,
+ "pieces_minus_all_strips_range": [
+  5.41,
+  7.5
+ ],
+ "windows": [
+  {
+   "scroll": "PHerc. 1218",
+   "slices": "9,500-10,500",
+   "sheets": 89,
+   "strips_fit": {
+    "before": 65.44,
+    "after": 73.12,
+    "gain": 7.68,
+    "gain_range": [
+     4.11,
+     10.57
+    ],
+    "turned_pieces_gain": 0.32,
+    "pieces_followed": [
+     62.96,
+     73.43
+    ],
+    "folded_pct": 0.018,
+    "moved_onto_all_strips_gain": 0.58,
+    "moved_onto_as_many_strip_points_gain": 0.63,
+    "without_the_6_voxel_limit": [
+     72.62,
+     80.09
+    ],
+    "on_written_surfaces": {
+     "every_voxels": 10,
+     "before": 65.98,
+     "after": 71.99,
+     "gain": 6.01,
+     "gain_range": [
+      3.46,
+      6.86
+     ]
+    }
+   },
+   "both_fit": {
+    "before": 72.35,
+    "after": 80.53,
+    "gain": 8.18,
+    "gain_range": [
+     5.12,
+     9.37
+    ],
+    "turned_pieces_gain": -3.36,
+    "pieces_followed": [
+     73.26,
+     81.46
+    ],
+    "folded_pct": 0.015,
+    "on_written_surfaces": {
+     "every_voxels": 10,
+     "before": 71.07,
+     "after": 78.42,
+     "gain": 7.35,
+     "gain_range": [
+      4.91,
+      9.75
+     ]
+    }
+   }
+  },
+  {
+   "scroll": "PHerc. 1218",
+   "slices": "14,500-15,500",
+   "sheets": 111,
+   "strips_fit": {
+    "before": 67.72,
+    "after": 74.68,
+    "gain": 6.96,
+    "gain_range": [
+     5.5,
+     8.3
+    ],
+    "turned_pieces_gain": 0.56,
+    "pieces_followed": [
+     63.84,
+     71.81
+    ],
+    "folded_pct": 0.01,
+    "moved_onto_all_strips_gain": 1.09,
+    "moved_onto_as_many_strip_points_gain": 0.14,
+    "without_the_6_voxel_limit": [
+     74.71,
+     81.15
+    ],
+    "on_written_surfaces": {
+     "every_voxels": 10,
+     "before": 67.18,
+     "after": 72.29,
+     "gain": 5.11,
+     "gain_range": [
+      4.27,
+      6.36
+     ],
+     "turned_pieces_gain": 0.49
+    }
+   },
+   "both_fit": {
+    "before": 69.15,
+    "after": 74.72,
+    "gain": 5.57,
+    "gain_range": [
+     3.36,
+     7.72
+    ],
+    "turned_pieces_gain": 0.2,
+    "pieces_followed": [
+     71.74,
+     78.79
+    ],
+    "folded_pct": 0.007,
+    "on_written_surfaces": {
+     "every_voxels": 10,
+     "before": 68.49,
+     "after": 72.97,
+     "gain": 4.48,
+     "gain_range": [
+      2.9,
+      5.93
+     ],
+     "turned_pieces_gain": 0.25
+    }
+   }
+  },
+  {
+   "scroll": "PHerc. 0826",
+   "slices": "10,500-11,500",
+   "sheets": 108,
+   "strips_fit": {
+    "before": 61.09,
+    "after": 68.46,
+    "gain": 7.37,
+    "gain_range": [
+     5.9,
+     9.91
+    ],
+    "turned_pieces_gain": -1.34,
+    "pieces_followed": [
+     55.88,
+     63.35
+    ],
+    "folded_pct": 0.068,
+    "moved_onto_all_strips_gain": 0.84,
+    "moved_onto_as_many_strip_points_gain": -0.02,
+    "without_the_6_voxel_limit": [
+     74.42,
+     82.21
+    ],
+    "on_written_surfaces": {
+     "every_voxels": 10,
+     "before": 60.28,
+     "after": 66.83,
+     "gain": 6.55,
+     "gain_range": [
+      5.66,
+      8.18
+     ],
+     "turned_pieces_gain": -0.68
+    }
+   },
+   "both_fit": {
+    "before": 61.49,
+    "after": 69.06,
+    "gain": 7.57,
+    "gain_range": [
+     5.95,
+     9.73
+    ],
+    "turned_pieces_gain": -0.72,
+    "pieces_followed": [
+     61.23,
+     68.37
+    ],
+    "folded_pct": 0.076,
+    "on_written_surfaces": {
+     "every_voxels": 10,
+     "before": 60.6,
+     "after": 67.31,
+     "gain": 6.71,
+     "gain_range": [
+      5.35,
+      9.58
+     ],
+     "turned_pieces_gain": -0.09
+    }
+   }
+  },
+  {
+   "scroll": "PHerc. 0826",
+   "slices": "11,500-12,500",
+   "sheets": 133,
+   "strips_fit": {
+    "before": 55.72,
+    "after": 64.14,
+    "gain": 8.42,
+    "gain_range": [
+     5.79,
+     10.25
+    ],
+    "turned_pieces_gain": 1.0,
+    "pieces_followed": [
+     59.26,
+     69.32
+    ],
+    "folded_pct": 0.097,
+    "moved_onto_all_strips_gain": 2.1,
+    "moved_onto_as_many_strip_points_gain": 0.11,
+    "without_the_6_voxel_limit": [
+     75.26,
+     82.82
+    ],
+    "on_written_surfaces": {
+     "every_voxels": 10,
+     "before": 55.23,
+     "after": 62.89,
+     "gain": 7.65,
+     "gain_range": [
+      4.95,
+      9.58
+     ],
+     "turned_pieces_gain": 1.04
+    }
+   },
+   "both_fit": {
+    "before": 59.63,
+    "after": 66.77,
+    "gain": 7.14,
+    "gain_range": [
+     5.11,
+     8.2
+    ],
+    "turned_pieces_gain": -0.56,
+    "pieces_followed": [
+     65.95,
+     73.76
+    ],
+    "folded_pct": 0.076,
+    "on_written_surfaces": {
+     "every_voxels": 10,
+     "before": 59.22,
+     "after": 65.36,
+     "gain": 6.14,
+     "gain_range": [
+      4.15,
+      7.55
+     ],
+     "turned_pieces_gain": -0.73
+    }
+   }
+  }
+ ],
+ "other_fits": [
+  {
+   "scroll": "PHerc. 1447",
+   "slices": "5,500-6,500",
+   "fit": "pieces",
+   "before": 66.09,
+   "after": 67.37,
+   "gain": 1.28,
+   "gain_range": [
+    0.52,
+    2.33
+   ],
+   "turned_pieces_gain": -1.65,
+   "pieces_followed": [
+    88.57,
+    89.87
+   ],
+   "folded_pct": 0.009
+  },
+  {
+   "scroll": "PHerc. 1203",
+   "slices": "12,000-13,000",
+   "fit": "pieces",
+   "before": 52.61,
+   "after": 52.99,
+   "gain": 0.39,
+   "gain_range": [
+    0.23,
+    0.45
+   ],
+   "turned_pieces_gain": -0.96,
+   "pieces_followed": [
+    87.16,
+    87.45
+   ],
+   "folded_pct": 0.009
+  },
+  {
+   "scroll": "PHerc. 1218",
+   "slices": "9,500-10,500",
+   "fit": "the organisers' winding model",
+   "before": 35.04,
+   "after": 35.58,
+   "gain": 0.54,
+   "gain_range": [
+    0.04,
+    1.57
+   ],
+   "turned_pieces_gain": 0.16,
+   "pieces_followed": [
+    35.09,
+    37.18
+   ],
+   "folded_pct": 0.001
+  },
+  {
+   "scroll": "PHerc. 1218",
+   "slices": "9,500-10,500",
+   "fit": "the organisers' winding model and the pieces",
+   "before": 52.51,
+   "after": 52.94,
+   "gain": 0.43,
+   "gain_range": [
+    -0.04,
+    0.82
+   ],
+   "turned_pieces_gain": 0.3,
+   "pieces_followed": [
+    87.38,
+    87.54
+   ],
+   "folded_pct": 0.006
+  }
+ ],
+ "one_shift": {
+  "what": "one constant shift of all windings of a window, -0.5 to +0.5 turn in steps of 0.05 (+: every point counts that much further out), read like the last step; the best is chosen WITH the test sheets, so it is the most that one shift can bring, no method. The means are over the windows, not by area; ranges: blocks of 1,500 voxels drawn again within each window, 4,000 times",
+  "tried": 21,
+  "windows": [
+   {
+    "line": 9102,
+    "scroll": "PHerc. 1218",
+    "slices": "9,500-10,500",
+    "before": 65.439,
+    "best_shift_turns": 0.25,
+    "with_it": 73.68,
+    "gain": 8.241,
+    "gain_range": [
+     -5.78,
+     14.38
+    ],
+    "step_gain": 7.684,
+    "step_beyond_it": -0.557,
+    "step_beyond_it_range": [
+     -6.95,
+     10.15
+    ],
+    "shares": {
+     "-0.50": 64.6,
+     "-0.45": 60.62,
+     "-0.40": 57.71,
+     "-0.35": 55.51,
+     "-0.30": 55.22,
+     "-0.25": 54.13,
+     "-0.20": 56.77,
+     "-0.15": 59.34,
+     "-0.10": 62.5,
+     "-0.05": 64.64,
+     "+0.00": 65.44,
+     "+0.05": 66.98,
+     "+0.10": 68.69,
+     "+0.15": 70.47,
+     "+0.20": 71.93,
+     "+0.25": 73.68,
+     "+0.30": 72.92,
+     "+0.35": 71.39,
+     "+0.40": 70.78,
+     "+0.45": 68.38,
+     "+0.50": 64.6
+    }
+   },
+   {
+    "line": 9104,
+    "scroll": "PHerc. 1218",
+    "slices": "14,500-15,500",
+    "before": 67.722,
+    "best_shift_turns": 0.05,
+    "with_it": 68.403,
+    "gain": 0.681,
+    "gain_range": [
+     -0.99,
+     1.94
+    ],
+    "step_gain": 6.955,
+    "step_beyond_it": 6.274,
+    "step_beyond_it_range": [
+     4.59,
+     7.75
+    ],
+    "shares": {
+     "-0.50": 57.76,
+     "-0.45": 55.67,
+     "-0.40": 54.84,
+     "-0.35": 55.81,
+     "-0.30": 54.91,
+     "-0.25": 55.87,
+     "-0.20": 57.96,
+     "-0.15": 60.71,
+     "-0.10": 63.67,
+     "-0.05": 65.96,
+     "+0.00": 67.72,
+     "+0.05": 68.4,
+     "+0.10": 68.04,
+     "+0.15": 68.35,
+     "+0.20": 66.86,
+     "+0.25": 65.52,
+     "+0.30": 63.18,
+     "+0.35": 62.17,
+     "+0.40": 61.42,
+     "+0.45": 59.73,
+     "+0.50": 57.76
+    }
+   },
+   {
+    "line": 9106,
+    "scroll": "PHerc. 0826",
+    "slices": "10,500-11,500",
+    "before": 61.093,
+    "best_shift_turns": 0.1,
+    "with_it": 63.118,
+    "gain": 2.025,
+    "gain_range": [
+     1.22,
+     4.65
+    ],
+    "step_gain": 7.37,
+    "step_beyond_it": 5.346,
+    "step_beyond_it_range": [
+     3.12,
+     8.32
+    ],
+    "shares": {
+     "-0.50": 49.59,
+     "-0.45": 47.77,
+     "-0.40": 48.53,
+     "-0.35": 49.56,
+     "-0.30": 50.82,
+     "-0.25": 51.17,
+     "-0.20": 52.79,
+     "-0.15": 53.3,
+     "-0.10": 56.01,
+     "-0.05": 58.87,
+     "+0.00": 61.09,
+     "+0.05": 62.73,
+     "+0.10": 63.12,
+     "+0.15": 62.43,
+     "+0.20": 61.54,
+     "+0.25": 60.74,
+     "+0.30": 59.46,
+     "+0.35": 57.3,
+     "+0.40": 54.28,
+     "+0.45": 51.82,
+     "+0.50": 49.59
+    }
+   },
+   {
+    "line": 9108,
+    "scroll": "PHerc. 0826",
+    "slices": "11,500-12,500",
+    "before": 55.717,
+    "best_shift_turns": 0.2,
+    "with_it": 60.181,
+    "gain": 4.463,
+    "gain_range": [
+     0.59,
+     6.84
+    ],
+    "step_gain": 8.418,
+    "step_beyond_it": 3.954,
+    "step_beyond_it_range": [
+     1.28,
+     6.11
+    ],
+    "shares": {
+     "-0.50": 47.56,
+     "-0.45": 44.83,
+     "-0.40": 43.74,
+     "-0.35": 43.06,
+     "-0.30": 42.91,
+     "-0.25": 44.3,
+     "-0.20": 46.26,
+     "-0.15": 48.56,
+     "-0.10": 51.4,
+     "-0.05": 53.53,
+     "+0.00": 55.72,
+     "+0.05": 57.1,
+     "+0.10": 58.91,
+     "+0.15": 59.87,
+     "+0.20": 60.18,
+     "+0.25": 59.92,
+     "+0.30": 58.45,
+     "+0.35": 55.94,
+     "+0.40": 53.51,
+     "+0.45": 51.13,
+     "+0.50": 47.56
+    }
+   }
+  ],
+  "gain": 3.853,
+  "gain_range": [
+   0.3,
+   5.8
+  ],
+  "step_gain": 7.607,
+  "step_gain_range": [
+   6.4,
+   8.9
+  ],
+  "step_beyond_it": 3.754,
+  "step_beyond_it_range": [
+   1.8,
+   6.6
+  ]
+ }
+}

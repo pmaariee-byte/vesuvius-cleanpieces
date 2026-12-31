@@ -1,0 +1,23 @@
+{
+ "scroll": "PHerc. 1218",
+ "slices": "9,500-10,500",
+ "turns": "CW",
+ "steps": 10000,
+ "sheets": 89,
+ "cm2": 10.0,
+ "computed_on": "processors",
+ "model": "scrollprize/winding_surface_model_v3",
+ "pairs_a_step": [48000, 128000],
+ "pairs_a_step_means": "pairs a step of each of the two kinds that the model gives the fit: here, and in villa's own settings",
+ "cubes_read_pct": 86,
+ "rays": 214807,
+ "crossings": 1325062,
+ "model_alone": {"share": 35.04, "at_least_half": 20},
+ "model_and_pieces": {"share": 52.51, "at_least_half": 45},
+ "model_and_mirrored_pieces": {"share": 13.07, "at_least_half": 1},
+ "pieces_gain": 17.47,
+ "pieces_gain_range_sheets": [12.4, 22.6],
+ "pieces_gain_range_blocks": [13.5, 20.2],
+ "mirrored_gain": -21.96,
+ "mirrored_gain_range_sheets": [-25.6, -18.3]
+}

@@ -1,0 +1,96 @@
+[
+ {
+  "scroll": "PHerc. 0139",
+  "slices": "9,500-10,500",
+  "turns": "ACW",
+  "steps": 10000,
+  "seed": 1,
+  "computed_on": "processors",
+  "fibres": 117,
+  "pieces": 126,
+  "pieces_along": 37,
+  "pieces_up": 89,
+  "points": 33098,
+  "metres": 2.54,
+  "um_between_points": 77,
+  "cubes": 136,
+  "all": {
+   "half": {
+    "without": 30.1,
+    "with": 47.3,
+    "gain": 17.2,
+    "gain_range": [
+     12.8,
+     21.5
+    ]
+   },
+   "quarter": {
+    "without": 16.0,
+    "with": 28.9,
+    "gain": 12.8,
+    "gain_range": [
+     9.7,
+     16.0
+    ]
+   }
+  },
+  "up": {
+   "half": {
+    "without": 37.4,
+    "with": 66.8,
+    "gain": 29.5,
+    "gain_range": [
+     21.8,
+     36.7
+    ]
+   },
+   "quarter": {
+    "without": 20.8,
+    "with": 41.5,
+    "gain": 20.7,
+    "gain_range": [
+     15.0,
+     26.2
+    ]
+   }
+  },
+  "along": {
+   "half": {
+    "without": 23.3,
+    "with": 28.4,
+    "gain": 5.0,
+    "gain_range": [
+     0.5,
+     9.8
+    ]
+   },
+   "quarter": {
+    "without": 11.6,
+    "with": 16.6,
+    "gain": 5.1,
+    "gain_range": [
+     1.9,
+     8.4
+    ]
+   }
+  },
+  "read_percent": {
+   "without": 94.0,
+   "with": 91.8
+  },
+  "over_3_windings_not_scored": {
+   "without": 11864,
+   "with": 6539
+  },
+  "torn_squares_taken_out_percent": {
+   "without": 5.63,
+   "with": 9.6
+  },
+  "turned_by_90_degrees": {
+   "asked": 15,
+   "true": 25.6,
+   "turned": 18.8
+  },
+  "source": "https://huggingface.co/buckets/scrollprize/datasets, folder spiral/PHerc0139/fibers"
+ }
+]

@@ -1,0 +1,27 @@
+# fit
+
+The organisers' spiral fit with the pieces: `fit_scroll.py`, `make_inputs.py`; how to run them stands in docs/DETAILS.md.
+
+## unroll.py: pieces, fibre strips, fit and last step in one command
+
+    python fit/unroll.py PHerc1218 --z 9500
+
+On a fresh Linux machine as root with four processors and 16 GB of memory; no graphics card. 10,000 steps take 7 to 15 hours, on slow processors up to 28. `--try` makes six steps, to see that everything runs. More: docs/DETAILS.md, "Pieces, fibre strips and the last step in one command".
+
+## last_step.py: move a finished fit onto the pieces, without training
+
+    python fit/last_step.py fit_out/out/state.npz --pieces pieces/PHerc1218.parquet --out moved --villa villa/spiral-fitting
+
+One smooth shift brings each piece closer to a single winding. It writes the moved windings (tifxyz) and `last_step.json`: pieces followed before and after, folded cells, size of the moves. Where more than 0.5 % of the cells would fold or nearly do, they are held open at a quarter of their height; above 5 % it stops.
+A checkpoint of the organisers' `fit_spiral.py` also works, with `--umbilicus umbilicus.json`; one that a graphics card made is read the way the card read it. `--score` reads the public test sheets before and after.
+**Time:** 6 to 8 minutes for the step, 12 with the download, the scoring and the control, for 1,000 slices on 4 processors; no graphics card.
+**Measured:** on eight fits with public fibre strips on two scrolls +5.6 to +8.4 points of hidden sheet area on one winding (docs/DETAILS.md, "The last step"). A fit that had the pieces alone follows them closely already: +0.4 and +1.3; with the organisers' winding model +0.4 and +0.5.
+
+**On the organisers' own fit of PHerc. 0332 (FR20)**, with their hand-traced lines read before and after (`--lines`). Fetch their two files yourself, their terms hold (https://dl.ash2txt.org/LICENSE.txt); the first is 2.27 GB:
+
+    curl -O https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505/fr20/results/s1/checkpoint_fitted.ckpt
+    curl -O https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505/umbilicus/umbilicus.json
+    python packs/get.py PHerc0332
+    python fit/last_step.py checkpoint_fitted.ckpt --umbilicus umbilicus.json --pieces pieces/PHerc0332.parquet --out moved --lines
+
+On four processors it takes 20 minutes and 6 GB of memory; the two figures come after two and a half minutes. What came out: docs/DETAILS.md, "The last step on the organisers' own fit of PHerc. 0332".
