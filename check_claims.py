@@ -85,7 +85,7 @@ def agree(root, R):
     for r in J('cross_all')['scrolls']:
         if (r['scroll'], r['slices']) not in of or not r['followed_without'] < r['followed_with'] <= r['test_sheets']: bad.append(f'{row(r)}: the counts of cross_all.json')
     for r in J('piece_windings')['windows']:
-        if not (r['with_a_number'] <= r['pieces'] and r['range'][0] <= r['wrong_pct'] <= r['range'][1] < r['by_chance_pct']): bad.append(f'{row(r)}: the numbers of the pieces in piece_windings.json')
+        if not (r['with_a_number'] <= r['pieces'] and (r['wrong_pct'] is None or r['range'][0] <= r['wrong_pct'] <= r['range'][1] < r['by_chance_pct'])): bad.append(f'{row(r)}: the numbers of the pieces in piece_windings.json')
     for r in O:
         if r['test_sheets'] not in ('older', 'larger') or (r['test_sheets'] == 'older') != r['scroll'].endswith('0139'): bad.append(f'{row(r)}: the set of test sheets in others.json')
     D = J('pressed')
@@ -96,7 +96,7 @@ def agree(root, R):
         for k in ('model', 'traces', 'pieces'): same(r[k], sum(r['arcs_marks_fibres'][k]) / 3, f"inputs.json, {r['window']}, {k} and the mean of its three kinds", .06)
         g, a, b = r['pieces_minus_traces']; same(r['pieces'] - r['traces'], g, f"inputs.json, {r['window']}, pieces minus traces", .11)
         if not a <= g <= b: bad.append(f"inputs.json, {r['window']}: pieces minus traces lies outside its range")
-    D = J('last_step')['one_shift']; fits = {(w['scroll'], w['slices']): w for w in J('last_step')['windows'] + N}
+    D = J('last_step')['one_shift']; fits = {(w['scroll'], w['slices']): w for w in J('last_step')['windows'] + [r for r in N if r.get('wave') != 5]}          # wave 5: longer fits of windows that have their own row
     for w in D['windows'] if D else []:
         n, s = f"last_step.json, one_shift, {w['scroll']}, {w['slices']}", fits[w['scroll'], w['slices']]['strips_fit']; same(w['before'], s['before'], n + ', before', .06); same(w['step_gain'], s['gain'], n + ', the gain of the step', .06); same(w['with_it'] - w['before'], w['gain'], n + ', gain', .002); same(w['before'] + w['step_gain'] - w['with_it'], w['step_beyond_it'], n + ', the step beyond the shift', .003); same(max(w['shares'].values()), w['with_it'], n + ', the best share', .006)
     if os.path.exists(os.path.join(root, 'docs', 'finer.json')):

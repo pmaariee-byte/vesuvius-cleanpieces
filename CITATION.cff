@@ -1,9 +1,10 @@
 cff-version: 1.2.0
-message: "If you use these pieces, please credit: Arathy P M, cleanpieces (2026)."
+message: "If you use the pieces, the unrolled windows, the figures or the code, please credit: Arathy P M, cleanpieces (2026), https://github.com/pmaariee-byte/vesuvius-cleanpieces."
 title: "cleanpieces: clean single-sheet pieces of papyrus from Herculaneum scans"
 type: software
 authors:
   - name: "Arathy P M"
+repository-code: "https://github.com/pmaariee-byte/vesuvius-cleanpieces"
 license: MIT
 preferred-citation:
   type: data
@@ -11,4 +12,5 @@ preferred-citation:
   authors:
     - name: "Arathy P M"
   year: 2026
+  url: "https://github.com/pmaariee-byte/vesuvius-cleanpieces"
   license: CC-BY-NC-4.0
