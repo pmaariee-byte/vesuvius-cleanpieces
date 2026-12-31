@@ -16,6 +16,8 @@ NO_STRIPS = ("PHerc1447",)          # the public strips cover the other scrolls 
 MARK = "/tmp/env/unroll_is"          # says for which fit MADE is
 NEEDS = 16          # GB of memory for a fit; such a machine shows about 15.6
 LINUX = sys.platform.startswith("linux")
+LESS = 'Nothing has been fetched. Moving a finished fit onto the pieces needs much less, 6 GB of free memory and no root: see "Try it in 12 minutes" in the README.'
+TOO_LARGE = {"PHerc0268": "17.7 GB"}          # memory that the fit alone took in a try of six steps, slices 5,500 to 6,500
 
 
 def say(*a): print(f"[{(time.time() - T0) / 60:6.1f} min]", *a, flush=True)
@@ -73,12 +75,19 @@ def received():
     except (OSError, ValueError, IndexError): return 0
 
 
+def scroll_name(s):
+    """PHerc1218, also written "PHerc. 1218" or 1218"""
+    n = "PHerc" + s.lower().replace("pherc", "").strip(". ").upper()
+    if n in TOO_LARGE: raise argparse.ArgumentTypeError(f"the fit of {n} alone needs {TOO_LARGE[n]} of memory, more than the {NEEDS} GB that this command is made for; its pieces are there all the same (packs/get.py {n})")
+    return n
+
+
 def is_this_machine_enough():
     """said before anything is fetched: a fit with too little memory is ended by the machine after some minutes, without a word"""
     m, n = memory(), processors()
-    if not LINUX: stop("the fit needs a Linux machine as root, or a container. With --fit STATE this machine can run the last step on a finished fit")
-    if getattr(os, "geteuid", lambda: 0)(): say("NOTE: this is not root. The packages that the fit needs can not be installed then; if they are missing, it will stop")
-    if 0 < m < NEEDS - 1 and not os.environ.get("ANY_MEMORY"): stop(f"this machine has {m:.1f} GB of memory, {NEEDS} GB are needed for a fit. (ANY_MEMORY=1 in front of the command: try it all the same.)")
+    if not LINUX: stop(f"this is not a Linux machine. The fit installs its programs with apt-get and needs a Linux machine as root (a cloud machine, a notebook session or a container), with 4 processors and {NEEDS} GB of memory. {LESS}")
+    if getattr(os, "geteuid", lambda: 0)(): say("NOTE: you are not root here. The fit installs packages with apt-get; if one is missing and can not be installed, it will stop")
+    if 0 < m < NEEDS - 1 and not os.environ.get("ANY_MEMORY"): stop(f"this machine has {m:.1f} GB of memory, {NEEDS} GB are needed for a fit. {LESS} To try the fit all the same, put ANY_MEMORY=1 in front of the command.")
     if n < 4: say(f"NOTE: this machine has {n} processor{'s' * (n > 1)}. On four, 10,000 steps take 7 to 28 hours; here about {4 / n:.2g} times as long, {28 / n:.0f} to {112 / n:.0f} hours")
 
 
@@ -118,11 +127,13 @@ def the_last_step(a, state, pack):
 
 
 def main(argv=None):
-    A = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); A.add_argument("scroll", choices=sorted(SCROLLS)); A.add_argument("--z", type=int, help="the first slice (default: a window of docs/DETAILS.md)"); A.add_argument("--height", type=int, default=1000, help="how many slices (default 1,000)")
+    A = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); A.add_argument("scroll", type=scroll_name, choices=sorted(SCROLLS)); A.add_argument("--z", type=int, help="the first slice (default: a window of docs/DETAILS.md)"); A.add_argument("--height", type=int, default=1000, help="how many slices (default 1,000)")
     A.add_argument("--only", choices=["pieces", "strips", "none"], help="what the fit is given (default: pieces and strips)"); A.add_argument("--steps", type=int, help="steps of the fit (default 10,000)"); A.add_argument("--try", dest="trial", action="store_true", help="six steps, to see that everything runs"); A.add_argument("--out", help="folder for everything that is written (default: unrolled/SCROLL_zZ)")
     A.add_argument("--fit", metavar="STATE", help="a finished end state: the state.npz of a fit made here, or the organisers' checkpoint with --umbilicus. Only the last step is run"); A.add_argument("--umbilicus", help="the centre line of that checkpoint"); A.add_argument("--pack", help="the scroll's pack, if it is here already"); A.add_argument("--strips", metavar="FILE", help="the strips of the window, if they are here already (.sz, made by fit/parts/strips.py)")
     A.add_argument("--sense", choices=["CW", "ACW"], help="turning sense of the scroll (default: fit/scrolls_cpu.json)"); A.add_argument("--seed", type=int, default=1, help="random start (default 1)"); A.add_argument("--hours", type=float, default=1000, help="stop after this time; the same command goes on"); a = A.parse_args(argv)
     os.environ["PATH"] = os.path.dirname(sys.executable) + os.pathsep + os.environ.get("PATH", ""); os.environ.setdefault("PIP_BREAK_SYSTEM_PACKAGES", "1"); os.environ.setdefault("PIP_ROOT_USER_ACTION", "ignore"); R = SCROLLS[a.scroll]; a.z = R["windows"][0] if a.z is None else a.z; a.sense = a.sense or R["sense"]; a.steps = a.steps or (6 if a.trial else 10000); w = f"{a.scroll}_z{a.z}"
+    for f in (a.fit, a.umbilicus, a.pack, a.strips):
+        if f and not os.path.exists(f): A.error(f + " is not there")
     if a.fit and a.only in ("strips", "none"): A.error("--fit runs the last step, which needs the pieces")
     if a.scroll in NO_STRIPS and not (a.fit or a.strips) and a.only in (None, "strips"): A.error(f"there are no public fibre strips of {a.scroll}: add --only pieces")
     a.out = os.path.abspath(a.out or f"unrolled/{w}" + (f"_{a.only}" if a.only else "") + ("_try" if a.trial else "")); U = a.out + "/unroll.json"; arm = a.only or "both"
@@ -149,7 +160,7 @@ def main(argv=None):
     say(("A TRY, no result. " if a.trial else "") + f"{a.scroll}, slices {a.z:,} to {a.z + a.height:,}, given {D['given']}: " + ("no public test sheet reaches these slices, so there is no share to print" if not D["test_sheets"] else f"share of the {D['test_sheets']} public test sheets' area on one winding: {D.get('test_sheets_after_the_fit')} %" + (f" after the fit, {D['test_sheets_after_the_last_step']} % after the last step" if pack else " after the fit")))
     if strips: say("The fit was given " + str(D.get("strips_from")))
     if D["fetched_gb"]["all"]: say("this start took in over the network, in GB:", ", ".join(f"{k.replace('_', ' ')} {v}" for k, v in D["fetched_gb"].items()))
-    say(f"written: {a.out}/windings.zip ({D['windings']} windings, tifxyz, a point every {D['points_every_voxels']} voxels) and {U}"); return 0
+    say(f"written: {a.out}/windings.zip ({D['windings']} windings, tifxyz, a point every {D['points_every_voxels']} voxels) and {U}"); say("If you use the pieces or this program, please credit: Arathy P M, cleanpieces (2026), https://github.com/pmaariee-byte/vesuvius-cleanpieces. Code: MIT licence. Data: CC BY-NC 4.0."); return 0
 
 
 if __name__ == "__main__": sys.exit(main())
