@@ -7,5 +7,6 @@
  "quarter_by_sheet": [{"without": 27.9, "with": 26.3, "gain": -1.6}, {"without": 16.8, "with": 33.5, "gain": 16.6}],
  "read_percent": {"without": 94.8, "with": 97.3}, "over_3_windings_not_scored": {"without": 2739, "with": 42},
  "torn_squares_taken_out_percent": {"without": 8.75, "with": 0.3},
- "stretch_slices": 200, "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505/slice_lines/"}
+ "stretch_slices": 200, "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505/slice_lines/"},
+{"scroll": "PHerc. 0332", "slices": "2,500-3,500", "turns": "ACW", "steps": 10000, "seed": 1, "computed_on": "processors", "lines": 32, "lines_by_sheet": [13, 19], "points": 91789, "half": {"without": 28.5, "with": 44.8, "gain": 16.4, "gain_range": [12.9, 21.2], "gain_by_stretch": [28.3, 20.0, 17.5, 12.3, 11.6]}, "quarter": {"without": 14.7, "with": 23.1, "gain": 8.4, "gain_range": [5.9, 12.2], "gain_by_stretch": [19.7, 10.2, 9.1, 5.7, 4.9]}, "half_by_sheet": [{"without": 22.7, "with": 40.1, "gain": 17.4}, {"without": 32.3, "with": 48.1, "gain": 15.8}], "quarter_by_sheet": [{"without": 10.9, "with": 22.2, "gain": 11.2}, {"without": 17.1, "with": 23.7, "gain": 6.6}], "read_percent": {"without": 97.0, "with": 98.4}, "over_3_windings_not_scored": {"without": 17415, "with": 84}, "torn_squares_taken_out_percent": {"without": 0.89, "with": 0.25}, "stretch_slices": 200, "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505/slice_lines/"}
 ]

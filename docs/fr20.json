@@ -23,7 +23,12 @@
     "held_back_patches_on_one_winding": 74.94079156479948,
     "training_fibres_off_their_winding": 7.179,
     "jumps_of_over_half_a_winding": 161,
-    "folded_pct": null
+    "folded_pct": null,
+    "on_the_written_windings": {
+     "within_a_quarter_of_a_winding": 58.98,
+     "within_half_a_winding": 87.47,
+     "points_that_could_be_read_pct": 97.32
+    }
    },
    "pieces_that_touch_nothing": {
     "within_a_quarter_of_a_winding": 59.91,
@@ -47,7 +52,12 @@
     "held_back_patches_on_one_winding": 81.795,
     "training_fibres_off_their_winding": 7.985,
     "jumps_of_over_half_a_winding": 192,
-    "folded_pct": 0.0
+    "folded_pct": 0.0,
+    "on_the_written_windings": {
+     "within_a_quarter_of_a_winding": 60.6,
+     "within_half_a_winding": 88.0,
+     "points_that_could_be_read_pct": 97.36
+    }
    },
    "all_turned": {
     "within_a_quarter_of_a_winding": 60.375,
@@ -68,7 +78,12 @@
     "held_back_patches_on_one_winding": 75.35112812681479,
     "training_fibres_off_their_winding": 7.118,
     "jumps_of_over_half_a_winding": 170,
-    "folded_pct": null
+    "folded_pct": null,
+    "on_the_written_windings": {
+     "within_a_quarter_of_a_winding": 59.05,
+     "within_half_a_winding": 87.47,
+     "points_that_could_be_read_pct": 97.81
+    }
    },
    "pieces_that_touch_nothing": {
     "within_a_quarter_of_a_winding": 59.943,
@@ -92,7 +107,12 @@
     "held_back_patches_on_one_winding": 81.808,
     "training_fibres_off_their_winding": 7.729,
     "jumps_of_over_half_a_winding": 201,
-    "folded_pct": 0.0
+    "folded_pct": 0.0,
+    "on_the_written_windings": {
+     "within_a_quarter_of_a_winding": 60.68,
+     "within_half_a_winding": 88.05,
+     "points_that_could_be_read_pct": 97.84
+    }
    },
    "all_turned": {
     "within_a_quarter_of_a_winding": 60.156,

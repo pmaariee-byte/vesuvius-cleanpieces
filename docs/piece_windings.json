@@ -32,6 +32,304 @@
    "by_chance_pct": 81.1,
    "pairs": 9972297,
    "sheets": 46
+  },
+  {
+   "scroll": "PHerc. 0826",
+   "slices": "10,500-11,500",
+   "fit": "strips and pieces",
+   "pieces": 4850,
+   "with_a_number": 1668,
+   "area_pct": 32.4,
+   "wrong_pct": 1.22,
+   "range": [
+    0.36,
+    2.8
+   ],
+   "by_chance_pct": 80.7,
+   "pairs": 8879140,
+   "sheets": 46
+  },
+  {
+   "scroll": "PHerc. 0826",
+   "slices": "11,500-12,500",
+   "fit": "strips and pieces",
+   "pieces": 4526,
+   "with_a_number": 2039,
+   "area_pct": 44.3,
+   "wrong_pct": 0.57,
+   "range": [
+    0.2,
+    1.26
+   ],
+   "by_chance_pct": 86.0,
+   "pairs": 4590054,
+   "sheets": 56
+  },
+  {
+   "scroll": "PHerc. 0800",
+   "slices": "9,500-10,500",
+   "fit": "strips and pieces",
+   "pieces": 9404,
+   "with_a_number": 4051,
+   "area_pct": 42.8,
+   "wrong_pct": 0.53,
+   "range": [
+    0.19,
+    0.99
+   ],
+   "by_chance_pct": 81.0,
+   "pairs": 104782939,
+   "sheets": 327
+  },
+  {
+   "scroll": "PHerc. 0125",
+   "slices": "4,500-5,500",
+   "fit": "strips and pieces",
+   "pieces": 7263,
+   "with_a_number": 2217,
+   "area_pct": 28.3,
+   "wrong_pct": 2.1,
+   "range": [
+    0.34,
+    5.06
+   ],
+   "by_chance_pct": 87.2,
+   "pairs": 10843625,
+   "sheets": 53
+  },
+  {
+   "scroll": "PHerc. 0257",
+   "slices": "10,500-11,500",
+   "fit": "strips and pieces",
+   "pieces": 3521,
+   "with_a_number": 1881,
+   "area_pct": 50.7,
+   "wrong_pct": null,
+   "range": null,
+   "by_chance_pct": null,
+   "pairs": 66690,
+   "sheets": 1
+  },
+  {
+   "scroll": "PHerc. 0191",
+   "slices": "6,500-7,500",
+   "fit": "strips and pieces",
+   "pieces": 8547,
+   "with_a_number": 1360,
+   "area_pct": 14.3,
+   "wrong_pct": 3.84,
+   "range": [
+    0.0,
+    14.99
+   ],
+   "by_chance_pct": 79.5,
+   "pairs": 841863,
+   "sheets": 10
+  },
+  {
+   "scroll": "PHerc. 0211",
+   "slices": "4,500-5,500",
+   "fit": "strips and pieces",
+   "pieces": 5717,
+   "with_a_number": 2389,
+   "area_pct": 40.7,
+   "wrong_pct": 0.63,
+   "range": [
+    0.06,
+    1.79
+   ],
+   "by_chance_pct": 84.9,
+   "pairs": 11320294,
+   "sheets": 24
+  },
+  {
+   "scroll": "PHerc. 1203",
+   "slices": "12,000-13,000",
+   "fit": "strips and pieces",
+   "pieces": 5901,
+   "with_a_number": 3115,
+   "area_pct": 53.3,
+   "wrong_pct": 2.26,
+   "range": [
+    0.67,
+    4.78
+   ],
+   "by_chance_pct": 86.2,
+   "pairs": 22054923,
+   "sheets": 85
+  },
+  {
+   "scroll": "PHerc. 0813",
+   "slices": "9,500-10,500",
+   "fit": "strips and pieces",
+   "pieces": 5568,
+   "with_a_number": 796,
+   "area_pct": 11.6,
+   "wrong_pct": null,
+   "range": null,
+   "by_chance_pct": null,
+   "pairs": 524831,
+   "sheets": 8
+  },
+  {
+   "scroll": "PHerc. 0826",
+   "slices": "3,000-4,000",
+   "fit": "strips and pieces",
+   "pieces": 4655,
+   "with_a_number": 1970,
+   "area_pct": 41.5,
+   "wrong_pct": 0.41,
+   "range": [
+    0.1,
+    0.95
+   ],
+   "by_chance_pct": 82.1,
+   "pairs": 12383388,
+   "sheets": 50
+  },
+  {
+   "scroll": "PHerc. 1203",
+   "slices": "11,000-12,000",
+   "fit": "strips and pieces",
+   "pieces": 5105,
+   "with_a_number": 2403,
+   "area_pct": 47.1,
+   "wrong_pct": 0.63,
+   "range": [
+    0.1,
+    1.51
+   ],
+   "by_chance_pct": 82.9,
+   "pairs": 7086806,
+   "sheets": 46
+  },
+  {
+   "scroll": "PHerc. 0211",
+   "slices": "7,000-8,000",
+   "fit": "strips and pieces",
+   "pieces": 4832,
+   "with_a_number": 2813,
+   "area_pct": 59.1,
+   "wrong_pct": 1.17,
+   "range": [
+    0.0,
+    4.18
+   ],
+   "by_chance_pct": 77.4,
+   "pairs": 1460294,
+   "sheets": 20
+  },
+  {
+   "scroll": "PHerc. 1203",
+   "slices": "7,000-8,000",
+   "fit": "strips and pieces",
+   "pieces": 5086,
+   "with_a_number": 2300,
+   "area_pct": 43.1,
+   "wrong_pct": 2.04,
+   "range": [
+    0.67,
+    4.58
+   ],
+   "by_chance_pct": 87.0,
+   "pairs": 5880913,
+   "sheets": 42
+  },
+  {
+   "scroll": "PHerc. 1545",
+   "slices": "10,500-11,500",
+   "fit": "strips and pieces",
+   "pieces": 2354,
+   "with_a_number": 866,
+   "area_pct": 35.4,
+   "wrong_pct": 1.01,
+   "range": [
+    0.15,
+    2.24
+   ],
+   "by_chance_pct": 77.9,
+   "pairs": 1186326,
+   "sheets": 18
+  },
+  {
+   "scroll": "PHerc. 1545",
+   "slices": "8,500-9,500",
+   "fit": "strips and pieces",
+   "pieces": 4151,
+   "with_a_number": 1937,
+   "area_pct": 45.5,
+   "wrong_pct": 0.79,
+   "range": [
+    0.19,
+    1.66
+   ],
+   "by_chance_pct": 79.2,
+   "pairs": 9008408,
+   "sheets": 61
+  },
+  {
+   "scroll": "PHerc. 0125",
+   "slices": "11,000-12,000",
+   "fit": "strips and pieces",
+   "pieces": 6049,
+   "with_a_number": 1885,
+   "area_pct": 28.7,
+   "wrong_pct": 1.79,
+   "range": [
+    0.09,
+    6.03
+   ],
+   "by_chance_pct": 82.1,
+   "pairs": 6782289,
+   "sheets": 37
+  },
+  {
+   "scroll": "PHerc. 0813",
+   "slices": "10,500-11,500",
+   "fit": "strips and pieces",
+   "pieces": 7144,
+   "with_a_number": 1537,
+   "area_pct": 19.0,
+   "wrong_pct": 2.24,
+   "range": [
+    0.49,
+    6.01
+   ],
+   "by_chance_pct": 85.0,
+   "pairs": 5730088,
+   "sheets": 36
+  },
+  {
+   "scroll": "PHerc. 1545",
+   "slices": "8,000-9,000",
+   "fit": "strips and pieces",
+   "pieces": 4472,
+   "with_a_number": 1792,
+   "area_pct": 37.1,
+   "wrong_pct": 0.46,
+   "range": [
+    0.13,
+    0.99
+   ],
+   "by_chance_pct": 82.9,
+   "pairs": 7889111,
+   "sheets": 46
+  },
+  {
+   "scroll": "PHerc. 1203",
+   "slices": "6,500-7,500",
+   "fit": "strips and pieces",
+   "pieces": 5308,
+   "with_a_number": 2097,
+   "area_pct": 36.1,
+   "wrong_pct": 0.92,
+   "range": [
+    0.11,
+    3.0
+   ],
+   "by_chance_pct": 81.3,
+   "pairs": 7258252,
+   "sheets": 44
   }
  ]
 }
