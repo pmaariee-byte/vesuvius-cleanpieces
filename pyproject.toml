@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=64"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "Clean single-sheet pieces from a papyrus surface prediction, as tifxyz patches"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = "MIT"
 authors = [{ name = "Arathy P M" }]
 dependencies = ["numpy>=1.24", "scipy>=1.10", "numba>=0.59", "numcodecs>=0.11", "tifffile>=2023.1", "requests>=2.28", "pillow>=10.1"]
 
