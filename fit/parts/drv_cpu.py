@@ -27,6 +27,24 @@ CUDA = torch.cuda.is_available()
 def say(**k): k["t"] = round(time.time() - T0, 1); open(f"{OUT}/{TAG}.jsonl", "a").write(json.dumps(k) + "\n"); (k.get("kind") == "dump") and shutil_.copy(f"{OUT}/{TAG}.jsonl", os.environ["BUCKET_OUT"]); print("DRV", json.dumps(k), flush=True)
 def sync():
     if CUDA: torch.cuda.synchronize()
+def shared_sampler():          # villa's sample_field with the points dealt out to the threads: each point is read on its own, so every number stays the same
+    import flow_fields as FF; one = FF.sample_field
+    def shared(p, f):
+        n = p.numel() // 3; k = torch.get_num_threads()
+        if k < 2 or n < 2048 or f.device.type != "cpu" or (torch.is_grad_enabled() and (f.requires_grad or p.requires_grad)): return one(p, f)
+        o = p.shape; z = (p * 2. - 1.).reshape(-1, 3).flip(-1); m = -(-n // k)
+        if m * k != n: z = torch.cat([z, z[-1:].expand(m * k - n, 3)])
+        q = torch.nn.functional.grid_sample(f[None].expand(k, *f.shape), z.view(k, m, 1, 1, 3), mode="bilinear", padding_mode="border", align_corners=True)
+        return q.view(k, 3, m).permute(0, 2, 1).reshape(-1, 3)[:n].view(*o[:-1], 3)
+    if os.environ.get("SHARED") == "0" or torch.cuda.is_available(): return "off"
+    g = torch.Generator().manual_seed(0); f = torch.randn(3, 20, 40, 40, generator=g); p = torch.rand(9001, 3, generator=g) * 1.1 - .05
+    with torch.no_grad(): same = torch.equal(one(p, f), shared(p, f))
+    if same: FF.sample_field = shared
+    return "on, same to the last bit" if same else "off, not the same here"
+try:
+    m_ = dict(l.split(":", 1) for l in open("/proc/cpuinfo").read().split("\n\n")[0].replace("\t", "").splitlines() if ":" in l); m_ = dict(model=m_.get("model name", "").strip(), threads_per_core=round(int(m_["siblings"]) / int(m_["cpu cores"]), 2))
+except Exception as e: m_ = dict(model=repr(e)[:80])
+say(kind="machine", processors=os.cpu_count(), threads=torch.get_num_threads(), shared_sampler=shared_sampler(), **m_)
 # ---- tracks without a store
 @contextlib.contextmanager
 def no_store(*a, **k): yield None
