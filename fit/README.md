@@ -16,7 +16,7 @@ One smooth shift brings each piece closer to a single winding. It writes the mov
 A checkpoint of the organisers' `fit_spiral.py` also works, with `--umbilicus umbilicus.json`; one that a graphics card made is read the way the card read it. `--score` reads the public test sheets before and after.
 **Time:** 6 to 8 minutes for the step, 12 with the download, the scoring and the control, for 1,000 slices on 4 processors; no graphics card.
 **In villa:** the same step as one patch file for villa's own `spiral-fitting`, with a real example: [villa](villa).
-**Measured:** on eight fits with public fibre strips on two scrolls +5.6 to +8.4 points of hidden sheet area on one winding (docs/DETAILS.md, "The last step"). A fit that had the pieces alone follows them closely already: +0.4 and +1.3; with the organisers' winding model +0.4 and +0.5.
+**Measured:** on sixteen fits with public fibre strips on eleven scrolls +1.0 to +11.4 points of hidden sheet area on one winding (docs/DETAILS.md, "The last step"). A fit that had the pieces alone follows them closely already: +0.4 and +1.3; with the organisers' winding model +0.4 and +0.5.
 
 **On the organisers' own fit of PHerc. 0332 (FR20)**, with their hand-traced lines read before and after (`--lines`). Fetch their two files yourself, their terms hold (https://dl.ash2txt.org/LICENSE.txt); the first is 2.27 GB:
 
