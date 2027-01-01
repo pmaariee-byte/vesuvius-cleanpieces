@@ -162,6 +162,32 @@ def test_the_solver_gives_the_numbers_it_was_measured_with():
 SHAPE, REFERENCE = (64, 6, 53), [0.06327, -0.222457, 0.011394, 0.015974, 0.015441, 0.090175]
 
 
+def test_the_finer_pass_is_an_option(scroll):
+    d, P = scroll; run = lambda out, *more: (step.main([str(d / 'state.npz'), '--pieces', str(d / 'P.parquet'), '--out', str(d / out), '--villa', str(d / 'villa'), *more]), json.loads((d / out / 'last_step.json').read_text()))[1]; A, B = run('one'), run('two', '--finer'); H = B['finer']['held_out_followed_pct']
+    assert 'finer' not in A and A['setting'] == step.SETTING and B['setting'] == dict(step.SETTING, part=1.) and H[0] < H[1] and B['finer']['passes'] == 1 + (H[2] >= H[1]) and B['folded_pct'] == 0 and B['pieces_followed_before'] == A['pieces_followed_before'] < 75 and B['pieces_followed_after'] > 85
+    F = [np.load(d / k / 'shift.npz') for k in ('one', 'two')]; assert F[1]['field'].shape[0] == B['finer']['passes'] * F[0]['field'].shape[0] and np.isclose(float(F[1]['dz']) * B['finer']['passes'], float(F[0]['dz'])) and B['move_vx_median'] > A['move_vx_median']
+
+
+def L(): return step.Grid, step.middle, step.hold, step.SETTING
+
+
+def test_the_finer_pass_gives_the_numbers_it_was_measured_with():
+    """FINER: the same points through the program with which the figures of the finer pass were measured"""
+    import finer; G, F, early, folded, other = finer.passes(L(), points(), 0, 340, 2); assert F.shape == (128, 9, 53) and early == folded == 0 and other == 1.33 and np.allclose(F.ravel()[::16001], FINER, atol=2e-5) and step.SETTING['angles'] == 64
+
+
+def test_the_second_pass_follows_quick_waves_and_must_earn_its_place(monkeypatch):
+    import finer; r = np.random.default_rng(7); n = 900; k, th, z = r.integers(8, 30, n), r.uniform(0, TAU, n), r.uniform(0, 280, n); i = np.repeat(np.arange(n), 20); t = th[i] + r.uniform(0, .4, len(i)); h = z[i] + r.uniform(0, 60, len(i)); wave = .3 * np.sin(14 * t); Q = t % TAU, h, k[i] + t / TAU - wave, i
+    miss = [np.median(np.abs(G.at(F, *Q[:3]) - wave)) for G, F, *_ in (finer.passes(L(), Q, 0, 340, many) for many in (1, 2))]; assert miss[1] < .85 * miss[0] < .1
+    # it is taken only if the held-out fifth of the pieces follows better after it; the turned pieces take as many passes
+    see = iter([50., 60., 59.9]); monkeypatch.setattr(finer.Followed, '__init__', lambda s, *a: None); monkeypatch.setattr(finer.Followed, '__call__', lambda s, *a: next(see)); said = {}; go = lambda said: finer.solve(L(), points(), np.ones(300), 0, 340, None, 1., said)[1]
+    F = go(said); assert said == dict(passes=1, held_out_followed_pct=[50., 60., 59.9], other_winding_pct=None) and F.shape == SHAPE and np.array_equal(F, go(said)); see = iter([50., 49., 70.])
+    with pytest.raises(SystemExit, match='nothing is written'): go({})
+
+
+FINER = [0.077409, -0.00666, -0.077333, 0.011178]
+
+
 def test_a_fit_made_on_a_card_is_read_the_way_the_card_read_it(scroll, monkeypatch):
     """card_read.py steps in only where the file says that a card made the fit and the fit's own setting had the coarse lattice read directly"""
     d, _ = scroll; import card_read; did = []; monkeypatch.setattr(card_read, 'patch', lambda: did.append(1)); step.villa(str(d / 'villa')); on = dict(CONFIG, model_flow_field_direct_lr=True); json.dump({'control_points': [dict(z=float(z), y=float(y), x=float(x)) for z, y, x in CENTRE]}, open(d / 'line.json', 'w'))
