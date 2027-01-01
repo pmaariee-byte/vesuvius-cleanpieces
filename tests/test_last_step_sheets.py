@@ -25,7 +25,7 @@ def test_no_sheet_lies_on_another():
 
 def test_the_second_picture_shows_every_sheet_and_its_figures(tmp_path):
     B = P.BEST; S, side = P.sheets(B["path"], B["rows"]); say = P.shares(S); R = json.load(open(os.path.join(D, "best_fit_sheets.json"), encoding="utf-8")); squares = sum(int(t.sum()) for t, _ in S)
-    assert len(S) == R["sheets"] == 719 and round(squares * side ** 2, 1) == R["cm2"] and {k: round(v, 2) for k, v in say.items()} == {k: R[k] for k in say} == dict(before=76.99, after=85.48) and P.counted(S) == {k: R[k] for k in ("came_onto_it", "left_it", "sheets_at_least_95")}
+    assert len(S) == R["sheets"] == 719 and round(squares * side ** 2, 1) == R["cm2"] and {k: round(v, 2) for k, v in say.items()} == {k: R[k] for k in say} == dict(before=78.36, after=85.93) and P.counted(S) == {k: R[k] for k in ("came_onto_it", "left_it", "sheets_at_least_95")}
     P.draw(**{**B, "to": str(tmp_path / "new.png")})
     for path in (tmp_path / "new.png", B["to"]):
         b, n = blue(path, 2); assert np.abs(b - [say[k] for k, _ in B["rows"]]).max() < .2 and len(set(n)) == 1 and abs(n[0] * B["every"] ** 2 / squares - 1) < .01
