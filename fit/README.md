@@ -15,6 +15,8 @@ On a fresh Linux machine as root with four processors and 16 GB of memory; no gr
 One smooth shift brings each piece closer to a single winding. It writes the moved windings (tifxyz) and `last_step.json`: pieces followed before and after, folded cells, size of the moves. Where more than 0.5 % of the cells would fold or nearly do, they are held open at a quarter of their height; above 5 % it stops.
 A checkpoint of the organisers' `fit_spiral.py` also works, with `--umbilicus umbilicus.json`; one that a graphics card made is read the way the card read it. `--score` reads the public test sheets before and after.
 **Time:** 6 to 8 minutes for the step, 12 with the download, the scoring and the control, for 1,000 slices on 4 processors; no graphics card.
+
+**A finer second pass:** `--finer` lets every piece take the winding nearest to it after the first pass and solves again on half the steps of angle and height; a pass that does not help a held-out fifth of the pieces is left out. How it was chosen and what it gave: [docs/DETAILS.md](../docs/DETAILS.md#the-last-step-with-a-finer-second-pass).
 **In villa:** the same step as one patch file for villa's own `spiral-fitting`, with a real example: [villa](villa).
 **Measured:** on sixteen fits with public fibre strips on eleven scrolls +1.0 to +11.4 points of hidden sheet area on one winding (docs/DETAILS.md, "The last step"). A fit that had the pieces alone follows them closely already: +0.4 and +1.3; with the organisers' winding model +0.4 and +0.5.
 
