@@ -6,7 +6,7 @@ The organisers' spiral fit with the pieces: `fit_scroll.py`, `make_inputs.py`; h
 
     python fit/unroll.py PHerc1218 --z 9500
 
-On a fresh Linux machine as root with four processors and 16 GB of memory; no graphics card. 10,000 steps take 7 to 15 hours, on slow processors up to 28. `--try` makes six steps, to see that everything runs. More: docs/DETAILS.md, "Pieces, fibre strips and the last step in one command".
+On a fresh Linux machine as root with four processors and 16 GB of memory; no graphics card. 10,000 steps take 7 to 15 hours, on slow processors up to 28. The hours were measured before the fit got a faster sampler: on one fit a step took a quarter less time with it, on a machine with four processors, with the same numbers. `--try` makes six steps, to see that everything runs. More: docs/DETAILS.md, "Pieces, fibre strips and the last step in one command".
 
 ## last_step.py: move a finished fit onto the pieces, without training
 
@@ -26,4 +26,4 @@ A checkpoint of the organisers' `fit_spiral.py` also works, with `--umbilicus um
     python packs/get.py PHerc0332
     python fit/last_step.py checkpoint_fitted.ckpt --umbilicus umbilicus.json --pieces pieces/PHerc0332.parquet --out moved --lines
 
-The two figures come after about three minutes on four processors, with 6 GB of memory; writing the surfaces of the whole scroll takes much longer. What came out: docs/DETAILS.md, "The last step on the organisers' own fit of PHerc. 0332".
+On a machine with four processors (Kaggle) the last command took 20 minutes and 6.0 GB of memory; the two figures come after about three of them, the rest is the writing of the surfaces of the whole scroll. What came out: docs/DETAILS.md, "The last step on the organisers' own fit of PHerc. 0332".
