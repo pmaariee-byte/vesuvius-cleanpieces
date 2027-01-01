@@ -1533,8 +1533,8 @@ def best_picture():
     if not all(os.path.exists(os.path.join(HERE, 'best_fit_sheets.' + k)) for k in ('json', 'png')): return []
     D = read('best_fit_sheets.json')
     w, slices, n = D['scroll'], D['slices'], f"{D['sheets']:,}"; b, a = (f'{D[k] + 1e-6:.1f} %' for k in ('before', 'after')); r = next(r for r in best_fits() if (r['scroll'], r['slices']) == (w, slices)); assert abs(r['before'] - D['before']) < .006 and abs((r['finer'] if D.get('finer') else r['after']) - D['after']) < .006 and r['sheets'] == D['sheets'], (D, r)
-    alt = f'All {n} public test sheets of {w}, slices {slices}, laid flat, twice: {b} of their area on the winding before the last step, {a} after it'
-    return [f'<img src="docs/best_fit_sheets.png" width="900" alt="{alt}">', f"All {n} public test sheets of {w}, slices {slices} ({D['cm2']:.1f} cm\u00b2), flat and true to scale: {b} of their area lies on the winding of its sheet in the finished fit, {a} after the last step" + (' with its finer pass' if D.get('finer') else '') + '. Blue lies on the winding, dark blue newly so; orange lies off it, dark red has left it. `python docs/last_step_sheets.py best`']
+    alt = f'All {n} public test sheets of {w}, slices {slices}, laid flat, twice: {b} of their area on the winding before the last step, {a} after it'; few, many = D['sheets_at_least_95']; assert given_as(r)
+    return [('img', 'docs/best_fit_sheets.png', alt), ('p', f"All {n} test sheets of {w}, {slices} ({D['cm2']:.1f} cm2), flat and true to scale, before the last step and after it{' with the finer pass' if D.get('finer') else ''}: {D['came_onto_it']:.1f} % of their area came onto the winding of its sheet, {D['left_it']:.1f} % left it, and {many} sheets instead of {few} lie on it with at least 95 % of their area. This is the fit of the table above, the best of several fits of its window, picked by these sheets; its surface can be downloaded. Blue lies on the winding, dark blue newly so; orange lies off it, dark red has left it.")]
 
 
 def best_form():
