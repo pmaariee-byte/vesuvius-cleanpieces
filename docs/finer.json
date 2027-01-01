@@ -735,6 +735,10 @@
    "before": 77.63,
    "last_step_gain": 3.52,
    "finer_gain": 4.58,
+   "finer_gain_range": [
+    1.74,
+    5.38
+   ],
    "beyond_the_last_step": 1.06,
    "turned_pieces_gain": -4.87,
    "folded_pct": 0.0,
@@ -749,6 +753,10 @@
    "before": 58.89,
    "last_step_gain": 3.74,
    "finer_gain": 4.0,
+   "finer_gain_range": [
+    1.05,
+    7.06
+   ],
    "beyond_the_last_step": 0.26,
    "turned_pieces_gain": -4.27,
    "folded_pct": 0.0,
@@ -763,11 +771,33 @@
    "before": 79.3,
    "last_step_gain": 2.68,
    "finer_gain": 3.16,
+   "finer_gain_range": [
+    2.51,
+    6.54
+   ],
    "beyond_the_last_step": 0.48,
    "turned_pieces_gain": -2.5,
    "folded_pct": 0.0,
    "second_pass_kept": false,
    "after_the_finer_pass": 82.46
+  },
+  {
+   "line": 9177,
+   "scroll": "PHerc. 0813",
+   "slices": "4,500-5,500",
+   "fit": "strips and pieces",
+   "before": 59.55,
+   "last_step_gain": 3.99,
+   "finer_gain": 4.65,
+   "finer_gain_range": [
+    2.52,
+    6.24
+   ],
+   "beyond_the_last_step": 0.66,
+   "turned_pieces_gain": -3.13,
+   "folded_pct": 0.0,
+   "second_pass_kept": false,
+   "after_the_finer_pass": 64.2
   },
   {
    "line": 9611,
@@ -777,11 +807,33 @@
    "before": 46.73,
    "last_step_gain": 3.36,
    "finer_gain": 4.3,
+   "finer_gain_range": [
+    2.46,
+    6.1
+   ],
    "beyond_the_last_step": 0.94,
    "turned_pieces_gain": -0.71,
    "folded_pct": 0.0,
    "second_pass_kept": true,
    "after_the_finer_pass": 51.03
+  },
+  {
+   "line": 9612,
+   "scroll": "PHerc. 1203",
+   "slices": "4,500-5,500",
+   "fit": "strips and pieces",
+   "before": 62.74,
+   "last_step_gain": 5.03,
+   "finer_gain": 6.48,
+   "finer_gain_range": [
+    2.6,
+    9.36
+   ],
+   "beyond_the_last_step": 1.45,
+   "turned_pieces_gain": -2.56,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "after_the_finer_pass": 69.22
   },
   {
    "line": 9615,
@@ -791,11 +843,51 @@
    "before": 65.56,
    "last_step_gain": 8.19,
    "finer_gain": 11.06,
+   "finer_gain_range": [
+    8.82,
+    12.82
+   ],
    "beyond_the_last_step": 2.87,
    "turned_pieces_gain": -1.48,
    "folded_pct": 0.0,
    "second_pass_kept": true,
    "after_the_finer_pass": 76.62
+  },
+  {
+   "line": 9616,
+   "scroll": "PHerc. 0211",
+   "slices": "8,500-9,500",
+   "fit": "strips and pieces",
+   "before": 66.95,
+   "last_step_gain": 7.4,
+   "finer_gain": 8.37,
+   "finer_gain_range": [
+    -10.43,
+    16.34
+   ],
+   "beyond_the_last_step": 0.97,
+   "turned_pieces_gain": -5.55,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "after_the_finer_pass": 75.32
+  },
+  {
+   "line": 9618,
+   "scroll": "PHerc. 1203",
+   "slices": "11,500-12,500",
+   "fit": "strips and pieces",
+   "before": 69.47,
+   "last_step_gain": 7.8,
+   "finer_gain": 9.28,
+   "finer_gain_range": [
+    5.92,
+    13.49
+   ],
+   "beyond_the_last_step": 1.48,
+   "turned_pieces_gain": -2.27,
+   "folded_pct": 0.0,
+   "second_pass_kept": false,
+   "after_the_finer_pass": 78.75
   },
   {
    "line": 9619,
@@ -805,6 +897,10 @@
    "before": 64.47,
    "last_step_gain": 6.07,
    "finer_gain": 7.07,
+   "finer_gain_range": [
+    2.08,
+    9.36
+   ],
    "beyond_the_last_step": 1.0,
    "turned_pieces_gain": -1.53,
    "folded_pct": 0.0,
@@ -819,6 +915,10 @@
    "before": 64.89,
    "last_step_gain": 10.04,
    "finer_gain": 12.51,
+   "finer_gain_range": [
+    10.0,
+    14.57
+   ],
    "beyond_the_last_step": 2.47,
    "turned_pieces_gain": -4.29,
    "folded_pct": 0.0,
@@ -833,6 +933,10 @@
    "before": 67.85,
    "last_step_gain": 6.06,
    "finer_gain": 7.98,
+   "finer_gain_range": [
+    6.01,
+    11.53
+   ],
    "beyond_the_last_step": 1.92,
    "turned_pieces_gain": -3.47,
    "folded_pct": 0.0,
@@ -847,6 +951,10 @@
    "before": 65.5,
    "last_step_gain": 6.12,
    "finer_gain": 7.17,
+   "finer_gain_range": [
+    3.76,
+    9.13
+   ],
    "beyond_the_last_step": 1.05,
    "turned_pieces_gain": -0.66,
    "folded_pct": 0.0,
@@ -861,6 +969,10 @@
    "before": 69.13,
    "last_step_gain": 6.87,
    "finer_gain": 9.23,
+   "finer_gain_range": [
+    6.75,
+    12.05
+   ],
    "beyond_the_last_step": 2.36,
    "turned_pieces_gain": -4.99,
    "folded_pct": 0.0,
@@ -875,6 +987,10 @@
    "before": 63.23,
    "last_step_gain": 4.79,
    "finer_gain": 5.86,
+   "finer_gain_range": [
+    4.52,
+    7.35
+   ],
    "beyond_the_last_step": 1.07,
    "turned_pieces_gain": -0.59,
    "folded_pct": 0.0,
@@ -889,6 +1005,10 @@
    "before": 30.77,
    "last_step_gain": 1.05,
    "finer_gain": 1.29,
+   "finer_gain_range": [
+    0.42,
+    1.97
+   ],
    "beyond_the_last_step": 0.24,
    "turned_pieces_gain": -0.3,
    "folded_pct": 0.0,
@@ -903,6 +1023,10 @@
    "before": 45.98,
    "last_step_gain": 4.07,
    "finer_gain": 4.59,
+   "finer_gain_range": [
+    2.82,
+    6.47
+   ],
    "beyond_the_last_step": 0.52,
    "turned_pieces_gain": -3.64,
    "folded_pct": 0.0,
@@ -916,6 +1040,10 @@
    "before": 63.88,
    "last_step_gain": 6.01,
    "finer_gain": 8.97,
+   "finer_gain_range": [
+    5.03,
+    13.23
+   ],
    "beyond_the_last_step": 2.96,
    "turned_pieces_gain": -1.06,
    "folded_pct": 0.0,
@@ -929,6 +1057,10 @@
    "before": 50.85,
    "last_step_gain": 4.33,
    "finer_gain": 5.54,
+   "finer_gain_range": [
+    1.62,
+    6.8
+   ],
    "beyond_the_last_step": 1.21,
    "turned_pieces_gain": -0.08,
    "folded_pct": 0.0,
@@ -938,11 +1070,15 @@
   {
    "line": 9637,
    "scroll": "PHerc. 0800",
-   "slices": "11,000-12,000",
+   "slices": "11,000-12,500",
    "fit": "strips and pieces",
    "before": 70.1,
    "last_step_gain": 10.2,
    "finer_gain": 13.46,
+   "finer_gain_range": [
+    11.91,
+    15.6
+   ],
    "beyond_the_last_step": 3.26,
    "turned_pieces_gain": -5.02,
    "folded_pct": 0.0,
@@ -957,6 +1093,10 @@
    "before": 71.18,
    "last_step_gain": 5.11,
    "finer_gain": 7.17,
+   "finer_gain_range": [
+    3.93,
+    10.06
+   ],
    "beyond_the_last_step": 2.06,
    "turned_pieces_gain": -1.97,
    "folded_pct": 0.0,
@@ -971,6 +1111,10 @@
    "before": 78.29,
    "last_step_gain": 4.09,
    "finer_gain": 5.1,
+   "finer_gain_range": [
+    3.98,
+    8.17
+   ],
    "beyond_the_last_step": 1.01,
    "turned_pieces_gain": -7.13,
    "folded_pct": 0.0,
@@ -985,6 +1129,10 @@
    "before": 60.07,
    "last_step_gain": 8.55,
    "finer_gain": 11.22,
+   "finer_gain_range": [
+    8.44,
+    14.66
+   ],
    "beyond_the_last_step": 2.67,
    "turned_pieces_gain": -0.24,
    "folded_pct": 0.0,
@@ -998,6 +1146,10 @@
    "before": 43.38,
    "last_step_gain": 1.65,
    "finer_gain": 2.02,
+   "finer_gain_range": [
+    0.69,
+    4.27
+   ],
    "beyond_the_last_step": 0.37,
    "turned_pieces_gain": 0.25,
    "folded_pct": 0.0,
@@ -1012,6 +1164,10 @@
    "before": 72.1,
    "last_step_gain": 8.08,
    "finer_gain": 9.91,
+   "finer_gain_range": [
+    6.84,
+    14.33
+   ],
    "beyond_the_last_step": 1.83,
    "turned_pieces_gain": -1.57,
    "folded_pct": 0.0,
@@ -1026,6 +1182,10 @@
    "before": 67.94,
    "last_step_gain": 6.76,
    "finer_gain": 9.04,
+   "finer_gain_range": [
+    6.73,
+    11.72
+   ],
    "beyond_the_last_step": 2.28,
    "turned_pieces_gain": -1.35,
    "folded_pct": 0.0,
@@ -1040,6 +1200,10 @@
    "before": 66.25,
    "last_step_gain": 7.96,
    "finer_gain": 7.79,
+   "finer_gain_range": [
+    6.2,
+    13.4
+   ],
    "beyond_the_last_step": -0.17,
    "turned_pieces_gain": -2.11,
    "folded_pct": 0.0,
@@ -1054,6 +1218,10 @@
    "before": 49.18,
    "last_step_gain": 2.98,
    "finer_gain": 3.56,
+   "finer_gain_range": [
+    1.76,
+    4.77
+   ],
    "beyond_the_last_step": 0.58,
    "turned_pieces_gain": -2.86,
    "folded_pct": 0.0,
@@ -1068,6 +1236,10 @@
    "before": 72.46,
    "last_step_gain": 4.83,
    "finer_gain": 5.71,
+   "finer_gain_range": [
+    5.68,
+    5.79
+   ],
    "beyond_the_last_step": 0.88,
    "turned_pieces_gain": -6.12,
    "folded_pct": 0.0,
@@ -1082,6 +1254,10 @@
    "before": 74.27,
    "last_step_gain": 3.85,
    "finer_gain": 4.58,
+   "finer_gain_range": [
+    2.67,
+    5.12
+   ],
    "beyond_the_last_step": 0.73,
    "turned_pieces_gain": -4.52,
    "folded_pct": 0.0,
@@ -1096,6 +1272,10 @@
    "before": 67.3,
    "last_step_gain": 5.89,
    "finer_gain": 8.57,
+   "finer_gain_range": [
+    5.35,
+    12.25
+   ],
    "beyond_the_last_step": 2.68,
    "turned_pieces_gain": 0.01,
    "folded_pct": 0.0,
@@ -1110,6 +1290,10 @@
    "before": 70.85,
    "last_step_gain": 5.11,
    "finer_gain": 6.2,
+   "finer_gain_range": [
+    3.15,
+    8.5
+   ],
    "beyond_the_last_step": 1.09,
    "turned_pieces_gain": -0.52,
    "folded_pct": 0.0,
@@ -1124,6 +1308,10 @@
    "before": 78.3,
    "last_step_gain": 3.93,
    "finer_gain": 4.78,
+   "finer_gain_range": [
+    3.62,
+    8.32
+   ],
    "beyond_the_last_step": 0.85,
    "turned_pieces_gain": -1.98,
    "folded_pct": 0.0,
@@ -1138,6 +1326,10 @@
    "before": 75.71,
    "last_step_gain": 5.28,
    "finer_gain": 6.29,
+   "finer_gain_range": [
+    3.63,
+    8.26
+   ],
    "beyond_the_last_step": 1.01,
    "turned_pieces_gain": -5.58,
    "folded_pct": 0.0,
@@ -1152,6 +1344,10 @@
    "before": 57.29,
    "last_step_gain": 4.48,
    "finer_gain": 4.59,
+   "finer_gain_range": [
+    0.25,
+    9.41
+   ],
    "beyond_the_last_step": 0.11,
    "turned_pieces_gain": -3.06,
    "folded_pct": 0.0,
@@ -1166,11 +1362,33 @@
    "before": 76.99,
    "last_step_gain": 6.89,
    "finer_gain": 8.48,
+   "finer_gain_range": [
+    6.5,
+    10.91
+   ],
    "beyond_the_last_step": 1.59,
    "turned_pieces_gain": -12.08,
    "folded_pct": 0.0,
    "second_pass_kept": true,
    "after_the_finer_pass": 85.48
+  },
+  {
+   "line": 9895,
+   "scroll": "PHerc. 1203",
+   "slices": "11,000-12,000",
+   "fit": "strips and pieces",
+   "before": 77.19,
+   "last_step_gain": 3.76,
+   "finer_gain": 4.29,
+   "finer_gain_range": [
+    2.22,
+    5.92
+   ],
+   "beyond_the_last_step": 0.53,
+   "turned_pieces_gain": -1.76,
+   "folded_pct": 0.0,
+   "second_pass_kept": false,
+   "after_the_finer_pass": 81.49
   },
   {
    "line": 9910,
@@ -1180,6 +1398,10 @@
    "before": 75.44,
    "last_step_gain": 3.76,
    "finer_gain": 5.08,
+   "finer_gain_range": [
+    1.28,
+    6.15
+   ],
    "beyond_the_last_step": 1.32,
    "turned_pieces_gain": -5.41,
    "folded_pct": 0.0,
@@ -1194,6 +1416,10 @@
    "before": 79.03,
    "last_step_gain": 4.87,
    "finer_gain": 5.9,
+   "finer_gain_range": [
+    4.43,
+    7.34
+   ],
    "beyond_the_last_step": 1.03,
    "turned_pieces_gain": -4.57,
    "folded_pct": 0.0,
@@ -1208,6 +1434,10 @@
    "before": 78.51,
    "last_step_gain": 3.04,
    "finer_gain": 3.8,
+   "finer_gain_range": [
+    2.77,
+    6.25
+   ],
    "beyond_the_last_step": 0.76,
    "turned_pieces_gain": -2.29,
    "folded_pct": 0.0,
@@ -1222,11 +1452,33 @@
    "before": 77.75,
    "last_step_gain": 3.12,
    "finer_gain": 4.08,
+   "finer_gain_range": [
+    2.51,
+    6.33
+   ],
    "beyond_the_last_step": 0.96,
    "turned_pieces_gain": -2.71,
    "folded_pct": 0.0,
    "second_pass_kept": false,
    "after_the_finer_pass": 81.83
+  },
+  {
+   "line": 9970,
+   "scroll": "PHerc. 0800",
+   "slices": "11,000-12,000",
+   "fit": "strips and pieces",
+   "before": 78.36,
+   "last_step_gain": 6.16,
+   "finer_gain": 7.57,
+   "finer_gain_range": [
+    5.93,
+    9.69
+   ],
+   "beyond_the_last_step": 1.41,
+   "turned_pieces_gain": -12.38,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "after_the_finer_pass": 85.93
   },
   {
    "line": 9989,
@@ -1236,6 +1488,10 @@
    "before": 78.81,
    "last_step_gain": 3.34,
    "finer_gain": 4.11,
+   "finer_gain_range": [
+    3.08,
+    6.69
+   ],
    "beyond_the_last_step": 0.77,
    "turned_pieces_gain": -2.08,
    "folded_pct": 0.0,
@@ -1250,6 +1506,10 @@
    "before": 52.86,
    "last_step_gain": 1.68,
    "finer_gain": 2.06,
+   "finer_gain_range": [
+    0.41,
+    3.69
+   ],
    "beyond_the_last_step": 0.38,
    "turned_pieces_gain": -2.57,
    "folded_pct": 0.0,

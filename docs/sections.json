@@ -6,14 +6,12 @@
   "2": 5,
   "3": 6,
   "4": 1,
-  "5": 52,
+  "5": 55,
   "9": 1,
   "0": 1
  },
  "in_the_table_of_prize_scrolls": 4,
- "missing": [
-  "a second round of 0813 4,500-5,500 in parts of the height"
- ],
+ "missing": [],
  "stopped": [
   "0211 7,000-8,000 with the strips alone",
   "0800 11,000-12,500 with the strips alone",
@@ -2446,6 +2444,198 @@
    "wave": 5,
    "lines": [
     null,
+    9177
+   ],
+   "scroll": "PHerc. 0813",
+   "slices": "4,500-5,500",
+   "turns": "CW",
+   "sheets": 59,
+   "blocks": 9,
+   "cm2": 8.7,
+   "computed_on": "processors",
+   "strips": null,
+   "together": 59.549,
+   "together_range": [
+    47.8,
+    71.0
+   ],
+   "together_steps": 8250,
+   "pieces_given": 7004,
+   "pieces_cm2": 288.0,
+   "strips_given": 46487,
+   "strips_cm2": 1456.2,
+   "strips_fit": null,
+   "both_fit": {
+    "before": 59.55,
+    "after": 63.54,
+    "gain": 3.99,
+    "gain_range": [
+     2.02,
+     5.73
+    ],
+    "turned_pieces_gain": -2.04,
+    "pieces_followed": [
+     63.58,
+     69.06
+    ],
+    "folded_pct": 0.004
+   },
+   "steps_said": "7,000, then twice each quarter of the height by itself for 625 more and put together, from step 3,500 on with the upright strips moved 4 voxels inwards",
+   "beside": {
+    "line": 9752,
+    "steps": 7000,
+    "share": 57.292,
+    "after": 61.77
+   }
+  },
+  {
+   "wave": 5,
+   "lines": [
+    null,
+    9895
+   ],
+   "scroll": "PHerc. 1203",
+   "slices": "11,000-12,000",
+   "turns": "CW",
+   "sheets": 97,
+   "blocks": 8,
+   "cm2": 10.7,
+   "computed_on": "processors",
+   "strips": null,
+   "together": 77.193,
+   "together_range": [
+    71.9,
+    82.2
+   ],
+   "together_steps": 8125,
+   "pieces_given": 5125,
+   "pieces_cm2": 240.9,
+   "strips_given": 36946,
+   "strips_cm2": 1284.0,
+   "strips_fit": null,
+   "both_fit": {
+    "before": 77.19,
+    "after": 80.95,
+    "gain": 3.76,
+    "gain_range": [
+     1.92,
+     5.06
+    ],
+    "turned_pieces_gain": -0.93,
+    "pieces_followed": [
+     73.57,
+     79.16
+    ],
+    "folded_pct": 0.027
+   },
+   "steps_said": "5,000 with the strips alone, then 2,500 more with the upright strips moved 4 voxels inwards, then each quarter of the height by itself for 625 more with the pieces as well and put together",
+   "beside": {
+    "line": 9584,
+    "steps": 8000,
+    "share": 68.053,
+    "after": 72.56
+   }
+  },
+  {
+   "wave": 5,
+   "lines": [
+    null,
+    9185
+   ],
+   "scroll": "PHerc. 1203",
+   "slices": "11,000-12,000",
+   "turns": "CW",
+   "sheets": 97,
+   "blocks": 8,
+   "cm2": 10.7,
+   "computed_on": "processors",
+   "strips": null,
+   "together": 77.696,
+   "together_range": [
+    72.9,
+    82.2
+   ],
+   "together_steps": 8750,
+   "pieces_given": 5125,
+   "pieces_cm2": 240.9,
+   "strips_given": 36946,
+   "strips_cm2": 1284.0,
+   "strips_fit": null,
+   "both_fit": {
+    "before": 77.7,
+    "after": 80.95,
+    "gain": 3.26,
+    "gain_range": [
+     1.27,
+     4.76
+    ],
+    "turned_pieces_gain": -1.53,
+    "pieces_followed": [
+     75.36,
+     80.37
+    ],
+    "folded_pct": 0.031
+   },
+   "steps_said": "5,000 with the strips alone, then 2,500 more with the upright strips moved 4 voxels inwards, then twice each quarter of the height by itself for 625 more with the pieces as well and put together",
+   "beside": {
+    "line": 9584,
+    "steps": 8000,
+    "share": 68.053,
+    "after": 72.56
+   }
+  },
+  {
+   "wave": 5,
+   "lines": [
+    null,
+    9849
+   ],
+   "scroll": "PHerc. 1545",
+   "slices": "8,500-9,500",
+   "turns": "ACW",
+   "sheets": 115,
+   "blocks": 8,
+   "cm2": 14.1,
+   "computed_on": "processors",
+   "strips": null,
+   "together": 74.008,
+   "together_range": [
+    65.6,
+    83.2
+   ],
+   "together_steps": 10625,
+   "pieces_given": 4162,
+   "pieces_cm2": 190.6,
+   "strips_given": 38784,
+   "strips_cm2": 1581.5,
+   "strips_fit": null,
+   "both_fit": {
+    "before": 74.01,
+    "after": 75.81,
+    "gain": 1.8,
+    "gain_range": [
+     0.77,
+     2.62
+    ],
+    "turned_pieces_gain": -0.3,
+    "pieces_followed": [
+     75.19,
+     79.32
+    ],
+    "folded_pct": 0.024
+   },
+   "steps_said": "10,000 with the strips alone, started anew with 18.3 voxels from sheet to sheet instead of 11.0 and with the winding numbers of my own count, then with the pieces too each quarter of the height by itself for 625 more and put together, all with the upright strips moved 4 voxels inwards",
+   "beside": {
+    "line": 9593,
+    "steps": 6000,
+    "share": 67.367,
+    "after": 74.86
+   }
+  },
+  {
+   "wave": 5,
+   "lines": [
+    null,
     9644
    ],
    "scroll": "PHerc. 1545",
@@ -3824,6 +4014,152 @@
    "blocks": 9
   },
   {
+   "line": 9177,
+   "scroll": "PHerc. 0813",
+   "slices": "4,500-5,500",
+   "turns": "CW",
+   "fit": "strips and pieces",
+   "steps_each": 625,
+   "before": 58.89,
+   "before_as_processors_read_it": null,
+   "start_chosen_as_the_highest": false,
+   "upright_strips_first_moved_here": false,
+   "learning_rate": [
+    0.32,
+    0.1
+   ],
+   "each_part_alone": [
+    58.7,
+    58.82,
+    59.7,
+    58.55
+   ],
+   "together": 59.55,
+   "asked_for": 59.89,
+   "asked_folds_pct": 0.5,
+   "reached": false,
+   "folded_pct": 0.004,
+   "after_the_last_step": 63.54,
+   "gain": 3.99,
+   "gain_range": [
+    2.02,
+    5.73
+   ],
+   "turned_pieces_gain": -2.04,
+   "sheets": 59,
+   "blocks": 9
+  },
+  {
+   "line": 9895,
+   "scroll": "PHerc. 1203",
+   "slices": "11,000-12,000",
+   "turns": "CW",
+   "fit": "strips and pieces",
+   "steps_each": 625,
+   "before": 75.71,
+   "before_as_processors_read_it": null,
+   "start_chosen_as_the_highest": true,
+   "upright_strips_first_moved_here": false,
+   "pieces_join_here": true,
+   "learning_rate": [
+    0.32,
+    0.1
+   ],
+   "each_part_alone": [
+    76.19,
+    74.3,
+    75.34,
+    74.19
+   ],
+   "together": 77.19,
+   "asked_for": 76.71,
+   "asked_folds_pct": 0.5,
+   "reached": true,
+   "folded_pct": 0.027,
+   "after_the_last_step": 80.95,
+   "gain": 3.76,
+   "gain_range": [
+    1.92,
+    5.06
+   ],
+   "turned_pieces_gain": -0.93,
+   "sheets": 97,
+   "blocks": 8
+  },
+  {
+   "line": 9185,
+   "scroll": "PHerc. 1203",
+   "slices": "11,000-12,000",
+   "turns": "CW",
+   "fit": "strips and pieces",
+   "steps_each": 625,
+   "before": 77.19,
+   "before_as_processors_read_it": null,
+   "start_chosen_as_the_highest": true,
+   "upright_strips_first_moved_here": false,
+   "learning_rate": [
+    0.32,
+    0.1
+   ],
+   "each_part_alone": [
+    77.39,
+    75.22,
+    76.29,
+    75.75
+   ],
+   "together": 77.7,
+   "asked_for": 78.19,
+   "asked_folds_pct": 0.5,
+   "reached": false,
+   "folded_pct": 0.031,
+   "after_the_last_step": 80.95,
+   "gain": 3.26,
+   "gain_range": [
+    1.27,
+    4.76
+   ],
+   "turned_pieces_gain": -1.53,
+   "sheets": 97,
+   "blocks": 8
+  },
+  {
+   "line": 9849,
+   "scroll": "PHerc. 1545",
+   "slices": "8,500-9,500",
+   "turns": "ACW",
+   "fit": "strips and pieces",
+   "steps_each": 625,
+   "before": 73.29,
+   "before_as_processors_read_it": null,
+   "start_chosen_as_the_highest": true,
+   "upright_strips_first_moved_here": false,
+   "pieces_join_here": true,
+   "learning_rate": [
+    0.32,
+    0.1
+   ],
+   "each_part_alone": [
+    74.0,
+    73.46,
+    73.21,
+    73.44
+   ],
+   "together": 74.01,
+   "asked_for": 74.29,
+   "asked_folds_pct": 0.5,
+   "reached": false,
+   "folded_pct": 0.024,
+   "after_the_last_step": 75.81,
+   "gain": 1.8,
+   "gain_range": [
+    0.77,
+    2.62
+   ],
+   "turned_pieces_gain": -0.3,
+   "sheets": 115,
+   "blocks": 8
+  },
+  {
    "line": 9644,
    "scroll": "PHerc. 1545",
    "slices": "8,500-9,500",
@@ -4471,6 +4807,52 @@
    "turned_pieces_gain": -1.21,
    "sheets": 532,
    "blocks": 26
+  }
+ ],
+ "pieces_join_a_strips_fit": [
+  {
+   "line": 9895,
+   "of": 9743,
+   "scroll": "PHerc. 1203",
+   "slices": "11,000-12,000",
+   "range_before": [
+    0.37,
+    2.42
+   ],
+   "range_after": [
+    -0.51,
+    0.77
+   ],
+   "joined": [
+    77.19,
+    80.95
+   ],
+   "start": [
+    75.71,
+    80.99
+   ]
+  },
+  {
+   "line": 9849,
+   "of": 9769,
+   "scroll": "PHerc. 1545",
+   "slices": "8,500-9,500",
+   "range_before": [
+    -0.93,
+    2.0
+   ],
+   "range_after": [
+    -0.95,
+    1.58
+   ],
+   "joined": [
+    74.01,
+    75.81
+   ],
+   "start": [
+    73.29,
+    75.45
+   ]
   }
  ],
  "second_starts_stopped": [

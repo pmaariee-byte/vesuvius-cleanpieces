@@ -113,7 +113,7 @@ The share rises in all twenty-five windows, by 13 to 50 points; in twenty-two of
 
 **Twelve of the thirteen scrolls of the prize list.** PHerc. 0268 is missing: the set of test sheets that this table is read on has none there that lies wholly in the lower two thirds of the scroll, the part I test in, at heights that its centre line covers.
 
-**The turning direction.** The fit has to be told which way the scroll turns (CW or ACW): shown is the direction that the organisers' catalogue gives. For 0125 and 1203 it gives none. Theirs is read off the public unrolling of the whole scroll: counted along it, the turns of both grow outwards only if they turn CW (`packs/turn_numbers.py` does that count). The rows of both are fitted as CW; I had fitted them as ACW before, and those figures stand in docs/directions.json. Both directions were tried in eleven windows; with the pieces they differ by at most 3.7 points (docs/directions.json). On 1203 one direction ran on a graphics card and the other on processors.
+**The turning direction.** The fit has to be told which way the scroll turns (CW or ACW): shown is the direction that the organisers' catalogue gives. For 0125 and 1203 it gives none; the rows of both are fitted as CW, which was settled without these figures. The figures of both directions stand in docs/directions.json. Both directions were tried in eleven windows; with the pieces they differ by at most 3.7 points (docs/directions.json). On 1203 one direction ran on a graphics card and the other on processors.
 
 **The outer shell.** In these windows neither of the two fits had it: 0813 (slices 6,000-7,000), 1203 (slices 12,000-13,000), 1218 (slices 6,000-7,000), 1447 (slices 5,000-7,000) and 1545 (slices 10,000-11,000 and 12,000-13,000), and outside the prize list MANB (slices 2,000-3,000, 4,000-5,000 and 6,000-7,000). One row of the shell fell on the last slice of the fit's table there and switched it off, without and with the pieces alike. The programs in fit/ are repaired; with --edge-row they give these figures again.
 
@@ -241,7 +241,7 @@ Automatic fibre strips of these scrolls are public: AFV v2 strips by praveenpere
 
 **What the pieces add in the fit itself.** In seven of the nine windows whose two fits had the same number of steps the share is higher with strips and pieces than with strips only (by -1.7 to +6.9 points; one random start each; the other four are in the table with both numbers of steps). Over all nine together, by area in cm2, the pieces add +3.1 points (95 % range 1.6 to 4.6).
 
-The strip set, in its version of 26 November 2026, covers 20 of the 35 scans. On the other 15 (0009B, 0139, 0306B, 0332, 0343, 0814, 0841, 1299, 1447, 1451, 1667, MAN5, MANB, Paris 3, Paris 4) there are 46,599 cm2 of pieces. Changed in the strips by me: those that their maker flags were left out, the others thinned to one point every 20 voxels and cut at 10 mm and at the window. They are not in this repository, and nothing made from them is in the packs. The unrolled surfaces of the windows were made without them; those of the twenty-two sections after the last step come from fits that were given them. Two finished fits that were given strips lie beside the surfaces, for `fit/last_step.py`; the card there names their maker and licence. Pieces and strips are given side by side, as patches with the same weights. The test sheets are the same as in the table of prize scrolls. Every figure of these windows: docs/strips.json and docs/nine.json.
+The strip set, in its version of 26 November 2026, covers 20 of the 35 scans. On the other 15 (0009B, 0139, 0306B, 0332, 0343, 0814, 0841, 1299, 1447, 1451, 1667, MAN5, MANB, Paris 3, Paris 4) there are 46,599 cm2 of pieces. Changed in the strips by me: those that their maker flags were left out, the others thinned to one point every 20 voxels and cut at 10 mm and at the window. They are not in this repository, and nothing made from them is in the packs. The unrolled surfaces of the windows were made without them; those of the twenty-nine sections after the last step come from fits that were given them. Two finished fits that were given strips lie beside the surfaces, for `fit/last_step.py`; the card there names their maker and licence. Pieces and strips are given side by side, as patches with the same weights. The test sheets are the same as in the table of prize scrolls. Every figure of these windows: docs/strips.json and docs/nine.json.
 
 Given to the fit, and the public test sheets it was read on: 0125 4,500-5,500: 7,296 of my patches (342 cm2) and 60,564 strips (2,111 cm2), 101 test sheets; 0191 6,500-7,500: 8,570 of my patches (396 cm2) and 64,054 strips (2,252 cm2), 29 test sheets; 0211 4,500-5,500: 5,734 of my patches (293 cm2) and 40,305 strips (1,534 cm2), 33 test sheets; 0257 10,500-11,500: 3,542 of my patches (144 cm2) and 35,633 strips (1,199 cm2), 11 test sheets; 0358 3,500-4,500: 7,749 of my patches (355 cm2) and 53,557 strips (1,840 cm2), 59 test sheets; 0800 9,500-10,500: 9,423 of my patches (497 cm2) and 69,387 strips (2,430 cm2), 532 test sheets; 0813 6,000-7,000: 6,024 of my patches (260 cm2) and 46,565 strips (1,466 cm2), 121 test sheets; 0826 10,500-11,500: 4,874 of my patches (238 cm2) and 31,092 strips (1,191 cm2), 108 test sheets; 0826 11,500-12,500: 4,536 of my patches (220 cm2) and 32,208 strips (1,297 cm2), 133 test sheets; 1203 12,000-13,000: 5,916 of my patches (313 cm2) and 42,776 strips (1,620 cm2), 126 test sheets; 1218 9,500-10,500: 4,002 of my patches (171 cm2) and 33,181 strips (1,180 cm2), 89 test sheets; 1218 14,500-15,500: 3,482 of my patches (147 cm2) and 29,908 strips (1,047 cm2), 111 test sheets; 1545 8,500-9,500: 4,162 of my patches (191 cm2) and 38,784 strips (1,582 cm2), 115 test sheets.
 
@@ -251,19 +251,19 @@ Given to the fit, and the public test sheets it was read on: 0125 4,500-5,500: 7
 
 | scroll | slices | steps | fit with strips only | then the last step with the pieces | gain (95 % range) | the same step with the strips instead | with the pieces turned to a wrong place | fit with strips and pieces | then the last step | with the pieces turned to a wrong place |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PHerc. 0125 | 4,500-5,500 | 10,000 | 63.8 | 71.2 | +7.4 (5.1 to 9.3) | - | -2.1 | 70.0 | 75.7 (+5.7, 4.5 to 7.0) | -2.9 |
-| PHerc. 0191 | 6,500-7,500 | 10,000 | 63.3 | 68.5 | +5.2 (2.8 to 8.2) | - | +0.2 | 61.6 | 66.1 (+4.5, 2.7 to 6.7) | -0.1 |
-| PHerc. 0211 | 4,500-5,500 | 10,000 / 6,000 | 68.5 | 78.1 | +9.5 (6.7 to 22.9) | - | +0.0 | 74.3 | 82.8 (+8.6, -3.3 to 9.4) | -2.6 |
-| PHerc. 0257 | 10,500-11,500 | 10,000 | 50.7 | 51.7 | +1.0 (-1.4 to 1.9) | - | -0.4 | 49.9 | 51.6 (+1.8, 1.0 to 2.1) | +0.4 |
-| PHerc. 0358 | 3,500-4,500 | 6,000 | 65.2 | 71.2 | +6.0 (5.4 to 7.8) | - | -0.2 | 69.4 | 76.2 (+6.8, 5.9 to 9.9) | -1.3 |
-| PHerc. 0800 | 9,500-10,500 | 6,000 / 10,000 | 64.5 | 75.9 | +11.4 (9.6 to 12.8) | - | -0.9 | 73.7 | 81.5 (+7.8, 6.4 to 8.6) | -0.9 |
-| PHerc. 0813 | 6,000-7,000 | 5,000 / 10,000 | 43.4 | 45.0 | +1.6 (0.6 to 3.8) | - | +0.4 | 50.5 | 54.1 (+3.7, 1.0 to 5.3) | -0.3 |
-| PHerc. 0826 | 10,500-11,500 | 10,000 | 61.1 | 68.5 | +7.4 (5.9 to 9.9) | +0.8 | -1.3 | 61.5 | 69.1 (+7.6, 6.0 to 9.7) | -0.7 |
-| PHerc. 0826 | 11,500-12,500 | 10,000 | 55.7 | 64.1 | +8.4 (5.8 to 10.2) | +2.1 | +1.0 | 59.6 | 66.8 (+7.1, 5.1 to 8.2) | -0.6 |
-| PHerc. 1203 | 12,000-13,000 | 10,000 | 68.7 | 77.4 | +8.8 (5.0 to 12.3) | - | -1.0 | 70.5 | 77.6 (+7.1, 5.0 to 9.1) | -0.9 |
-| PHerc. 1218 | 9,500-10,500 | 10,000 | 65.4 | 73.1 | +7.7 (4.1 to 10.6) | +0.6 | +0.3 | 72.3 | 80.5 (+8.2, 5.1 to 9.4) | -3.4 |
-| PHerc. 1218 | 14,500-15,500 | 10,000 | 67.7 | 74.7 | +7.0 (5.5 to 8.3) | +1.1 | +0.6 | 69.2 | 74.7 (+5.6, 3.4 to 7.7) | +0.2 |
-| PHerc. 1545 | 8,500-9,500 | 10,000 / 6,000 | 65.9 | 73.3 | +7.4 (5.2 to 11.9) | - | -0.8 | 67.4 | 74.9 (+7.5, 5.6 to 8.8) | -0.9 |
+| PHerc. 0125 | 4,500-5,500 | 10,000 | 63.8 | 71.2 | +7.4 (5.1 to 9.3) | - | 61.7 (-2.1) | 70.0 | 75.7 (+5.7, 4.5 to 7.0) | 67.1 (-2.9) |
+| PHerc. 0191 | 6,500-7,500 | 10,000 | 63.3 | 68.5 | +5.2 (2.8 to 8.2) | - | 63.4 (+0.2) | 61.6 | 66.1 (+4.5, 2.7 to 6.7) | 61.5 (-0.1) |
+| PHerc. 0211 | 4,500-5,500 | 10,000 / 6,000 | 68.5 | 78.1 | +9.5 (6.7 to 22.9) | - | 68.5 (+0.0) | 74.3 | 82.8 (+8.6, -3.3 to 9.4) | 71.6 (-2.6) |
+| PHerc. 0257 | 10,500-11,500 | 10,000 | 50.7 | 51.7 | +1.0 (-1.4 to 1.9) | - | 50.4 (-0.4) | 49.9 | 51.6 (+1.8, 1.0 to 2.1) | 50.3 (+0.4) |
+| PHerc. 0358 | 3,500-4,500 | 6,000 | 65.2 | 71.2 | +6.0 (5.4 to 7.8) | - | 65.0 (-0.2) | 69.4 | 76.2 (+6.8, 5.9 to 9.9) | 68.1 (-1.3) |
+| PHerc. 0800 | 9,500-10,500 | 6,000 / 10,000 | 64.5 | 75.9 | +11.4 (9.6 to 12.8) | - | 63.6 (-0.9) | 73.7 | 81.5 (+7.8, 6.4 to 8.6) | 72.8 (-0.9) |
+| PHerc. 0813 | 6,000-7,000 | 5,000 / 10,000 | 43.4 | 45.0 | +1.6 (0.6 to 3.8) | - | 43.8 (+0.4) | 50.5 | 54.1 (+3.7, 1.0 to 5.3) | 50.1 (-0.3) |
+| PHerc. 0826 | 10,500-11,500 | 10,000 | 61.1 | 68.5 | +7.4 (5.9 to 9.9) | +0.8 | 59.8 (-1.3) | 61.5 | 69.1 (+7.6, 6.0 to 9.7) | 60.8 (-0.7) |
+| PHerc. 0826 | 11,500-12,500 | 10,000 | 55.7 | 64.1 | +8.4 (5.8 to 10.2) | +2.1 | 56.7 (+1.0) | 59.6 | 66.8 (+7.1, 5.1 to 8.2) | 59.1 (-0.6) |
+| PHerc. 1203 | 12,000-13,000 | 10,000 | 68.7 | 77.4 | +8.8 (5.0 to 12.3) | - | 67.7 (-1.0) | 70.5 | 77.6 (+7.1, 5.0 to 9.1) | 69.7 (-0.9) |
+| PHerc. 1218 | 9,500-10,500 | 10,000 | 65.4 | 73.1 | +7.7 (4.1 to 10.6) | +0.6 | 65.8 (+0.3) | 72.3 | 80.5 (+8.2, 5.1 to 9.4) | 69.0 (-3.4) |
+| PHerc. 1218 | 14,500-15,500 | 10,000 | 67.7 | 74.7 | +7.0 (5.5 to 8.3) | +1.1 | 68.3 (+0.6) | 69.2 | 74.7 (+5.6, 3.4 to 7.7) | 69.4 (+0.2) |
+| PHerc. 1545 | 8,500-9,500 | 10,000 / 6,000 | 65.9 | 73.3 | +7.4 (5.2 to 11.9) | - | 65.2 (-0.8) | 67.4 | 74.9 (+7.5, 5.6 to 8.8) | 66.4 (-0.9) |
 
 **What the last step adds.** 8.1 points on average, by area in cm2, to the thirteen fits that had strips but no pieces (95 % range 7.0 to 9.2), and 1.8 to 8.6 to the thirteen that had both.
 
@@ -329,7 +329,7 @@ It is the best of four variants that I tried on the middle 200 slices of four fi
 
 Over the 27 the finer pass gives 1.8 points more than the last step on average (-1.6 to +3.5), and 2.3 by area in cm2 (95 % range 2.0 to 2.5). In one of them it gives less than the last step: PHerc. 0257, 10,500-11,500, strips only (51.7 -> 50.1). In six of the 27 the second pass was left out, because fewer of the held-out pieces lay on one winding after it; there the gain comes from using the first shift whole. Against the fit before any step the finer pass gains 7.9 points on average. With the pieces turned to a wrong place the change is -2.0 on average, +1.2 at the most. No cell folds. Read on the written windings alone, a point every 10 voxels, the last step gives +5.2 and the finer pass +6.9.
 
-On 38 more finished fits outside that list, all with strips, several of them longer or repeated fits of the same windows, it gave -0.2 to +3.3 points against the last step, +1.3 on average; in one of them it was lower; in thirteen the second pass was left out. One random start each. Every figure: docs/finer.json.
+On 44 more finished fits outside that list, all with strips, several of them longer or repeated fits of the same windows, it gave -0.2 to +3.3 points against the last step, +1.2 on average; in one of them it was lower; in sixteen the second pass was left out. One random start each. Every figure: docs/finer.json.
 
 ### The last step on the written windings
 
@@ -350,7 +350,7 @@ A checkpoint of the organisers' fit holds the shift only at the windings; betwee
 
 ### A number for each piece
 
-After the last step, each piece that the surface follows gets the number of the winding it lies on in this window's unrolling, 11.6 to 59.1 % of the pieces' area (`pieces.csv`, one line a piece). A piece gets a number when at least 95 % of it lies on its winding, by the organisers' own measure. Read in twenty-seven of the thirty-three windows with strips and pieces on this page. The check uses the public test sheets, which neither the fit nor the step reads: two points that lie on one sheet but on two different pieces must have numbers that fit together.
+After the last step, each piece that the surface follows gets the number of the winding it lies on in this window's unrolling, 11.6 to 59.1 % of the pieces' area (`pieces.csv`, one line a piece). A piece gets a number when at least 95 % of it lies on its winding, by the organisers' own measure. Read in all thirty-three windows with strips and pieces on this page. The check uses the public test sheets, which neither the fit nor the step reads: two points that lie on one sheet but on two different pieces must have numbers that fit together.
 
 | scroll | slices | fit with | pieces | with a number | share of the pieces' area | wrong pairs (95 % range) | by chance |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -381,39 +381,45 @@ After the last step, each piece that the surface follows gets the number of the 
 | PHerc. 0800 | 10,500-11,500 | strips and pieces | 9,850 | 3,090 | 30.5 % | 1.36 % (0.18 to 3.21) | 78.8 % |
 | PHerc. 1203 | 6,500-7,500 | strips and pieces | 5,308 | 2,097 | 36.1 % | 0.92 % (0.11 to 3.0) | 81.3 % |
 | PHerc. 1545 | 9,000-10,000 | strips and pieces | 2,886 | 1,247 | 42.7 % | 0.77 % (0.06 to 2.04) | 77.8 % |
+| PHerc. 0211 | 8,500-9,500 | strips and pieces | 5,922 | 3,201 | 54.6 % | 0.01 % (0.0 to 0.07) | 74.1 % |
+| PHerc. 0358 | 3,500-4,500 | strips and pieces | 7,734 | 3,210 | 37.8 % | 0.23 % (0.04 to 0.62) | 79.1 % |
+| PHerc. 0813 | 4,500-5,500 | strips and pieces | 6,971 | 1,518 | 19.1 % | 1.29 % (0.14 to 4.04) | 86.7 % |
+| PHerc. 1203 | 4,500-5,500 | strips and pieces | 7,304 | 2,164 | 26.0 % | 1.47 % (0.22 to 3.89) | 89.6 % |
+| PHerc. 1203 | 11,500-12,500 | strips and pieces | 5,582 | 2,364 | 41.3 % | 0.26 % (0.09 to 0.59) | 84.9 % |
+| PHerc. 0800 | 11,000-12,500 | strips and pieces | 13,522 | 4,756 | 34.4 % | 0.46 % (0.28 to 0.71) | 81.2 % |
 
-Wrong pairs: the numbers do not fit together. By chance: the same with the numbers of other pieces nearby, dealt out by lot. 1218 9,500-10,500: 8.1 million pairs on 52 test sheets; 1218 14,500-15,500: 10.0 million pairs on 46 test sheets; 0826 10,500-11,500: 8.9 million pairs on 46 test sheets; 0826 11,500-12,500: 4.6 million pairs on 56 test sheets; 0800 9,500-10,500: 104.8 million pairs on 327 test sheets; 0125 4,500-5,500: 10.8 million pairs on 53 test sheets; 0191 6,500-7,500: 0.8 million pairs on 10 test sheets; 0211 4,500-5,500: 11.3 million pairs on 24 test sheets; 1218 11,000-12,500: 8.9 million pairs on 60 test sheets; 0813 6,000-7,000: 3.7 million pairs on 28 test sheets; 1203 12,000-13,000: 22.1 million pairs on 85 test sheets; 0826 3,000-4,000: 12.4 million pairs on 50 test sheets; 1203 11,000-12,000: 7.1 million pairs on 46 test sheets; 0211 7,000-8,000: 1.5 million pairs on 20 test sheets; 1203 7,000-8,000: 5.9 million pairs on 42 test sheets; 1545 10,500-11,500: 1.2 million pairs on 18 test sheets; 1545 8,500-9,500: 9.0 million pairs on 61 test sheets; 0125 11,000-12,000: 6.8 million pairs on 37 test sheets; 0800 11,000-12,000: 139.2 million pairs on 418 test sheets; 0813 10,500-11,500: 5.7 million pairs on 36 test sheets; 0800 10,000-11,000: 47.2 million pairs on 192 test sheets; 1545 8,000-9,000: 7.9 million pairs on 46 test sheets; 0800 10,500-11,500: 62.0 million pairs on 206 test sheets; 1203 6,500-7,500: 7.3 million pairs on 44 test sheets; 1545 9,000-10,000: 7.6 million pairs on 33 test sheets. Without a rate, because fewer than ten test sheets carry two numbered pieces there: 0257 10,500-11,500 and 0813 9,500-10,500; every figure is in docs/piece_windings.json. A test sheet is a single sheet, so this checks the numbers along a sheet, not the count from one sheet to the next. The numbers count the windings of this window's fit; they are no turn numbers of the scroll.
+Wrong pairs: the numbers do not fit together. By chance: the same with the numbers of other pieces nearby, dealt out by lot. 1218 9,500-10,500: 8.1 million pairs on 52 test sheets; 1218 14,500-15,500: 10.0 million pairs on 46 test sheets; 0826 10,500-11,500: 8.9 million pairs on 46 test sheets; 0826 11,500-12,500: 4.6 million pairs on 56 test sheets; 0800 9,500-10,500: 104.8 million pairs on 327 test sheets; 0125 4,500-5,500: 10.8 million pairs on 53 test sheets; 0191 6,500-7,500: 0.8 million pairs on 10 test sheets; 0211 4,500-5,500: 11.3 million pairs on 24 test sheets; 1218 11,000-12,500: 8.9 million pairs on 60 test sheets; 0813 6,000-7,000: 3.7 million pairs on 28 test sheets; 1203 12,000-13,000: 22.1 million pairs on 85 test sheets; 0826 3,000-4,000: 12.4 million pairs on 50 test sheets; 1203 11,000-12,000: 7.1 million pairs on 46 test sheets; 0211 7,000-8,000: 1.5 million pairs on 20 test sheets; 1203 7,000-8,000: 5.9 million pairs on 42 test sheets; 1545 10,500-11,500: 1.2 million pairs on 18 test sheets; 1545 8,500-9,500: 9.0 million pairs on 61 test sheets; 0125 11,000-12,000: 6.8 million pairs on 37 test sheets; 0800 11,000-12,000: 139.2 million pairs on 418 test sheets; 0813 10,500-11,500: 5.7 million pairs on 36 test sheets; 0800 10,000-11,000: 47.2 million pairs on 192 test sheets; 1545 8,000-9,000: 7.9 million pairs on 46 test sheets; 0800 10,500-11,500: 62.0 million pairs on 206 test sheets; 1203 6,500-7,500: 7.3 million pairs on 44 test sheets; 1545 9,000-10,000: 7.6 million pairs on 33 test sheets; 0211 8,500-9,500: 3.0 million pairs on 14 test sheets; 0358 3,500-4,500: 6.1 million pairs on 32 test sheets; 0813 4,500-5,500: 2.8 million pairs on 26 test sheets; 1203 4,500-5,500: 5.6 million pairs on 35 test sheets; 1203 11,500-12,500: 11.7 million pairs on 67 test sheets; 0800 11,000-12,500: 162.9 million pairs on 472 test sheets. Without a rate, because fewer than ten test sheets carry two numbered pieces there: 0257 10,500-11,500 and 0813 9,500-10,500; every figure is in docs/piece_windings.json. The table has the first fit of each window. On sixteen later fits of eight of these windows 0.38 to 2.56 % of the pairs are wrong; on the two of PHerc. 0813, 4,500-5,500, that were carried on in parts of the height, 5.59 % (0.62 to 11.33) and 7.11 % (0.39 to 16.34), by chance 84.3 and 82.5 %. A test sheet is a single sheet, so this checks the numbers along a sheet, not the count from one sheet to the next. The numbers count the windings of this window's fit; they are no turn numbers of the scroll.
 
 ### More sections with strips and pieces
 
 On twenty more sections of eight scrolls the fit got the strips and the pieces together, and its end state was then moved onto the pieces by the last step. On eight of them it was also run with the strips alone. 4,000 to 10,000 steps, in the table (two numbers: with the strips alone / with strips and pieces), one random start each, on ordinary processors. Eight of the sections were chosen before any of them was fitted, by two numbers: how far the organisers' public surface normals lie off a plain spiral round the centre line there, and how much papyrus my pieces hold. Of those in the table, four were chosen later, with fewer steps: three that stand in the table of prize scrolls with the pieces alone, and one more by the same two numbers. Five more were then taken by these numbers; these may share up to 500 slices with another section. One more was taken because of its figure with the pieces alone, the best of its scroll in the table of prize scrolls: 0813 4,500-5,500. Two are larger, 1,500 slices: 0800 11,000-12,500, the large window of the table of prize scrolls and 1218 11,000-12,500, whose slices were fixed before its fit, not by these two numbers. The column with the pieces alone is from the table of prize scrolls, without strips and without the last step; where that fit had another number of steps than the one in the same row, its number stands beside the figure, and then the two figures do not show what the strips add.
 
-| scroll | slices | steps | test sheets | pieces alone, no strips | fit with strips | then the last step | fit with strips and pieces | then the last step |
+| scroll | slices | steps | test sheets | pieces alone, no strips | fit with strips | then the last step; with the pieces turned to a wrong place | fit with strips and pieces | then the last step; with the pieces turned to a wrong place |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PHerc. 0125 | 11,000-12,000 | 4,602 / 6,000 | 113 | - | 65.3 (58.3 to 69.4) | 70.0 (+4.8, 2.8 to 6.0) | 64.2 (55.1 to 68.6) | 71.0 (+6.8, 5.7 to 8.6) |
-| PHerc. 0211 | 7,000-8,000 | 8,000 | 37 | - | - | - | 58.3 (57.3 to 76.3) | 62.7 (+4.4, 1.9 to 4.5) |
-| PHerc. 0211 | 8,500-9,500 | 4,000 | 23 | 57.1 (10,000 steps) | - | - | 67.0 (60.8 to 73.0) | 74.3 (+7.4, -15.4 to 13.6) |
-| PHerc. 0800 | 10,000-11,000 | 4,000 | 465 | - | - | - | 65.6 (59.3 to 71.1) | 73.8 (+8.2, 6.4 to 9.7) |
-| PHerc. 0800 | 10,500-11,500 | 4,000 | 506 | - | - | - | 64.9 (57.7 to 70.8) | 74.9 (+10.0, 8.4 to 11.5) |
-| PHerc. 0800 | 11,000-12,000 | 8,000 | 719 | - | - | - | 70.1 (64.0 to 74.6) | 80.6 (+10.6, 9.3 to 12.4) |
-| PHerc. 0800 | 11,000-12,500 | 5,000 | 862 | 70.6 (30,000 steps) | - | - | 70.1 (64.2 to 73.9) | 80.3 (+10.2, 9.2 to 11.7) |
-| PHerc. 0813 | 4,500-5,500 | 7,000, from step 3,500 on with the upright strips moved 4 voxels inwards | 59 | 46.2 (10,000 steps) | - | - | 57.3 (47.9 to 66.6) | 61.8 (+4.5, 1.3 to 8.2) |
-| PHerc. 0813 | 9,500-10,500 | 5,000 / 8,000 | 67 | - | 30.8 (19.8 to 37.2) | 31.8 (+1.1, 0.4 to 1.6) | 37.9 (25.8 to 46.0) | 40.1 (+2.2, 0.7 to 3.5) |
-| PHerc. 0813 | 10,500-11,500 | 4,053 / 5,000 | 120 | 45.1 (10,000 steps) | 46.0 (33.2 to 57.9) | 50.0 (+4.1, 2.5 to 5.8) | 46.7 (34.0 to 60.5) | 50.1 (+3.4, 1.3 to 5.0) |
-| PHerc. 0826 | 3,000-4,000 | 5,000 / 8,000 | 107 | 52.0 (10,000 steps) | 63.2 (54.2 to 69.8) | 68.0 (+4.8, 3.7 to 5.8) | 65.6 (55.1 to 73.9) | 71.0 (+5.4, 3.5 to 6.8) |
-| PHerc. 1203 | 4,500-5,500 | 4,000 | 93 | 51.3 (10,000 steps) | - | - | 62.7 (53.8 to 72.6) | 67.8 (+5.0, 2.9 to 6.5) |
-| PHerc. 1203 | 6,500-7,500 | 4,000 | 126 | - | - | - | 67.8 (63.6 to 69.4) | 73.9 (+6.1, 3.9 to 8.3) |
-| PHerc. 1203 | 7,000-8,000 | 5,000 / 6,000 | 104 | - | 63.9 (57.2 to 67.7) | 69.9 (+6.0, 3.2 to 8.5) | 65.7 (60.7 to 72.3) | 71.9 (+6.2, 3.4 to 8.4) |
-| PHerc. 1203 | 11,000-12,000 | 5,000 / 8,000 | 97 | - | 69.1 (63.9 to 75.0) | 76.0 (+6.9, 4.2 to 10.4) | 68.1 (59.8 to 72.6) | 72.6 (+4.5, 2.4 to 7.9) |
-| PHerc. 1203 | 11,500-12,500 | 4,000 | 134 | - | - | - | 69.5 (61.6 to 74.4) | 77.3 (+7.8, 4.8 to 11.2) |
-| PHerc. 1218 | 11,000-12,500 | 10,000 | 138 | - | - | - | 65.8 (57.5 to 72.3) | 71.4 (+5.7, 4.5 to 7.4) |
-| PHerc. 1545 | 8,000-9,000 | 4,000 | 95 | - | 60.1 (57.3 to 69.4) | 68.6 (+8.6, 4.7 to 10.9) | 64.5 (62.0 to 70.6) | 70.5 (+6.1, 1.6 to 7.9) |
-| PHerc. 1545 | 9,000-10,000 | 7,000 | 90 | - | - | - | 65.5 (59.4 to 76.3) | 71.6 (+6.1, 2.9 to 8.1) |
-| PHerc. 1545 | 10,500-11,500 | 5,000 / 6,000 | 99 | - | 50.9 (40.3 to 68.0) | 55.2 (+4.3, 1.8 to 5.7) | 56.5 (51.0 to 64.9) | 60.2 (+3.6, 2.7 to 6.2) |
+| PHerc. 0125 | 11,000-12,000 | 4,602 / 6,000 | 113 | - | 65.3 (58.3 to 69.4) | 70.0 (+4.8, 2.8 to 6.0); 65.6 (+0.3) | 64.2 (55.1 to 68.6) | 71.0 (+6.8, 5.7 to 8.6); 64.0 (-0.2) |
+| PHerc. 0211 | 7,000-8,000 | 8,000 | 37 | - | - | - | 58.3 (57.3 to 76.3) | 62.7 (+4.4, 1.9 to 4.5); 57.2 (-1.1) |
+| PHerc. 0211 | 8,500-9,500 | 4,000 | 23 | 57.1 (10,000 steps) | - | - | 67.0 (60.8 to 73.0) | 74.3 (+7.4, -15.4 to 13.6); 65.5 (-1.4) |
+| PHerc. 0800 | 10,000-11,000 | 4,000 | 465 | - | - | - | 65.6 (59.3 to 71.1) | 73.8 (+8.2, 6.4 to 9.7); 65.2 (-0.4) |
+| PHerc. 0800 | 10,500-11,500 | 4,000 | 506 | - | - | - | 64.9 (57.7 to 70.8) | 74.9 (+10.0, 8.4 to 11.5); 62.5 (-2.3) |
+| PHerc. 0800 | 11,000-12,000 | 8,000 | 719 | - | - | - | 70.1 (64.0 to 74.6) | 80.6 (+10.6, 9.3 to 12.4); 65.7 (-4.4) |
+| PHerc. 0800 | 11,000-12,500 | 5,000 | 862 | 70.6 (30,000 steps) | - | - | 70.1 (64.2 to 73.9) | 80.3 (+10.2, 9.2 to 11.7); 67.2 (-2.9) |
+| PHerc. 0813 | 4,500-5,500 | 7,000, from step 3,500 on with the upright strips moved 4 voxels inwards | 59 | 46.2 (10,000 steps) | - | - | 57.3 (47.9 to 66.6) | 61.8 (+4.5, 1.3 to 8.2); 55.1 (-2.2) |
+| PHerc. 0813 | 9,500-10,500 | 5,000 / 8,000 | 67 | - | 30.8 (19.8 to 37.2) | 31.8 (+1.1, 0.4 to 1.6); 30.6 (-0.2) | 37.9 (25.8 to 46.0) | 40.1 (+2.2, 0.7 to 3.5); 37.9 (-0.0) |
+| PHerc. 0813 | 10,500-11,500 | 4,053 / 5,000 | 120 | 45.1 (10,000 steps) | 46.0 (33.2 to 57.9) | 50.0 (+4.1, 2.5 to 5.8); 43.0 (-3.0) | 46.7 (34.0 to 60.5) | 50.1 (+3.4, 1.3 to 5.0); 46.3 (-0.4) |
+| PHerc. 0826 | 3,000-4,000 | 5,000 / 8,000 | 107 | 52.0 (10,000 steps) | 63.2 (54.2 to 69.8) | 68.0 (+4.8, 3.7 to 5.8); 63.5 (+0.3) | 65.6 (55.1 to 73.9) | 71.0 (+5.4, 3.5 to 6.8); 66.0 (+0.3) |
+| PHerc. 1203 | 4,500-5,500 | 4,000 | 93 | 51.3 (10,000 steps) | - | - | 62.7 (53.8 to 72.6) | 67.8 (+5.0, 2.9 to 6.5); 62.2 (-0.6) |
+| PHerc. 1203 | 6,500-7,500 | 4,000 | 126 | - | - | - | 67.8 (63.6 to 69.4) | 73.9 (+6.1, 3.9 to 8.3); 66.0 (-1.9) |
+| PHerc. 1203 | 7,000-8,000 | 5,000 / 6,000 | 104 | - | 63.9 (57.2 to 67.7) | 69.9 (+6.0, 3.2 to 8.5); 62.2 (-1.7) | 65.7 (60.7 to 72.3) | 71.9 (+6.2, 3.4 to 8.4); 66.7 (+1.0) |
+| PHerc. 1203 | 11,000-12,000 | 5,000 / 8,000 | 97 | - | 69.1 (63.9 to 75.0) | 76.0 (+6.9, 4.2 to 10.4); 67.9 (-1.2) | 68.1 (59.8 to 72.6) | 72.6 (+4.5, 2.4 to 7.9); 66.7 (-1.4) |
+| PHerc. 1203 | 11,500-12,500 | 4,000 | 134 | - | - | - | 69.5 (61.6 to 74.4) | 77.3 (+7.8, 4.8 to 11.2); 67.9 (-1.6) |
+| PHerc. 1218 | 11,000-12,500 | 10,000 | 138 | - | - | - | 65.8 (57.5 to 72.3) | 71.4 (+5.7, 4.5 to 7.4); 66.6 (+0.8) |
+| PHerc. 1545 | 8,000-9,000 | 4,000 | 95 | - | 60.1 (57.3 to 69.4) | 68.6 (+8.6, 4.7 to 10.9); 60.8 (+0.7) | 64.5 (62.0 to 70.6) | 70.5 (+6.1, 1.6 to 7.9); 64.5 (-0.0) |
+| PHerc. 1545 | 9,000-10,000 | 7,000 | 90 | - | - | - | 65.5 (59.4 to 76.3) | 71.6 (+6.1, 2.9 to 8.1); 65.5 (+0.0) |
+| PHerc. 1545 | 10,500-11,500 | 5,000 / 6,000 | 99 | - | 50.9 (40.3 to 68.0) | 55.2 (+4.3, 1.8 to 5.7); 50.5 (-0.4) | 56.5 (51.0 to 64.9) | 60.2 (+3.6, 2.7 to 6.2); 56.7 (+0.1) |
 
 With the pieces turned to a wrong place the same step changes these fits by -4.4 to +1.0 points, -0.8 on average.
 
-**Longer fits.** Thirty-nine fits of windows in these tables with more steps: from the start, further from the finished fit ("then ... more"), further from the middle of the first fit or on a graphics card, and some, as their rows say, with the upright strips moved 4 voxels inwards, the shift that villa offers for upright fibres, which lie on the back of the sheet; each was fixed before its own figure was known. The tables above keep the first fit of each window. Against the first fit the share changes by -0.1 to +10.6 points, and by -3.0 to +8.8 where both are read after the last step: each of them stands in the table below. Nine more were begun anew with another distance between the sheets at the start, three rounds in parts of the height that went on from three of them included: -8.8 to +7.4 points against the first fit, -8.8 to +2.1 after the last step (docs/sections.json). PHerc. 0813, 6,000-7,000, was begun twice with the strips alone; the start with 5,000 steps was over first and stands in the tables above. The other one has the 10,000 steps of the fit with strips and pieces: 48.1 % against 50.5 % with the pieces, after the last step 52.0 against 54.1 %.
+**Longer fits.** Forty-two fits of windows in these tables with more steps: from the start, further from the finished fit ("then ... more"), further from the middle of the first fit or on a graphics card, and some, as their rows say, with the upright strips moved 4 voxels inwards, the shift that villa offers for upright fibres, which lie on the back of the sheet; each was fixed before its own figure was known. The tables above keep the first fit of each window. Against the first fit the share changes by -0.1 to +10.6 points, and by -3.0 to +8.8 where both are read after the last step: each of them stands in the table below. Ten more were begun anew with another distance between the sheets at the start, four rounds in parts of the height that went on from three of them included: -8.8 to +7.4 points against the first fit, -8.8 to +2.1 after the last step (docs/sections.json). PHerc. 0813, 6,000-7,000, was begun twice with the strips alone; the start with 5,000 steps was over first and stands in the tables above. The other one has the 10,000 steps of the fit with strips and pieces: 48.1 % against 50.5 % with the pieces, after the last step 52.0 against 54.1 %.
 
 | scroll | slices | fit with | steps | share | after the last step | longer fit: steps | share | after the last step |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -434,6 +440,7 @@ With the pieces turned to a wrong place the same step changes these fits by -4.4
 | PHerc. 0800 | 11,000-12,000 | strips and pieces | 8,000 | 70.1 | 80.6 | 8,000, then each quarter of the height by itself for 625 more and put together, these last ones with the upright strips moved 4 voxels inwards | 77.0 | 83.9 |
 | PHerc. 0800 | 11,000-12,000 | strips and pieces | 8,000 | 70.1 | 80.6 | 8,000, then twice each quarter of the height by itself for 625 more and put together, these last ones with the upright strips moved 4 voxels inwards | 78.4 | 84.5 |
 | PHerc. 0813 | 4,500-5,500 | strips and pieces | 7,000 | 57.3 | 61.8 | 7,000, then each quarter of the height by itself for 625 more and put together, from step 3,500 on with the upright strips moved 4 voxels inwards | 58.9 | 62.6 |
+| PHerc. 0813 | 4,500-5,500 | strips and pieces | 7,000 | 57.3 | 61.8 | 7,000, then twice each quarter of the height by itself for 625 more and put together, from step 3,500 on with the upright strips moved 4 voxels inwards | 59.5 | 63.5 |
 | PHerc. 0813 | 6,000-7,000 | strips | 5,000 | 43.4 | 45.0 | 10,000 | 48.1 | 52.0 |
 | PHerc. 0813 | 6,000-7,000 | strips | 5,000 | 43.4 | 45.0 | 10,000, then each quarter of the height by itself for 625 more and put together, these last ones with the upright strips moved 4 voxels inwards | 48.3 | 50.2 |
 | PHerc. 0813 | 6,000-7,000 | strips and pieces | 10,000 | 50.5 | 54.1 | 10,000, then each quarter of the height by itself for 625 more and put together, these last ones with the upright strips moved 4 voxels inwards | 50.3 | 54.0 |
@@ -441,6 +448,8 @@ With the pieces turned to a wrong place the same step changes these fits by -4.4
 | PHerc. 0813 | 10,500-11,500 | strips and pieces | 5,000 | 46.7 | 50.1 | 5,000, then 2,500 more, then each quarter of the height by itself for 625 more and put together, these last ones with the upright strips moved 4 voxels inwards | 52.9 | 54.5 |
 | PHerc. 0826 | 3,000-4,000 | strips and pieces | 8,000 | 65.6 | 71.0 | 8,000, then each quarter of the height by itself for 625 more and put together, these last ones with the upright strips moved 4 voxels inwards | 68.2 | 71.0 |
 | PHerc. 1203 | 11,000-12,000 | strips | 5,000 | 69.1 | 76.0 | 5,000, then 2,500 more with the upright strips moved 4 voxels inwards | 75.7 | 81.0 |
+| PHerc. 1203 | 11,000-12,000 | strips and pieces | 8,000 | 68.1 | 72.6 | 5,000 with the strips alone, then 2,500 more with the upright strips moved 4 voxels inwards, then each quarter of the height by itself for 625 more with the pieces as well and put together | 77.2 | 81.0 |
+| PHerc. 1203 | 11,000-12,000 | strips and pieces | 8,000 | 68.1 | 72.6 | 5,000 with the strips alone, then 2,500 more with the upright strips moved 4 voxels inwards, then twice each quarter of the height by itself for 625 more with the pieces as well and put together | 77.7 | 81.0 |
 | PHerc. 1203 | 12,000-13,000 | strips and pieces | 10,000 | 70.5 | 77.6 | 10,000, then 2,500 more | 72.1 | 80.2 |
 | PHerc. 1203 | 12,000-13,000 | strips and pieces | 10,000 | 70.5 | 77.6 | 10,000, then 2,500 more, then 2,500 more with the upright strips moved 4 voxels inwards | 78.3 | 82.2 |
 | PHerc. 1203 | 12,000-13,000 | strips and pieces | 10,000 | 70.5 | 77.6 | 10,000, then 2,500 more, then each quarter of the height by itself for 625 more and put together, these last ones with the upright strips moved 4 voxels inwards | 77.8 | 80.9 |
@@ -470,6 +479,10 @@ With the pieces turned to a wrong place the same step changes these fits by -4.4
 | PHerc. 0813 | 10,500-11,500 | strips and pieces | 49.17‡ | from 0.32 to 0.10 | 48.76, 50.07, 49.84, 51.00 | 52.86 | 0.04 % | 54.5 (+1.7, 0.5 to 2.8) | -1.7 | 120 in twelve blocks |
 | PHerc. 0358 | 3,500-4,500 | strips and pieces | 77.63 | from 0.32 to 0.10 | 77.19, 76.53, 77.39, 77.21 | 77.55 | 0.00 % | 81.1 (+3.5, 1.7 to 4.0) | -1.6 | 59 in two blocks |
 | PHerc. 0813 | 4,500-5,500 | strips and pieces | 57.29 | from 0.32 to 0.10 | 57.24, 57.54, 59.85, 57.33 | 58.89 | 0.01 % | 62.6 (+3.7, 1.7 to 5.8) | -1.8 | 59 in nine blocks |
+| PHerc. 0813 | 4,500-5,500 | strips and pieces | 58.89 | from 0.32 to 0.10 | 58.70, 58.82, 59.70, 58.55 | 59.55 | 0.00 % | 63.5 (+4.0, 2.0 to 5.7) | -2.0 | 59 in nine blocks |
+| PHerc. 1203 | 11,000-12,000 | strips and pieces | 75.71†§ | from 0.32 to 0.10 | 76.19, 74.30, 75.34, 74.19 | 77.19 | 0.03 % | 81.0 (+3.8, 1.9 to 5.1) | -0.9 | 97 in eight blocks |
+| PHerc. 1203 | 11,000-12,000 | strips and pieces | 77.19† | from 0.32 to 0.10 | 77.39, 75.22, 76.29, 75.75 | 77.70 | 0.03 % | 81.0 (+3.3, 1.3 to 4.8) | -1.5 | 97 in eight blocks |
+| PHerc. 1545 | 8,500-9,500 | strips and pieces | 73.29†§ | from 0.32 to 0.10 | 74.00, 73.46, 73.21, 73.44 | 74.01 | 0.02 % | 75.8 (+1.8, 0.8 to 2.6) | -0.3 | 115 in eight blocks |
 | PHerc. 1545 | 8,500-9,500 | strips and pieces | 70.85† | from 0.10 to 0.03 | 71.23, 70.90, 70.94, 70.79 | 71.18 | 0.00 % | 76.3 (+5.1, 2.7 to 7.2) | -1.4 | 115 in eight blocks |
 | PHerc. 1545 | 8,500-9,500 | strips and pieces | 71.18† | from 0.32 to 0.10 | 71.15, 70.96, 70.68, 70.62 | 70.90 | 0.00 % | 75.7 (+4.8, 2.6 to 6.1) | -1.3 | 115 in eight blocks |
 | PHerc. 1203 | 12,000-13,000 | strips and pieces | 78.30† | from 0.32 to 0.10 | 78.20, 77.77, 78.80, 78.88 | 79.30 | 0.03 % | 82.0 (+2.7, 2.1 to 4.8) | -1.6 | 126 in nine blocks |
@@ -486,7 +499,9 @@ With the pieces turned to a wrong place the same step changes these fits by -4.4
 | PHerc. 0800 | 11,000-12,000 | strips and pieces | 76.99 | from 0.32 to 0.10 | 77.34, 77.30, 76.84, 77.40 | 78.36 | 0.02 % | 84.5 (+6.2, 4.8 to 7.8) | -4.8 | 719 in twenty-four blocks |
 | PHerc. 0800 | 9,500-10,500 | strips and pieces | 79.03 | from 0.32 to 0.10 | 78.96, 78.72, 78.60, 79.12 | 79.52 | 0.01 % | 83.9 (+4.4, 3.4 to 5.3) | -1.2 | 532 in twenty-six blocks |
 
-† This start was taken because it read highest of its window at that time, before or after the last step, a choice made with the test sheets. ‡ This start had not had the upright strips moved, so two things change at once, and the gain is not that of the parts alone. The start of PHerc. 0358 reads 74.3 % the way the graphics card reads it that made it, and 72.6 % the way the processors of the parts read it; the four parts alone are at or around that, put together they have 75.4 %, and 79.2 % after the last step (0.8 to 4.6), on 59 test sheets in two blocks.
+† This start was taken because it read highest of its window at that time, before or after the last step, a choice made with the test sheets. ‡ This start had not had the upright strips moved, so two things change at once, and the gain is not that of the parts alone. § This start was fitted with the strips alone; the pieces join it in this round. The one of PHerc. 1545 had been begun anew with another distance between the sheets, 18.3 voxels instead of 11.0 (docs/sections.json). The start of PHerc. 0358 reads 74.3 % the way the graphics card reads it that made it, and 72.6 % the way the processors of the parts read it; the four parts alone are at or around that, put together they have 75.4 %, and 79.2 % after the last step (0.8 to 4.6), on 59 test sheets in two blocks.
+
+**On two windows the last step alone gets about as far as further fitting with the pieces.** On PHerc. 1203, 11,000-12,000, a strips fit moved by the last step reads 80.99 %; the same fit, first carried on with the pieces for 625 steps in each quarter of the height and then moved, reads 80.95 % (difference -0.5 to 0.8). On PHerc. 1545, 8,500-9,500, it is 75.45 and 75.81 % (-0.9 to 1.6). Before the last step the further fitting gives +1.5 (0.4 to 2.4) and +0.7 (-0.9 to 2.0).
 
 **The same fit twice.** PHerc. 0358, 3,500-4,500, was fitted twice side by side on one graphics card, strips alone, 10,500 steps, with nothing different but the upright strips: 68.9 % with the strips as published, 72.4 % with the upright ones moved (+3.5, 1.8 to 9.3; 59 test sheets in two blocks).
 
@@ -502,7 +517,7 @@ Some of these sections share slices with each other or with a window in another 
 
 **Twenty more sections** of eight scrolls were fitted with strips and pieces together (4,000 to 10,000 steps): 38 to 70 % of the hidden sheet area on one winding after the fit, 40 to 81 % after the last step, which adds 2.2 to 10.6 points. Eight of these sections were fitted with the strips alone too: there the last step adds 1.1 to 8.6 points, +5.1 over them together, by area in cm2. How they were chosen, and every one of them: [here](#more-sections-with-strips-and-pieces).
 
-**Longer fits.** Thirty-nine fits of windows in these tables with more steps: from the start, further from the finished fit ("then ... more"), further from the middle of the first fit or on a graphics card, and some, as their rows say, with the upright strips moved 4 voxels inwards, the shift that villa offers for upright fibres, which lie on the back of the sheet; each was fixed before its own figure was known. The tables above keep the first fit of each window. Against the first fit the share changes by -0.1 to +10.6 points, and by -3.0 to +8.8 where both are read after the last step; each of them: [here](#more-sections-with-strips-and-pieces).
+**Longer fits.** Forty-two fits of windows in these tables with more steps: from the start, further from the finished fit ("then ... more"), further from the middle of the first fit or on a graphics card, and some, as their rows say, with the upright strips moved 4 voxels inwards, the shift that villa offers for upright fibres, which lie on the back of the sheet; each was fixed before its own figure was known. The tables above keep the first fit of each window. Against the first fit the share changes by -0.1 to +10.6 points, and by -3.0 to +8.8 where both are read after the last step; each of them: [here](#more-sections-with-strips-and-pieces).
 <!-- /brief -->
 
 <!-- villa -->
@@ -1203,9 +1218,9 @@ such a patch held together becomes a piece of its own; `summary.json` counts the
 ## Download the pieces
 
 <!-- files -->
-The addresses stand in the README. The unrolled surfaces of 34 windows, from the fits with the pieces, one folder a window, every winding a tifxyz folder in it; and of 22 sections fitted with strips and pieces, as they are after the last step, ten of them with its option --finer. They are 0125 4,500-5,500 and 9,000-10,000; 0139 9,500-10,500; 0211 4,500-5,500 and 8,500-9,500; 0257 10,500-11,500; 0332 3,500-4,500; 0358 3,500-4,500; 0800 11,000-12,500; 0813 4,500-5,500, 6,000-7,000 and 10,500-11,500; 0826 3,000-4,000 and 11,500-12,500; 1203 4,500-5,500 and 12,000-13,000; 1218 6,000-7,000, 9,500-10,500 and 14,500-15,500; 1447 5,000-7,000, 5,500-6,500 and 9,500-10,500; 1545 8,500-9,500, 10,000-11,000 and 12,000-13,000; MANB 2,000-3,000, 3,000-4,000, 4,000-5,000, 5,000-6,000, 6,000-7,000, 7,000-8,000, 8,500-9,500, 9,500-10,500 and 10,500-11,500. After the last step: 0125 4,500-5,500 and 11,000-12,000; 0211 4,500-5,500 and 7,000-8,000; 0257 10,500-11,500; 0358 3,500-4,500; 0800 9,500-10,500, 10,000-11,000, 10,500-11,500 and 11,000-12,000; 0813 4,500-5,500 and 10,500-11,500; 0826 3,000-4,000; 1203 6,500-7,500, 7,000-8,000, 11,000-12,000 and 12,000-13,000; 1218 9,500-10,500; 1545 8,000-9,000, 8,500-9,500, 9,000-10,000 and 10,500-11,500. The other windows of the tables give their figures and no surface. The number of windings follows from a fit's starting spacing and is no count of sheets.
+The addresses stand in the README. The unrolled surfaces of 34 windows, from the fits with the pieces, one folder a window, every winding a tifxyz folder in it; and of 29 sections fitted with strips and pieces, as they are after the last step, eighteen of them with its option --finer. They are 0125 4,500-5,500 and 9,000-10,000; 0139 9,500-10,500; 0211 4,500-5,500 and 8,500-9,500; 0257 10,500-11,500; 0332 3,500-4,500; 0358 3,500-4,500; 0800 11,000-12,500; 0813 4,500-5,500, 6,000-7,000 and 10,500-11,500; 0826 3,000-4,000 and 11,500-12,500; 1203 4,500-5,500 and 12,000-13,000; 1218 6,000-7,000, 9,500-10,500 and 14,500-15,500; 1447 5,000-7,000, 5,500-6,500 and 9,500-10,500; 1545 8,500-9,500, 10,000-11,000 and 12,000-13,000; MANB 2,000-3,000, 3,000-4,000, 4,000-5,000, 5,000-6,000, 6,000-7,000, 7,000-8,000, 8,500-9,500, 9,500-10,500 and 10,500-11,500. After the last step: 0125 4,500-5,500 and 11,000-12,000; 0211 4,500-5,500, 7,000-8,000 and 8,500-9,500; 0257 10,500-11,500; 0358 3,500-4,500; 0800 9,500-10,500, 10,000-11,000, 10,500-11,500 and 11,000-12,000; 0813 4,500-5,500 and 10,500-11,500; 0826 3,000-4,000, 10,500-11,500 and 11,500-12,500; 1203 4,500-5,500, 6,500-7,500, 7,000-8,000, 11,000-12,000, 11,500-12,500 and 12,000-13,000; 1218 9,500-10,500, 11,000-12,500 and 14,500-15,500; 1545 8,000-9,000, 8,500-9,500, 9,000-10,000 and 10,500-11,500. The other windows of the tables give their figures and no surface. The number of windings follows from a fit's starting spacing and is no count of sheets.
 
-**The twenty-two sections with strips and pieces, and the fit that each surface comes from:**
+**The twenty-nine sections with strips and pieces, and the fit that each surface comes from:**
 
 | scroll | slices | steps of the fit | after the fit | after the last step | with the finer pass | in the README's table of best fits |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1213,20 +1228,27 @@ The addresses stand in the README. The unrolled surfaces of 34 windows, from the
 | PHerc. 0125 | 11,000-12,000 | 6,000 | 64.2 | 71.0 |  |  |
 | PHerc. 0211 | 4,500-5,500 | 6,000 | 74.3 | 82.8 | 85.9 | yes |
 | PHerc. 0211 | 7,000-8,000 | 8,000 | 58.3 | 62.7 |  |  |
+| PHerc. 0211 | 8,500-9,500 | 4,000 | 67.0 | 74.3 | 75.3 |  |
 | PHerc. 0257 | 10,500-11,500 | 10,000 | 49.9 | 51.6 |  |  |
 | PHerc. 0358 | 3,500-4,500 | 10,000 with the strips alone on a graphics card, then 2,500 more with the pieces on processors, then each quarter of the height by itself for 625 more and put together, all with the upright strips moved 4 voxels inwards | 77.6 | 81.2 | 82.2 | yes |
 | PHerc. 0800 | 9,500-10,500 | 10,000, then 2,500 more, then each quarter of the height by itself for 625 more and put together, these last ones with the upright strips moved 4 voxels inwards | 79.0 | 83.9 | 84.9 | yes |
 | PHerc. 0800 | 10,000-11,000 | 4,000 | 65.6 | 73.8 |  |  |
 | PHerc. 0800 | 10,500-11,500 | 4,000 | 64.9 | 74.9 |  |  |
-| PHerc. 0800 | 11,000-12,000 | 8,000, then each quarter of the height by itself for 625 more and put together, these last ones with the upright strips moved 4 voxels inwards | 77.0 | 83.9 | 85.5 | yes |
-| PHerc. 0813 | 4,500-5,500 | 7,000, then each quarter of the height by itself for 625 more and put together, from step 3,500 on with the upright strips moved 4 voxels inwards | 58.9 | 62.6 | 62.9 | yes |
-| PHerc. 0813 | 10,500-11,500 | 5,000 | 46.7 | 50.1 |  |  |
+| PHerc. 0800 | 11,000-12,000 | 8,000, then twice each quarter of the height by itself for 625 more and put together, these last ones with the upright strips moved 4 voxels inwards | 78.4 | 84.5 | 85.9 | yes |
+| PHerc. 0813 | 4,500-5,500 | 7,000, then twice each quarter of the height by itself for 625 more and put together, from step 3,500 on with the upright strips moved 4 voxels inwards | 59.5 | 63.5 | 64.2 † | yes |
+| PHerc. 0813 | 10,500-11,500 | 5,000, then 2,500 more, then each quarter of the height by itself for 625 more and put together, these last ones with the upright strips moved 4 voxels inwards | 52.9 | 54.5 | 54.9 † |  |
 | PHerc. 0826 | 3,000-4,000 | 8,000 | 65.6 | 71.0 | 72.8 | yes |
+| PHerc. 0826 | 10,500-11,500 | 10,000 | 61.5 | 69.1 | 71.3 * |  |
+| PHerc. 0826 | 11,500-12,500 | 10,000 | 59.6 | 66.8 | 68.0 * |  |
+| PHerc. 1203 | 4,500-5,500 | 4,000 | 62.7 | 67.8 | 69.2 |  |
 | PHerc. 1203 | 6,500-7,500 | 4,000 | 67.8 | 73.9 |  |  |
 | PHerc. 1203 | 7,000-8,000 | 6,000 | 65.7 | 71.9 |  |  |
-| PHerc. 1203 | 11,000-12,000 | 8,000 | 68.1 | 72.6 |  |  |
+| PHerc. 1203 | 11,000-12,000 | 5,000 with the strips alone, then 2,500 more with the upright strips moved 4 voxels inwards, then each quarter of the height by itself for 625 more with the pieces as well and put together | 77.2 | 81.0 | 81.5 † |  |
+| PHerc. 1203 | 11,500-12,500 | 4,000 | 69.5 | 77.3 | 78.8 † |  |
 | PHerc. 1203 | 12,000-13,000 | 10,000, then 2,500 more, then 2,500 more with the upright strips moved 4 voxels inwards | 78.3 | 82.2 | 83.1 † | yes |
 | PHerc. 1218 | 9,500-10,500 | 10,000, then each quarter of the height by itself for 625 more and put together, these last ones with the upright strips moved 4 voxels inwards | 78.3 | 82.4 | 83.4 * | yes |
+| PHerc. 1218 | 11,000-12,500 | 10,000 | 65.8 | 71.4 |  |  |
+| PHerc. 1218 | 14,500-15,500 | 10,000 | 69.2 | 74.7 | 75.9 * † |  |
 | PHerc. 1545 | 8,000-9,000 | 4,000 | 64.5 | 70.5 |  |  |
 | PHerc. 1545 | 8,500-9,500 | 6,000, then 2,500 more and each quarter of the height by itself for 625 more and put together, these last ones with the upright strips moved 4 voxels inwards | 71.2 | 76.3 | 78.4 | yes |
 | PHerc. 1545 | 9,000-10,000 | 7,000 | 65.5 | 71.6 |  |  |

@@ -1,16 +1,16 @@
 {
- "fit": 9854,
+ "fit": 9970,
  "finer": true,
  "scroll": "PHerc. 0800",
  "slices": "11,000-12,000",
  "sheets": 719,
  "cm2": 83.0,
- "before": 76.99,
- "after": 85.48,
- "came_onto_it": 11.09,
- "left_it": 2.6,
+ "before": 78.36,
+ "after": 85.93,
+ "came_onto_it": 9.82,
+ "left_it": 2.253,
  "sheets_at_least_95": [
-  160,
-  273
+  176,
+  278
  ]
 }

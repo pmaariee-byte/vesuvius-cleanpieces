@@ -74,14 +74,14 @@ def draw(path=DATA, to=PICTURE, rows=ROWS, every=EVERY):
 
 def counted(S):
     """what the caption of the second picture says besides: per cent of the area that came onto its winding and that left it, and the sheets with at least 95 % of their area on it, before and after"""
-    a = sum(int(t.sum()) for t, _ in S); part = lambda x, y: round(100 * sum(int((on[x] & ~on[y]).sum()) for _, on in S) / a, 2); return dict(came_onto_it=part("after", "before"), left_it=part("before", "after"), sheets_at_least_95=[sum(on[k].sum() >= .95 * t.sum() for t, on in S).item() for k in ("before", "after")])
+    a = sum(int(t.sum()) for t, _ in S); part = lambda x, y: round(100 * sum(int((on[x] & ~on[y]).sum()) for _, on in S) / a, 3); return dict(came_onto_it=part("after", "before"), left_it=part("before", "after"), sheets_at_least_95=[sum(on[k].sum() >= .95 * t.sum() for t, on in S).item() for k in ("before", "after")])
 
 
 if __name__ == "__main__":
     if sys.argv[1:2] == ["best"]:
         if len(sys.argv) > 2: read(sys.argv[2], fit=sys.argv[3:5], data=BEST["path"], rows=BEST["rows"], fine=True)
         say = draw(**BEST); S, side = sheets(BEST["path"], BEST["rows"])
-        with open(BEST["to"][:-3] + "json", "w", encoding="utf-8", newline="\n") as f: json.dump(dict(fit=9854, finer=True, scroll="PHerc. 0800", slices="11,000-12,000", sheets=len(S), cm2=round(sum(int(t.sum()) for t, _ in S) * side ** 2, 1), **{k: round(v, 2) for k, v in say.items()}, **counted(S)), f, indent=1)
+        with open(BEST["to"][:-3] + "json", "w", encoding="utf-8", newline="\n") as f: json.dump(dict(fit=9970, finer=True, scroll="PHerc. 0800", slices="11,000-12,000", sheets=len(S), cm2=round(sum(int(t.sum()) for t, _ in S) * side ** 2, 1), **{k: round(v, 2) for k, v in say.items()}, **counted(S)), f, indent=1)
     else:
         if len(sys.argv) > 1: read(sys.argv[1])
         draw()
