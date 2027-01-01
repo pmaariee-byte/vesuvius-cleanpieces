@@ -11,14 +11,14 @@
 - **Best fits: 84.9 to 85.9 %** of the hidden sheet area on one winding, after the last step or its finer pass, in three windows: PHerc. 0800 twice (719 and 532 test sheets) and PHerc. 0211 (33); each the best of several fits of its window, picked by these sheets.
 - **Minutes beat hours:** with equal steps a finished fit, moved, stands above a new fit with the same pieces in 10 of 10 windows, by 4.1 points on average; both together, the new fit and then the step, give 2.0 more.
 - **A bare fit at least doubles with the pieces** in 22 of 25 windows on 12 prize scrolls; the share rises in all 25, by 13.3 to 49.8 points.
-- **Ready today:** 96,852 cm2 of pieces on 35 scans, 34 windows and 29 sections unrolled, one command for a new window, a change proposed to villa, and a notebook in the browser.
+- **Ready today:** 96,852 cm2 of pieces on 35 scans, 34 windows and 30 sections unrolled, one command for a new window, a change proposed to villa, and a notebook in the browser.
 
 **What was done for this entry**
 
 - **Cut:** 35 scans, all thirteen prize scrolls among them, into 2,118,272 patches with 96,852 cm2; every pack has its SHA-256 sum and can be fetched without an account ([every scroll](docs/DETAILS.md#whole-scrolls-and-error-rates)).
 - **Fitted:** 216 finished spiral fits on 16 scrolls, 12 of them prize scrolls; among them 25 windows without and with the pieces, 33 with public fibre strips and pieces, 42 longer fits, 27 of them carried on in parts of the height, thirteen windows begun again from another random start, and Scroll 1 with the organisers' own patches and fibre traces ([every window with strips](docs/DETAILS.md#more-sections-with-strips-and-pieces)).
 - **Moved:** the last step on 110 finished fits, the organisers' own of PHerc. 0332 among them, and its finer pass on 71; each beside its control, the same with the pieces turned to a wrong place ([the finer pass, fit by fit](docs/DETAILS.md#the-last-step-with-a-finer-second-pass)).
-- **Unrolled:** 34 windows and 29 sections, 7,965 windings together, every one a tifxyz folder, the form that VC3D and villa's tools read ([which they are](docs/DETAILS.md#download-the-pieces)).
+- **Unrolled:** 34 windows and 30 sections, 8,116 windings together, every one a tifxyz folder, the form that VC3D and villa's tools read ([which they are](docs/DETAILS.md#download-the-pieces)).
 - **Numbered:** 74,371 pieces with the number of their winding, in thirty-three windows ([every window](docs/DETAILS.md#a-number-for-each-piece)).
 - **Measured:** how often two points of one piece are not on the same sheet, 1-2 mm apart on 33 of the 35 scans and 3-4 mm apart on 32, by public test sheets; on Scroll 1 by the organisers' hand-checked patches as well ([every scan](docs/DETAILS.md#whole-scrolls-and-error-rates)).
 - **Carried over:** 17 packs into the volumes of 23 December 2026 ([every pack](docs/DETAILS.md#old-and-new-volumes)).
@@ -71,7 +71,7 @@ All 111 test sheets of PHerc. 1218, 14,500-15,500 (11.6 cm2), flat and true to s
 | 0826 | 3,000-4,000 | 107 | 65.6 | **71.0** | 72.8 |
 | 0813 | 4,500-5,500 | 59 | 59.5 | **63.5** | 64.2 † |
 
-One window a scroll, the one that ends highest, and two of 0800; PHerc. 0191 and 0257 have no longer fit and stand in the table above. Each is the best of up to sixteen fits of its window, picked by these same test sheets after the finer pass, or after the last step where the finer pass was not read. **The surfaces of all ten can be downloaded**, each after the last of its steps that this table shows ([all twenty-nine](docs/DETAILS.md#download-the-pieces)). *: it was worked out on another fit of this window, among others. †: here `--finer` left its second pass out; the gain over the last step comes from using the first shift whole. [The steps of each fit](docs/DETAILS.md#more-sections-with-strips-and-pieces).
+One window a scroll, the one that ends highest, and two of 0800; PHerc. 0191 and 0257 have no longer fit and stand in the table above. Each is the best of up to sixteen fits of its window, picked by these same test sheets after the finer pass, or after the last step where the finer pass was not read. **The surfaces of all ten can be downloaded**, each after the last of its steps that this table shows ([all thirty](docs/DETAILS.md#download-the-pieces)). *: it was worked out on another fit of this window, among others. †: here `--finer` left its second pass out; the gain over the last step comes from using the first shift whole. [The steps of each fit](docs/DETAILS.md#more-sections-with-strips-and-pieces).
 
 ![All 719 public test sheets of PHerc. 0800, slices 11,000-12,000, laid flat, twice: 78.4 % of their area on the winding before the last step, 85.9 % after it](docs/best_fit_sheets.png)
 
@@ -112,7 +112,7 @@ What you can take from here:
 - **Pieces:** `python packs/get.py PHerc1218` fetches the patches of a scroll, no account needed; one more command writes them as tifxyz folders, for VC3D and for the spiral fit. 56,131 of the 96,852 cm2 lie on 22 scans outside the prize list.
 - **The step for a fit of yours:** [one command](#2-move-a-fit-that-you-already-have-onto-the-pieces), also for a checkpoint of the organisers' `fit_spiral.py`.
 - **A new window in one command:** `python fit/unroll.py PHerc1218 --z 9500` fetches the pieces and the public fibre strips, runs the organisers' spiral fit on four ordinary processors and moves the result onto the pieces: every winding as a tifxyz folder, after 7 to 28 hours. No graphics card, no account.
-- **Unrolled surfaces** of 34 windows and, after the last step, of 29 sections with strips and pieces, every winding a tifxyz folder, and PHerc. 1218 as a ready project for VC3D. The number of windings follows from a fit's starting spacing and is no count of sheets.
+- **Unrolled surfaces** of 34 windows and, after the last step, of 30 sections with strips and pieces, every winding a tifxyz folder, and PHerc. 1218 as a ready project for VC3D. The number of windings follows from a fit's starting spacing and is no count of sheets.
 - **The figures:** `python check_claims.py --quick` builds every result table of this page again from the json files, in a second and with nothing installed.
 <!-- /top -->
 
@@ -165,7 +165,7 @@ What the pieces alone do, once without and once with them: `python fit/fit_scrol
 <!-- files -->
 All 35 packs, one parquet file a scroll, 11.1 GB together: https://www.kaggle.com/datasets/arathypm26/cleanpieces-packs
 
-The unrolled surfaces of 34 windows, from the fits with the pieces, one folder a window, every winding a tifxyz folder in it; and of 29 sections fitted with strips and pieces, as they are after the last step, eighteen of them with its option --finer: https://www.kaggle.com/datasets/arathypm26/cleanpieces-unrolled/versions/8. Which these are: [docs/DETAILS.md](docs/DETAILS.md#download-the-pieces).
+The unrolled surfaces of 34 windows, from the fits with the pieces, one folder a window, every winding a tifxyz folder in it; and of 30 sections fitted with strips and pieces, as they are after the last step, nineteen of them with its option --finer: https://www.kaggle.com/datasets/arathypm26/cleanpieces-unrolled/versions/9. Which these are: [docs/DETAILS.md](docs/DETAILS.md#download-the-pieces).
 
 PHerc. 1218 as a ready project for VC3D: https://www.kaggle.com/datasets/arathypm26/cleanpieces-vc3d ([how to open it](docs/DETAILS.md#load-it-in-vc3d)). Seventeen of the packs in the volumes of 23 December 2026: https://www.kaggle.com/datasets/arathypm26/cleanpieces-packs-new ([what they are](docs/DETAILS.md#download-the-pieces)).
 <!-- /files -->
