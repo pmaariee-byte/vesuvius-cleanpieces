@@ -100,9 +100,13 @@ def agree(root, R):
     for w in D['windows'] if D else []:
         n, s = f"last_step.json, one_shift, {w['scroll']}, {w['slices']}", fits[w['scroll'], w['slices']]['strips_fit']; same(w['before'], s['before'], n + ', before', .06); same(w['step_gain'], s['gain'], n + ', the gain of the step', .06); same(w['with_it'] - w['before'], w['gain'], n + ', gain', .002); same(w['before'] + w['step_gain'] - w['with_it'], w['step_beyond_it'], n + ', the step beyond the shift', .003); same(max(w['shares'].values()), w['with_it'], n + ', the best share', .006)
     if os.path.exists(os.path.join(root, 'docs', 'finer.json')):
+        every = {}          # a window can have several fits with the same pieces and strips: one of them must be the one that finer.json names
+        for w in J('last_step')['windows'] + N:
+            for k in ('strips_fit', 'both_fit'):
+                if w.get(k): every.setdefault((w['scroll'], w['slices'], k), []).append((w[k]['before'], w[k]['gain']))
         for e in J('finer')['end_states']:
-            n, s = f"finer.json, {e['scroll']}, {e['slices']}, {e['fit']}", fits.get((e['scroll'], e['slices']), {}).get('strips_fit' if e['fit'] == 'strips' else 'both_fit')
-            if s: same(e['before'], s['before'], n + ', before', .06); same(e['last_step_gain'], s['gain'], n + ', the last step', .06)
+            n, F = f"finer.json, {e['scroll']}, {e['slices']}, {e['fit']}", every.get((e['scroll'], e['slices'], 'strips_fit' if e['fit'] == 'strips' else 'both_fit'))
+            if F and not any(abs(e['before'] - x) <= .06 and abs(e['last_step_gain'] - y) <= .06 for x, y in F): bad.append(f"{n}: {e['before']} and {e['last_step_gain']:+} stand in no other table")
             same(e['finer_gain'] - e['last_step_gain'], e['beyond_the_last_step'], n + ', beyond the last step')
     known = {(r['window'].split()[1], k): r[k] for r in J('inputs') for k in ('traces', 'checked', 'pieces')}
     for r in J('last_step_scroll1')['fits']:
