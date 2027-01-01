@@ -7,9 +7,13 @@ The second one is for a cut of the whole scroll (--whole); in a box the pieces a
 ways of every patch; a point counts if the other side has one within 3 voxels across the sheet and 28 along it. Needs pyarrow besides this package."""
 import argparse, glob, json, os, sys
 
-import numpy as np
-
-from cleanpieces import packs, pieces
+try:
+    import numpy as np
+    from cleanpieces import packs, pieces
+    if __name__ == '__main__': import pyarrow
+except ImportError as e:
+    if __name__ != '__main__': raise
+    sys.exit(f'{e}. First, in the folder of the README: pip install . pyarrow')
 
 ROLLS = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs', 'rolls.json')
 

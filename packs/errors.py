@@ -16,12 +16,16 @@ the prize list the larger set is read only on sheets below the highest third. Sh
 import argparse, glob, io, json, multiprocessing, os, sys, time
 from concurrent.futures import ThreadPoolExecutor
 
-import numpy as np
-import requests
-from scipy import ndimage
-from scipy.spatial import cKDTree
-
-from cleanpieces import packs
+try:
+    import numpy as np
+    import requests
+    from scipy import ndimage
+    from scipy.spatial import cKDTree
+    from cleanpieces import packs
+    if __name__ == '__main__': import pyarrow
+except ImportError as e:
+    if __name__ != '__main__': raise
+    sys.exit(f'{e}. First, in the folder of the README: pip install . pyarrow')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ON, BESIDE, REACH, ASIDE, SPREAD = 6., 9., 47., 8., 48.    # voxels: on the sheet up to; beside it from; to; how far along the sheet a point of a piece may lie from the test point it is read at; how far from

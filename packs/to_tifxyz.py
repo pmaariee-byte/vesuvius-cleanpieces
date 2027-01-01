@@ -7,9 +7,13 @@ Taken are whole patches that reach into the box (voxels of the scan), so they ca
 are one sheet. --from-edge K leaves out every point nearer than K grid steps (of about 0.1 mm) to an edge of its joined piece: less area, fewer mistakes (table in docs/DETAILS.md). A whole scroll has thousands of patches, each a folder of four small files: name a box, or --all. Needs pyarrow besides this package."""
 import argparse, os, sys, uuid
 
-import numpy as np
-
-from cleanpieces import packs, pieces, ties
+try:
+    import numpy as np
+    from cleanpieces import packs, pieces, ties
+    if __name__ == '__main__': import pyarrow
+except ImportError as e:
+    if __name__ != '__main__': raise
+    sys.exit(f'{e}. First, in the folder of the README: pip install . pyarrow')
 
 
 def main(argv=None):
