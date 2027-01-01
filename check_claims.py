@@ -45,7 +45,7 @@ class Report:
 def recount(root, R):
     """builds README, DETAILS, page and chart again in a copy and compares them -> the rows of the table of claims, counted again, or None"""
     with tempfile.TemporaryDirectory() as d:
-        for f in ('docs', 'packs', 'tests', 'fit'): shutil.copytree(os.path.join(root, f), os.path.join(d, f), ignore=shutil.ignore_patterns('*.jpg', '*.npz', '*.parquet', '__pycache__'))
+        for f in ('docs', 'packs', 'tests', 'fit', '.github'): shutil.copytree(os.path.join(root, f), os.path.join(d, f), ignore=shutil.ignore_patterns('*.jpg', '*.npz', '*.parquet', '__pycache__'))
         shutil.copy(os.path.join(root, 'README.md'), d); r = run(os.path.join(d, 'docs', 'build.py'))
         if r.returncode: R.say('NOT OK', 'docs/build.py can not count the numbers again', (r.stderr.strip().splitlines() or ['it ended without a word'])[-1][:300]); return None
         for f in WRITTEN:
