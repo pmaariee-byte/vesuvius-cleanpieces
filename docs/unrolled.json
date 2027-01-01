@@ -478,6 +478,25 @@
    "file": "PHerc0800_z11000-12000_strips_and_pieces_last_step.zip"
   },
   {
+   "fit": 9637,
+   "scroll": "PHerc. 0800",
+   "slices": "11,000-12,500",
+   "turns": "CW",
+   "steps": 5000,
+   "windings": 151,
+   "cm2": 1947,
+   "cut_percent": 6.5,
+   "megabytes": 46.5,
+   "after_the_fit": 70.1,
+   "after_the_last_step": 80.3,
+   "after_the_finer_pass": 83.56,
+   "passes": 2,
+   "surface": "finer",
+   "share": 83.56,
+   "strips": "AFV v2 strips by praveenperera, CC BY-NC 4.0",
+   "file": "PHerc0800_z11000-12500_strips_and_pieces_last_step.zip"
+  },
+  {
    "fit": 9177,
    "scroll": "PHerc. 0813",
    "slices": "4,500-5,500",

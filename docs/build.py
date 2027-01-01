@@ -535,7 +535,7 @@ def surfaces_table():
     M = sorted(moved_surfaces(), key=lambda m: (m['scroll'], int(m['slices'].split('-')[0].replace(',', '')))); Z = {(r['scroll'], r['slices']): r['before'] for r in best_fits() if given_as(r)}; fine = any(m.get('surface') == 'finer' for m in M); f = lambda v: f'{v + 1e-6:.1f}'
     if not M: return []
     row = lambda m: [m['scroll'], m['slices'], surface_steps(m), f"{surface_fit(m)['together']:.1f}", f"{surface_fit(m)['both_fit']['after']:.1f}"] + ([(f(m['after_the_finer_pass']) + (' *' if m.get('chosen_on_this_window') else '') + (DAGGER if m.get('passes') == 1 else '')) if m.get('surface') == 'finer' else ''] if fine else []) + ['yes' if abs(Z.get((m['scroll'], m['slices']), -9) - m['after_the_fit']) < .006 else '']
-    said = "Shares in % of the hidden sheet area on one winding, as in the tables above." + (' Where the column for the finer pass has a figure, the surface is the one after it; everywhere else the one after the last step.' if fine else '') + (' *: the finer pass was worked out on another fit of this window, among others.' if any(m.get('chosen_on_this_window') for m in M) else '') + (f'{DAGGER}: the second pass was left out here, and the first shift used whole.' if any(m.get('passes') == 1 for m in M) else '')
+    said = "Shares in % of the hidden sheet area on one winding, as in the tables above." + (' Where the column for the finer pass has a figure, the surface is the one after it; everywhere else the one after the last step.' if fine else '') + (' *: this fit, or another one of the same window, is among the eight on which the finer pass was worked out.' if any(m.get('chosen_on_this_window') for m in M) else '') + (f'{DAGGER}: the second pass was left out here, and the first shift used whole.' if any(m.get('passes') == 1 for m in M) else '')
     return [('p', f"**The {low(len(M))} sections with strips and pieces, and the fit that each surface comes from:**"), ('table', ['scroll', 'slices', 'steps of the fit', 'after the fit', 'after the last step'] + (['with the finer pass'] if fine else []) + ["in the README's table of best fits"], [row(m) for m in M]), ('p', said)]
 
 
@@ -544,7 +544,7 @@ def windings_said():
     return "The number of windings follows from a fit's starting spacing and is no count of sheets." if moved_surfaces() else ''
 
 
-SET_VERSION = 8          # the version of the set with the unrolled surfaces that unrolled.json describes
+SET_VERSION = 9          # the version of the set with the unrolled surfaces that unrolled.json describes
 
 
 def files_text(at):
