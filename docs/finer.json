@@ -1,0 +1,990 @@
+{
+ "what": "A finer second pass after the last step, on finished fits with public fibre strips (the last_step.json, nine.json and sections.json fits): share (%) of the test sheets' area on one winding. Every piece takes the winding nearest to it on the moved surface, the shift is solved again on half the steps of angle and height and used whole, and where it would fold the surface the nearest shift that does not is taken. The second pass is kept only where a fifth of the pieces, kept out for that, follow the surface better with it",
+ "limits": "written before the first of these fits was read: over all end states the mean gain over the last step at least 1.0; all test sheets together (blocks of 1,500 voxels drawn again) above zero; the pieces turned by half a turn at most +1.0 on the mean, and in each fit with strips only less than a quarter of the finer pass's own gain; at most 0.5 % of the cells folded in each",
+ "made_on": "PHerc. 1218, slices 9,500-10,500 and 14,500-15,500, and PHerc. 0826, slices 10,500-11,500 and 11,500-12,500, eight finished fits; there one of the eight turned controls was +1.32, above the +1.0 that was allowed in each",
+ "final": true,
+ "passes": true,
+ "mean_beyond": 1.83,
+ "all_sheets_beyond": 2.27,
+ "all_sheets_range": [
+  2.01,
+  2.54
+ ],
+ "turned_mean": -2.0,
+ "turned_over_a_quarter": [],
+ "largest_fold_pct": 0.0,
+ "end_states": [
+  {
+   "line": 9523,
+   "scroll": "PHerc. 0800",
+   "slices": "9,500-10,500",
+   "fit": "strips and pieces",
+   "before": 73.7,
+   "last_step_gain": 7.85,
+   "finer_gain": 9.76,
+   "finer_gain_range": [
+    8.18,
+    10.55
+   ],
+   "beyond_the_last_step": 1.91,
+   "turned_pieces_gain": -2.67,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 73.2,
+    "last_step_gain": 7.0,
+    "finer_gain": 9.03
+   }
+  },
+  {
+   "line": 9529,
+   "scroll": "PHerc. 0125",
+   "slices": "4,500-5,500",
+   "fit": "strips and pieces",
+   "before": 70.02,
+   "last_step_gain": 5.69,
+   "finer_gain": 7.32,
+   "finer_gain_range": [
+    5.43,
+    9.64
+   ],
+   "beyond_the_last_step": 1.63,
+   "turned_pieces_gain": -6.06,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 68.9,
+    "last_step_gain": 4.48,
+    "finer_gain": 5.76
+   }
+  },
+  {
+   "line": 9530,
+   "scroll": "PHerc. 0125",
+   "slices": "4,500-5,500",
+   "fit": "strips",
+   "before": 63.84,
+   "last_step_gain": 7.4,
+   "finer_gain": 9.38,
+   "finer_gain_range": [
+    6.36,
+    11.75
+   ],
+   "beyond_the_last_step": 1.98,
+   "turned_pieces_gain": -2.72,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 63.6,
+    "last_step_gain": 5.58,
+    "finer_gain": 7.31
+   }
+  },
+  {
+   "line": 9532,
+   "scroll": "PHerc. 1545",
+   "slices": "8,500-9,500",
+   "fit": "strips",
+   "before": 65.93,
+   "last_step_gain": 7.4,
+   "finer_gain": 8.95,
+   "finer_gain_range": [
+    6.56,
+    13.51
+   ],
+   "beyond_the_last_step": 1.55,
+   "turned_pieces_gain": -1.33,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 65.71,
+    "last_step_gain": 4.74,
+    "finer_gain": 6.5
+   }
+  },
+  {
+   "line": 9534,
+   "scroll": "PHerc. 0211",
+   "slices": "4,500-5,500",
+   "fit": "strips",
+   "before": 68.54,
+   "last_step_gain": 9.54,
+   "finer_gain": 12.58,
+   "finer_gain_range": [
+    7.85,
+    23.19
+   ],
+   "beyond_the_last_step": 3.04,
+   "turned_pieces_gain": -0.45,
+   "folded_pct": 0.0,
+   "second_pass_kept": false,
+   "written_windings": {
+    "before": 68.27,
+    "last_step_gain": 8.75,
+    "finer_gain": 11.07
+   }
+  },
+  {
+   "line": 9535,
+   "scroll": "PHerc. 0257",
+   "slices": "10,500-11,500",
+   "fit": "strips and pieces",
+   "before": 49.88,
+   "last_step_gain": 1.77,
+   "finer_gain": 3.24,
+   "finer_gain_range": [
+    1.55,
+    3.92
+   ],
+   "beyond_the_last_step": 1.47,
+   "turned_pieces_gain": -5.68,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 50.44,
+    "last_step_gain": 1.32,
+    "finer_gain": 2.92
+   }
+  },
+  {
+   "line": 9536,
+   "scroll": "PHerc. 0257",
+   "slices": "10,500-11,500",
+   "fit": "strips",
+   "before": 50.74,
+   "last_step_gain": 0.97,
+   "finer_gain": -0.68,
+   "finer_gain_range": [
+    -1.19,
+    -0.47
+   ],
+   "beyond_the_last_step": -1.65,
+   "turned_pieces_gain": -0.82,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 51.41,
+    "last_step_gain": 0.55,
+    "finer_gain": -0.84
+   }
+  },
+  {
+   "line": 9537,
+   "scroll": "PHerc. 0191",
+   "slices": "6,500-7,500",
+   "fit": "strips and pieces",
+   "before": 61.59,
+   "last_step_gain": 4.54,
+   "finer_gain": 5.7,
+   "finer_gain_range": [
+    3.91,
+    7.86
+   ],
+   "beyond_the_last_step": 1.16,
+   "turned_pieces_gain": 0.12,
+   "folded_pct": 0.0,
+   "second_pass_kept": false,
+   "written_windings": {
+    "before": 60.98,
+    "last_step_gain": 4.44,
+    "finer_gain": 5.7
+   }
+  },
+  {
+   "line": 9538,
+   "scroll": "PHerc. 0191",
+   "slices": "6,500-7,500",
+   "fit": "strips",
+   "before": 63.27,
+   "last_step_gain": 5.23,
+   "finer_gain": 5.82,
+   "finer_gain_range": [
+    2.51,
+    9.8
+   ],
+   "beyond_the_last_step": 0.59,
+   "turned_pieces_gain": -0.34,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 63.81,
+    "last_step_gain": 3.34,
+    "finer_gain": 4.29
+   }
+  },
+  {
+   "line": 9539,
+   "scroll": "PHerc. 0211",
+   "slices": "4,500-5,500",
+   "fit": "strips and pieces",
+   "before": 74.25,
+   "last_step_gain": 8.55,
+   "finer_gain": 11.61,
+   "finer_gain_range": [
+    10.6,
+    24.55
+   ],
+   "beyond_the_last_step": 3.06,
+   "turned_pieces_gain": -5.2,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 74.22,
+    "last_step_gain": 7.87,
+    "finer_gain": 9.47
+   }
+  },
+  {
+   "line": 9547,
+   "scroll": "PHerc. 1218",
+   "slices": "11,000-12,500",
+   "fit": "strips and pieces",
+   "before": 65.79,
+   "last_step_gain": 5.65,
+   "finer_gain": 7.19,
+   "finer_gain_range": [
+    5.68,
+    9.22
+   ],
+   "beyond_the_last_step": 1.54,
+   "turned_pieces_gain": 1.17,
+   "folded_pct": 0.0,
+   "second_pass_kept": false,
+   "written_windings": {
+    "before": 65.1,
+    "last_step_gain": 4.77,
+    "finer_gain": 5.7
+   }
+  },
+  {
+   "line": 9561,
+   "scroll": "PHerc. 0813",
+   "slices": "6,000-7,000",
+   "fit": "strips and pieces",
+   "before": 50.46,
+   "last_step_gain": 3.68,
+   "finer_gain": 5.25,
+   "finer_gain_range": [
+    1.84,
+    7.44
+   ],
+   "beyond_the_last_step": 1.57,
+   "turned_pieces_gain": -0.71,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 50.51,
+    "last_step_gain": 2.91,
+    "finer_gain": 4.03
+   }
+  },
+  {
+   "line": 9562,
+   "scroll": "PHerc. 0813",
+   "slices": "6,000-7,000",
+   "fit": "strips",
+   "before": 48.13,
+   "last_step_gain": 3.85,
+   "finer_gain": 4.74,
+   "finer_gain_range": [
+    1.95,
+    6.43
+   ],
+   "beyond_the_last_step": 0.89,
+   "turned_pieces_gain": -0.6,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 48.34,
+    "last_step_gain": 2.76,
+    "finer_gain": 3.28
+   }
+  },
+  {
+   "line": 9563,
+   "scroll": "PHerc. 1203",
+   "slices": "12,000-13,000",
+   "fit": "strips and pieces",
+   "before": 70.53,
+   "last_step_gain": 7.11,
+   "finer_gain": 10.02,
+   "finer_gain_range": [
+    7.73,
+    14.42
+   ],
+   "beyond_the_last_step": 2.91,
+   "turned_pieces_gain": -1.17,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 69.87,
+    "last_step_gain": 6.73,
+    "finer_gain": 9.7
+   }
+  },
+  {
+   "line": 9564,
+   "scroll": "PHerc. 1203",
+   "slices": "12,000-13,000",
+   "fit": "strips",
+   "before": 68.67,
+   "last_step_gain": 8.76,
+   "finer_gain": 11.36,
+   "finer_gain_range": [
+    7.49,
+    17.62
+   ],
+   "beyond_the_last_step": 2.6,
+   "turned_pieces_gain": -0.86,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 68.54,
+    "last_step_gain": 7.58,
+    "finer_gain": 10.68
+   }
+  },
+  {
+   "line": 9582,
+   "scroll": "PHerc. 0813",
+   "slices": "9,500-10,500",
+   "fit": "strips and pieces",
+   "before": 37.89,
+   "last_step_gain": 2.25,
+   "finer_gain": 2.54,
+   "finer_gain_range": [
+    0.95,
+    4.23
+   ],
+   "beyond_the_last_step": 0.29,
+   "turned_pieces_gain": -0.09,
+   "folded_pct": 0.0,
+   "second_pass_kept": false,
+   "written_windings": {
+    "before": 37.77,
+    "last_step_gain": 0.88,
+    "finer_gain": 1.45
+   }
+  },
+  {
+   "line": 9583,
+   "scroll": "PHerc. 0826",
+   "slices": "3,000-4,000",
+   "fit": "strips and pieces",
+   "before": 65.62,
+   "last_step_gain": 5.37,
+   "finer_gain": 7.16,
+   "finer_gain_range": [
+    4.86,
+    9.7
+   ],
+   "beyond_the_last_step": 1.79,
+   "turned_pieces_gain": -0.74,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 65.24,
+    "last_step_gain": 3.89,
+    "finer_gain": 5.49
+   }
+  },
+  {
+   "line": 9584,
+   "scroll": "PHerc. 1203",
+   "slices": "11,000-12,000",
+   "fit": "strips and pieces",
+   "before": 68.05,
+   "last_step_gain": 4.51,
+   "finer_gain": 7.23,
+   "finer_gain_range": [
+    5.04,
+    12.29
+   ],
+   "beyond_the_last_step": 2.72,
+   "turned_pieces_gain": -3.54,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 67.0,
+    "last_step_gain": 4.18,
+    "finer_gain": 6.1
+   }
+  },
+  {
+   "line": 9586,
+   "scroll": "PHerc. 0211",
+   "slices": "7,000-8,000",
+   "fit": "strips and pieces",
+   "before": 58.33,
+   "last_step_gain": 4.41,
+   "finer_gain": 6.53,
+   "finer_gain_range": [
+    1.95,
+    6.79
+   ],
+   "beyond_the_last_step": 2.12,
+   "turned_pieces_gain": -5.65,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 55.72,
+    "last_step_gain": 5.74,
+    "finer_gain": 7.88
+   }
+  },
+  {
+   "line": 9588,
+   "scroll": "PHerc. 1203",
+   "slices": "7,000-8,000",
+   "fit": "strips and pieces",
+   "before": 65.66,
+   "last_step_gain": 6.25,
+   "finer_gain": 7.48,
+   "finer_gain_range": [
+    3.91,
+    10.17
+   ],
+   "beyond_the_last_step": 1.23,
+   "turned_pieces_gain": 1.02,
+   "folded_pct": 0.0,
+   "second_pass_kept": false,
+   "written_windings": {
+    "before": 64.33,
+    "last_step_gain": 5.3,
+    "finer_gain": 6.41
+   }
+  },
+  {
+   "line": 9589,
+   "scroll": "PHerc. 1545",
+   "slices": "10,500-11,500",
+   "fit": "strips and pieces",
+   "before": 56.54,
+   "last_step_gain": 3.64,
+   "finer_gain": 6.14,
+   "finer_gain_range": [
+    4.18,
+    8.09
+   ],
+   "beyond_the_last_step": 2.5,
+   "turned_pieces_gain": -0.3,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 54.99,
+    "last_step_gain": 3.53,
+    "finer_gain": 4.59
+   }
+  },
+  {
+   "line": 9591,
+   "scroll": "PHerc. 0358",
+   "slices": "3,500-4,500",
+   "fit": "strips and pieces",
+   "before": 69.38,
+   "last_step_gain": 6.78,
+   "finer_gain": 9.02,
+   "finer_gain_range": [
+    7.99,
+    12.63
+   ],
+   "beyond_the_last_step": 2.24,
+   "turned_pieces_gain": -3.03,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 69.47,
+    "last_step_gain": 6.11,
+    "finer_gain": 8.54
+   }
+  },
+  {
+   "line": 9592,
+   "scroll": "PHerc. 0358",
+   "slices": "3,500-4,500",
+   "fit": "strips",
+   "before": 65.23,
+   "last_step_gain": 5.97,
+   "finer_gain": 7.7,
+   "finer_gain_range": [
+    7.25,
+    9.28
+   ],
+   "beyond_the_last_step": 1.73,
+   "turned_pieces_gain": -1.89,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 65.61,
+    "last_step_gain": 5.8,
+    "finer_gain": 7.45
+   }
+  },
+  {
+   "line": 9593,
+   "scroll": "PHerc. 1545",
+   "slices": "8,500-9,500",
+   "fit": "strips and pieces",
+   "before": 67.37,
+   "last_step_gain": 7.5,
+   "finer_gain": 9.91,
+   "finer_gain_range": [
+    6.53,
+    12.94
+   ],
+   "beyond_the_last_step": 2.41,
+   "turned_pieces_gain": -1.97,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 65.96,
+    "last_step_gain": 6.61,
+    "finer_gain": 8.6
+   }
+  },
+  {
+   "line": 9594,
+   "scroll": "PHerc. 0800",
+   "slices": "9,500-10,500",
+   "fit": "strips",
+   "before": 64.49,
+   "last_step_gain": 11.42,
+   "finer_gain": 14.92,
+   "finer_gain_range": [
+    13.05,
+    16.75
+   ],
+   "beyond_the_last_step": 3.5,
+   "turned_pieces_gain": -2.21,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 63.89,
+    "last_step_gain": 9.95,
+    "finer_gain": 14.15
+   }
+  },
+  {
+   "line": 9595,
+   "scroll": "PHerc. 0125",
+   "slices": "11,000-12,000",
+   "fit": "strips and pieces",
+   "before": 64.23,
+   "last_step_gain": 6.8,
+   "finer_gain": 8.56,
+   "finer_gain_range": [
+    7.35,
+    10.53
+   ],
+   "beyond_the_last_step": 1.76,
+   "turned_pieces_gain": -1.03,
+   "folded_pct": 0.0,
+   "second_pass_kept": false,
+   "written_windings": {
+    "before": 63.51,
+    "last_step_gain": 5.47,
+    "finer_gain": 7.22
+   }
+  },
+  {
+   "line": 9596,
+   "scroll": "PHerc. 0800",
+   "slices": "11,000-12,000",
+   "fit": "strips and pieces",
+   "before": 70.06,
+   "last_step_gain": 10.58,
+   "finer_gain": 13.4,
+   "finer_gain_range": [
+    11.32,
+    16.05
+   ],
+   "beyond_the_last_step": 2.82,
+   "turned_pieces_gain": -7.28,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "written_windings": {
+    "before": 69.45,
+    "last_step_gain": 9.93,
+    "finer_gain": 13.12
+   }
+  }
+ ],
+ "missing": [],
+ "example": {
+  "line": 9104,
+  "scroll": "PHerc. 1218",
+  "slices": "14,500-15,500",
+  "before": 67.72,
+  "after": 76.22,
+  "turned": 69.04
+ },
+ "made_on_figures": {
+  "fits": 8,
+  "scrolls": 2,
+  "beyond": 2.24,
+  "highest_turned": 1.32,
+  "asked_then": 1.5
+ },
+ "other_fits": [
+  {
+   "line": 9611,
+   "scroll": "PHerc. 0813",
+   "slices": "10,500-11,500",
+   "fit": "strips and pieces",
+   "before": 46.73,
+   "last_step_gain": 3.36,
+   "finer_gain": 4.3,
+   "beyond_the_last_step": 0.94,
+   "turned_pieces_gain": -0.71,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9615,
+   "scroll": "PHerc. 0800",
+   "slices": "10,000-11,000",
+   "fit": "strips and pieces",
+   "before": 65.56,
+   "last_step_gain": 8.19,
+   "finer_gain": 11.06,
+   "beyond_the_last_step": 2.87,
+   "turned_pieces_gain": -1.48,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9619,
+   "scroll": "PHerc. 1545",
+   "slices": "8,000-9,000",
+   "fit": "strips and pieces",
+   "before": 64.47,
+   "last_step_gain": 6.07,
+   "finer_gain": 7.07,
+   "beyond_the_last_step": 1.0,
+   "turned_pieces_gain": -1.53,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9620,
+   "scroll": "PHerc. 0800",
+   "slices": "10,500-11,500",
+   "fit": "strips and pieces",
+   "before": 64.89,
+   "last_step_gain": 10.04,
+   "finer_gain": 12.51,
+   "beyond_the_last_step": 2.47,
+   "turned_pieces_gain": -4.29,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9621,
+   "scroll": "PHerc. 1203",
+   "slices": "6,500-7,500",
+   "fit": "strips and pieces",
+   "before": 67.85,
+   "last_step_gain": 6.06,
+   "finer_gain": 7.98,
+   "beyond_the_last_step": 1.92,
+   "turned_pieces_gain": -3.47,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9622,
+   "scroll": "PHerc. 1545",
+   "slices": "9,000-10,000",
+   "fit": "strips and pieces",
+   "before": 65.5,
+   "last_step_gain": 6.12,
+   "finer_gain": 7.17,
+   "beyond_the_last_step": 1.05,
+   "turned_pieces_gain": -0.66,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9629,
+   "scroll": "PHerc. 1203",
+   "slices": "11,000-12,000",
+   "fit": "strips",
+   "before": 69.13,
+   "last_step_gain": 6.87,
+   "finer_gain": 9.23,
+   "beyond_the_last_step": 2.36,
+   "turned_pieces_gain": -4.99,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9631,
+   "scroll": "PHerc. 0826",
+   "slices": "3,000-4,000",
+   "fit": "strips",
+   "before": 63.23,
+   "last_step_gain": 4.79,
+   "finer_gain": 5.86,
+   "beyond_the_last_step": 1.07,
+   "turned_pieces_gain": -0.59,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9633,
+   "scroll": "PHerc. 0813",
+   "slices": "9,500-10,500",
+   "fit": "strips",
+   "before": 30.77,
+   "last_step_gain": 1.05,
+   "finer_gain": 1.29,
+   "beyond_the_last_step": 0.24,
+   "turned_pieces_gain": -0.3,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9635,
+   "scroll": "PHerc. 1203",
+   "slices": "7,000-8,000",
+   "fit": "strips",
+   "before": 63.88,
+   "last_step_gain": 6.01,
+   "finer_gain": 8.97,
+   "beyond_the_last_step": 2.96,
+   "turned_pieces_gain": -1.06,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9636,
+   "scroll": "PHerc. 1545",
+   "slices": "10,500-11,500",
+   "fit": "strips",
+   "before": 50.85,
+   "last_step_gain": 4.33,
+   "finer_gain": 5.54,
+   "beyond_the_last_step": 1.21,
+   "turned_pieces_gain": -0.08,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9637,
+   "scroll": "PHerc. 0800",
+   "slices": "11,000-12,000",
+   "fit": "strips and pieces",
+   "before": 70.1,
+   "last_step_gain": 10.2,
+   "finer_gain": 13.46,
+   "beyond_the_last_step": 3.26,
+   "turned_pieces_gain": -5.02,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9644,
+   "scroll": "PHerc. 1545",
+   "slices": "8,500-9,500",
+   "fit": "strips and pieces",
+   "before": 71.18,
+   "last_step_gain": 5.11,
+   "finer_gain": 7.17,
+   "beyond_the_last_step": 2.06,
+   "turned_pieces_gain": -1.97,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9652,
+   "scroll": "PHerc. 1545",
+   "slices": "8,000-9,000",
+   "fit": "strips",
+   "before": 60.07,
+   "last_step_gain": 8.55,
+   "finer_gain": 11.22,
+   "beyond_the_last_step": 2.67,
+   "turned_pieces_gain": -0.24,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9657,
+   "scroll": "PHerc. 0813",
+   "slices": "6,000-7,000",
+   "fit": "strips",
+   "before": 43.38,
+   "last_step_gain": 1.65,
+   "finer_gain": 2.02,
+   "beyond_the_last_step": 0.37,
+   "turned_pieces_gain": 0.25,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9671,
+   "scroll": "PHerc. 1203",
+   "slices": "12,000-13,000",
+   "fit": "strips and pieces",
+   "before": 72.1,
+   "last_step_gain": 8.08,
+   "finer_gain": 9.91,
+   "beyond_the_last_step": 1.83,
+   "turned_pieces_gain": -1.57,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9672,
+   "scroll": "PHerc. 1545",
+   "slices": "8,500-9,500",
+   "fit": "strips",
+   "before": 67.94,
+   "last_step_gain": 6.76,
+   "finer_gain": 9.04,
+   "beyond_the_last_step": 2.28,
+   "turned_pieces_gain": -1.35,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9673,
+   "scroll": "PHerc. 0358",
+   "slices": "3,500-4,500",
+   "fit": "strips",
+   "before": 66.25,
+   "last_step_gain": 7.96,
+   "finer_gain": 7.79,
+   "beyond_the_last_step": -0.17,
+   "turned_pieces_gain": -2.11,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9674,
+   "scroll": "PHerc. 0813",
+   "slices": "10,500-11,500",
+   "fit": "strips and pieces",
+   "before": 49.18,
+   "last_step_gain": 2.98,
+   "finer_gain": 3.56,
+   "beyond_the_last_step": 0.58,
+   "turned_pieces_gain": -2.86,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9682,
+   "scroll": "PHerc. 0358",
+   "slices": "3,500-4,500",
+   "fit": "strips",
+   "before": 72.46,
+   "last_step_gain": 4.83,
+   "finer_gain": 5.71,
+   "beyond_the_last_step": 0.88,
+   "turned_pieces_gain": -6.12,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9688,
+   "scroll": "PHerc. 0358",
+   "slices": "3,500-4,500",
+   "fit": "strips",
+   "before": 74.27,
+   "last_step_gain": 3.85,
+   "finer_gain": 4.58,
+   "beyond_the_last_step": 0.73,
+   "turned_pieces_gain": -4.52,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9689,
+   "scroll": "PHerc. 1545",
+   "slices": "8,500-9,500",
+   "fit": "strips",
+   "before": 67.3,
+   "last_step_gain": 5.89,
+   "finer_gain": 8.57,
+   "beyond_the_last_step": 2.68,
+   "turned_pieces_gain": 0.01,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9741,
+   "scroll": "PHerc. 1545",
+   "slices": "8,500-9,500",
+   "fit": "strips and pieces",
+   "before": 70.85,
+   "last_step_gain": 5.11,
+   "finer_gain": 6.2,
+   "beyond_the_last_step": 1.09,
+   "turned_pieces_gain": -0.52,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9742,
+   "scroll": "PHerc. 1203",
+   "slices": "12,000-13,000",
+   "fit": "strips and pieces",
+   "before": 78.3,
+   "last_step_gain": 3.93,
+   "finer_gain": 4.78,
+   "beyond_the_last_step": 0.85,
+   "turned_pieces_gain": -1.98,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9743,
+   "scroll": "PHerc. 1203",
+   "slices": "11,000-12,000",
+   "fit": "strips",
+   "before": 75.71,
+   "last_step_gain": 5.28,
+   "finer_gain": 6.29,
+   "beyond_the_last_step": 1.01,
+   "turned_pieces_gain": -5.58,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9910,
+   "scroll": "PHerc. 0358",
+   "slices": "3,500-4,500",
+   "fit": "strips",
+   "before": 75.44,
+   "last_step_gain": 3.76,
+   "finer_gain": 5.08,
+   "beyond_the_last_step": 1.32,
+   "turned_pieces_gain": -5.41,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9930,
+   "scroll": "PHerc. 1203",
+   "slices": "12,000-13,000",
+   "fit": "strips and pieces",
+   "before": 78.51,
+   "last_step_gain": 3.04,
+   "finer_gain": 3.8,
+   "beyond_the_last_step": 0.76,
+   "turned_pieces_gain": -2.29,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9935,
+   "scroll": "PHerc. 1203",
+   "slices": "12,000-13,000",
+   "fit": "strips and pieces",
+   "before": 77.75,
+   "last_step_gain": 3.12,
+   "finer_gain": 4.08,
+   "beyond_the_last_step": 0.96,
+   "turned_pieces_gain": -2.71,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9989,
+   "scroll": "PHerc. 1203",
+   "slices": "12,000-13,000",
+   "fit": "strips and pieces",
+   "before": 78.81,
+   "last_step_gain": 3.34,
+   "finer_gain": 4.11,
+   "beyond_the_last_step": 0.77,
+   "turned_pieces_gain": -2.08,
+   "folded_pct": 0.0
+  },
+  {
+   "line": 9995,
+   "scroll": "PHerc. 0813",
+   "slices": "10,500-11,500",
+   "fit": "strips and pieces",
+   "before": 52.86,
+   "last_step_gain": 1.68,
+   "finer_gain": 2.06,
+   "beyond_the_last_step": 0.38,
+   "turned_pieces_gain": -2.57,
+   "folded_pct": 0.0
+  }
+ ]
+}
