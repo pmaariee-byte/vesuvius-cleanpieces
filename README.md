@@ -28,32 +28,27 @@ Where sheets of papyrus touch, an unrolling can slip from one sheet onto the nex
 | **PHerc. 0332, the organisers' own finished fit FR20:** their held-back patches on one winding (%), moved without the pieces that touch them or the hand-traced lines |  |  |  |  |
 | random start 1 / 2 | 74.9 / 75.4 | **78.3 / 78.6** | 73.9 / 74.4 |  |
 
+**The best longer fits of these windows end higher:** after the last step PHerc. 1203 (slices 12,000-13,000) has 82.2, PHerc. 0800 (9,500-10,500) 82.2, PHerc. 0358 (3,500-4,500) 79.2 and PHerc. 1545 (8,500-9,500) 76.0 % of the hidden sheet area on one winding; [how long, and what else differs](docs/DETAILS.md#more-sections-with-strips-and-pieces).
+
 ![All 111 public test sheets of PHerc. 1218, slices 14,500-15,500, laid flat, three times: 67.7 % of their area on the winding before the last step, 74.7 % after it, 68.3 % with the pieces turned to a wrong place](docs/last_step_sheets.png)
 
 All 111 public test sheets of PHerc. 1218, slices 14,500-15,500 (11.6 cm2), laid flat and true to scale, the largest first, at the same place in all three rows: before the last step, after it, and with the pieces turned to a wrong place. Blue lies on the winding of its sheet, dark blue newly so; dark red has left it. Each figure is the blue share of all 111 sheets. Drawn by `python docs/last_step_sheets.py`.
 
-**+1.0 to +11.4 points in every row of this table, -3.3 to +1.0 with the pieces turned.** The test sheets and the marks are public, I did not make them, and neither a fit nor the step ever reads them. The step's setting was chosen on Scroll 1, slices 9,900-10,900, on another fit and with a look at that window's marks; every other row was new to it. The table has one window a scroll, chosen by the area of its test sheets and not by its result ([how](#with-public-fibre-strips-and-the-last-step)); six more stand [below](#with-public-fibre-strips-and-the-last-step) and in [docs/DETAILS.md](docs/DETAILS.md#more-sections-with-strips-and-pieces). Over all seventeen the step gives +1.0 to +11.4 points, with the pieces turned -2.1 to +1.0.
+**+1.0 to +11.4 points in every row of this table, -3.3 to +1.0 with the pieces turned.** The test sheets and the marks are public, I did not make them, and neither a fit nor the step ever reads them. The step's setting was chosen on Scroll 1, slices 9,900-10,900, on another fit and with a look at that window's marks; every other row was new to it. The table has one window a scroll, chosen by the area of its test sheets and not by its result ([how](docs/DETAILS.md#the-last-step-a-finished-spiral-fit-moved-onto-the-pieces-in-minutes)); six more stand there, too. Over all seventeen the step gives +1.0 to +11.4 points, with the pieces turned -2.1 to +1.0.
 
 **Run it in the browser:** https://www.kaggle.com/code/arathypm26/cleanpieces-last-step, about 14 minutes, no graphics card: 67.7 to 74.7 % on PHerc. 1218, slices 14,500 to 15,500, and the control with the pieces turned to a wrong place (68.3 %). It is a notebook on Kaggle: to read it, nothing is needed; to run it, a free account with a verified phone number.
 
 - **No new fit is needed.** In ten windows both fits had the same number of steps: in all ten the finished fit, moved in minutes, comes out above a new fit that had the same pieces from the start, by 4.1 points on average over all of them; a new fit moved by the step as well gives 2.0 more.
 - **It is more than a shift.** Nine finished fits on strips alone were also moved by one single shift, the same for the whole window: the best of 21, chosen with the test sheets themselves, gives +2.9 points on average. The step never uses the test sheets and gives +7.1, that is +4.1 beyond that shift (95 % range 3.1 to 5.7).
-- **Against marks that say which winding** (on Scroll 1 a person counted the windings from one sheet to the next), the share of their points within 0.06 mm of the winding that their number says: 82.5 %, before 75.3 (8,000-9,000; gain 7.2, 3.3 to 11.2); 78.3, before 66.9 (9,900-10,900; gain 11.4, 6.1 to 16.8); 92.4, before 90.3 (13,400-14,400; gain 2.1, -1.5 to 7.5).
 - **Which fits.** The step gains most in fits that have fibre strips or traces, as the organisers' own have. Beside hand-checked patches on Scroll 1 it gave 1.1 to 7.1 points, in the other fits here 0.4 to 3.0; the closer a fit already lies to its sheets, the less is left to gain, sometimes nothing. One random start each, two for FR20; 5,000 to 10,000 steps with strips, 29,000 to 30,000 on Scroll 1. More readings, also those where a limit set beforehand was not met: [Scroll 1](docs/DETAILS.md#the-last-step-on-scroll-1) and [PHerc. 0332](docs/DETAILS.md#the-last-step-on-the-organisers-own-fit-of-pherc-0332).
 
-**Try it in 12 minutes**, on four ordinary processors, with git and 6 GB of free memory:
+**Try it in 12 minutes**, on four ordinary processors, with git and 6 GB of free memory ([what to install first](#2-move-a-fit-that-you-already-have-onto-the-pieces)):
 
-    pip install torch --extra-index-url https://download.pytorch.org/whl/cpu
-    pip install numpy scipy numba einops pillow tqdm pyarrow huggingface_hub
     python fit/last_step.py PHerc1218_z14500_strips --score --control --out moved
 
 It fetches a finished fit with fibre strips and the pieces of its window, moves the fit and reads the test sheets before and after. It must print `test sheets 67.72 -> 74.68`, and 67.72 -> 68.28 for the pieces turned to a wrong place.
 
 **In a fit that has neither strips nor patches** the pieces do more: in all 25 windows that were fitted without and with them, on 12 prize scrolls, the share rises, by 29 points in the median ([every window](#what-the-pieces-add-in-a-bare-fit-on-twelve-prize-scrolls)). In a fit that already has strips they add 3.1 points, and the last step comes on top.
-
-![PHerc. 1447, one slice: the windings of the organisers' fit without the pieces (left) and with them (right) over the scan, test sheets in red](docs/cross_1447.jpg)
-
-PHerc. 1447, slice 6,000, 8 x 8 mm: the organisers' spiral fit without the pieces (left) and with them (right). Thin lines are its windings, red the public test sheets, which it never saw: of the 36 here, 10 follow one winding for at least half of their length without the pieces, all 36 with them. The place is the one on this slice where most test sheets cross, fixed before anything was drawn; the window has the largest gain of the 25 (19.3 -> 69.1 %). The same on twelve scrolls, one place each: 153 -> 310 of 373 test sheets, more on every scroll ([table and pictures](docs/DETAILS.md#in-cross-section)).
 
 What you can take from here:
 
@@ -92,7 +87,7 @@ You get the scroll's pack, one row a patch, checked against its SHA-256 sum (a d
 - **In:** a checkpoint of the organisers' `fit_spiral.py` with its umbilicus (control points in voxels of the fitted scan), or the `state.npz` of `fit/fit_scroll.py --cpu`, then without `--umbilicus`; and the pieces of the same scan. The organisers' code is fetched with git, at the commit that all fits here were made with; `--villa FOLDER` takes yours.
 - **Out:** `windings.zip`, every winding as a tifxyz folder with a point every 10 voxels; `pieces.csv`, the winding that each piece follows on the moved surface, counted within this fit: 1,986 of 3,989 pieces get one on PHerc. 1218, slices 9,500-10,500. Of the pairs of points that lie on one public test sheet but on two pieces, 0.67 % there and 0.29 to 3.84 % in twenty-four other windows got numbers that do not fit together ([docs/DETAILS.md](docs/DETAILS.md#a-number-for-each-piece)); `shift.npz` and `last_step.json`.
 - **Time:** 6 to 8 minutes for the step, 12 with the download, the scoring and the control, for 1,000 slices on four processors with 6 GB of free memory. Nothing is trained. Where more than 0.5 % of the cells would fold or nearly do, they are held open at a quarter of their height (one of the fits here: Scroll 1, 13,400-14,400, 0.63 %; its figures stay the same); above 5 % nothing is written.
-- **As a change to villa:** [fit/villa](fit/villa) holds the step as one patch file for villa's `spiral-fitting`, for its main of 31 December 2026: a program, `refine_spiral_checkpoint.py`, with a test and a section for the README there. It reads a finished checkpoint and a folder of tifxyz patches and writes an ordinary checkpoint, so villa's other programs can go on with it. It is proposed to villa as [pull request 3247](https://github.com/ScrollPrize/villa/pull/3247). A checkpoint holds the shift only at the windings: with it the fit above goes from 67.7 to 73.4 %, with `fit/last_step.py`, which shifts every point, to 74.7 %.
+- **As a change to villa:** [fit/villa](fit/villa), proposed to villa as [pull request 3247](https://github.com/ScrollPrize/villa/pull/3247): it writes an ordinary checkpoint, with which the fit above goes from 67.7 to 73.4 % instead of 74.7 % ([why](docs/DETAILS.md#the-last-step-a-finished-spiral-fit-moved-onto-the-pieces-in-minutes)).
 <!-- /tryit -->
 
 ### 3. Run a new fit with the pieces
@@ -104,13 +99,7 @@ You get the scroll's pack, one row a patch, checked against its SHA-256 sum (a d
 - **Out:** 1,000 slices unrolled by the organisers' fit with strips and pieces, then moved onto the pieces by the last step: every winding as a tifxyz folder (`windings.zip`), the end state of the fit, and in `unroll.json` the share of the public test sheets before and after.
 - **Time:** 7 to 15 hours for 10,000 steps on fast processors, up to 28 on slow ones. The state is saved every 500 steps, and the same command goes on from it after a stop. `--try` makes six steps in about 25 minutes, to see that everything runs. More: [docs/DETAILS.md](docs/DETAILS.md#pieces-fibre-strips-and-the-last-step-in-one-command).
 
-To see what the pieces alone do, once without and once with them:
-
-    python fit/fit_scroll.py PHerc1218 pieces/PHerc1218.parquet
-
-- **In:** the scroll's name and its pack; the rest is fetched. `--z` chooses the first slice. It wants a fresh Linux machine or notebook session (as root, about 12 GB of disk).
-- **Out:** the organisers' spiral fit of 1,000 slices, once without and once with the pieces, and the score of both in `fit_out/out/scores.json`.
-- **Time:** 35 minutes on two T4 cards. Without a graphics card: `--cpu --arm pieces`, 7 to 27 hours on four processors, which also writes every winding as a tifxyz folder and the `state.npz` for the last step. `--try` makes a few steps, to see that everything runs.
+What the pieces alone do, once without and once with them: `python fit/fit_scroll.py PHerc1218 pieces/PHerc1218.parquet`, 35 minutes on two T4 cards, or hours without a graphics card ([what goes in and comes out](docs/DETAILS.md#see-the-gain-yourself-one-command)).
 
 ### Where the files are, and other ways in
 
@@ -122,108 +111,36 @@ The unrolled surfaces of 34 windows, from the fits with the pieces, one folder a
 PHerc. 1218 as a ready project for VC3D: https://www.kaggle.com/datasets/arathypm26/cleanpieces-vc3d ([how to open it](docs/DETAILS.md#load-it-in-vc3d)). Seventeen of the packs in the volumes of 23 December 2026: https://www.kaggle.com/datasets/arathypm26/cleanpieces-packs-new ([what they are](docs/DETAILS.md#download-the-pieces)).
 <!-- /files -->
 
-**In the spiral fit** (villa's `spiral-fitting`). Put the patch folders into `verified_patches/` of the organisers' dataset folder and `same_windings.json` beside it, and set `patch_erode_patches` to 0. Why, and the whole line of settings: docs/DETAILS.md. For any window of a prize scroll, `python fit/make_inputs.py pieces/PHerc1218.parquet --z 14500:15500 --out DATASET` makes a folder with everything the fit reads.
-
-**In VC3D.** PHerc. 1218 is there as a ready project (address above); for the others: [docs/DETAILS.md](docs/DETAILS.md#load-it-in-vc3d).
-
-<!-- frames -->
-**In the new volumes** of 23 December 2026, which the organisers have for 18 of these 35 scrolls: `python packs/carry.py pieces/PHerc1218.parquet --out carried` writes a pack in the frame of the new volume. How, and how I checked it: [docs/DETAILS.md](docs/DETAILS.md#old-and-new-volumes). All fits and error rates here are measured in the old volumes.
-<!-- /frames -->
+**Load them** [into the spiral fit](docs/DETAILS.md#load-it-in-the-spiral-fit), [into VC3D](docs/DETAILS.md#load-it-in-vc3d), or [carry them into the new volumes](docs/DETAILS.md#old-and-new-volumes) of 23 December 2026 with `packs/carry.py`. All fits and error rates here are measured in the old volumes.
 
 <!-- strips -->
 ## With public fibre strips, and the last step
 
-Automatic fibre strips of these scrolls are public: AFV v2 strips by praveenperera (CC BY-NC 4.0, https://huggingface.co/datasets/praveenperera/afv-v2-strips). I gave the organisers' fit the strips, and the strips together with the pieces, on thirteen windows of eleven scrolls: 10,000 steps, 6,000 and 5,000 where the table says so (two numbers: with the strips alone / with strips and pieces), one random start, the same settings, on ordinary processors. The strip set covers 20 of the 35 scans; on the other 15 there are 46,599 cm2 of pieces.
+Automatic fibre strips of these scrolls are public: AFV v2 strips by praveenperera (CC BY-NC 4.0, https://huggingface.co/datasets/praveenperera/afv-v2-strips). I gave the organisers' fit the strips, and the strips together with the pieces, on thirteen windows of eleven scrolls: 10,000 steps, 6,000 and 5,000 where [the table](docs/DETAILS.md#the-pieces-together-with-public-fibre-strips) says so (two numbers: with the strips alone / with strips and pieces), one random start, the same settings, on ordinary processors.
 
-The last step, `fit/last_step.py`, takes the end state of a fit and the pieces, and solves for one smooth shift of the windings that brings each piece closer to a single winding. Nothing is trained, and it never reads the test sheets. The table has the share (%) of hidden sheet area on one winding; behind the last step stand its gain and the 95 % range of the gain.
-
-| scroll | slices | steps | fit with strips | then the last step | fit with strips and pieces | then the last step |
-| --- | --- | --- | --- | --- | --- | --- |
-| PHerc. 0125 | 4,500-5,500 | 10,000 | 63.8 | 71.2 (+7.4, 5.1 to 9.3) | 70.0 | 75.7 (+5.7, 4.5 to 7.0) |
-| PHerc. 0191 | 6,500-7,500 | 10,000 | 63.3 | 68.5 (+5.2, 2.8 to 8.2) | 61.6 | 66.1 (+4.5, 2.7 to 6.7) |
-| PHerc. 0211 | 4,500-5,500 | 10,000 / 6,000 | 68.5 | 78.1 (+9.5, 6.7 to 22.9) | 74.3 | 82.8 (+8.6, -3.3 to 9.4) |
-| PHerc. 0257 | 10,500-11,500 | 10,000 | 50.7 | 51.7 (+1.0, -1.4 to 1.9) | 49.9 | 51.6 (+1.8, 1.0 to 2.1) |
-| PHerc. 0358 | 3,500-4,500 | 6,000 | 65.2 | 71.2 (+6.0, 5.4 to 7.8) | 69.4 | 76.2 (+6.8, 5.9 to 9.9) |
-| PHerc. 0800 | 9,500-10,500 | 6,000 / 10,000 | 64.5 | 75.9 (+11.4, 9.6 to 12.8) | 73.7 | 81.5 (+7.8, 6.4 to 8.6) |
-| PHerc. 0813 | 6,000-7,000 | 5,000 / 10,000 | 43.4 | 45.0 (+1.6, 0.6 to 3.8) | 50.5 | 54.1 (+3.7, 1.0 to 5.3) |
-| PHerc. 0826 | 10,500-11,500 | 10,000 | 61.1 | 68.5 (+7.4, 5.9 to 9.9) | 61.5 | 69.1 (+7.6, 6.0 to 9.7) |
-| PHerc. 0826 | 11,500-12,500 | 10,000 | 55.7 | 64.1 (+8.4, 5.8 to 10.2) | 59.6 | 66.8 (+7.1, 5.1 to 8.2) |
-| PHerc. 1203 | 12,000-13,000 | 10,000 | 68.7 | 77.4 (+8.8, 5.0 to 12.3) | 70.5 | 77.6 (+7.1, 5.0 to 9.1) |
-| PHerc. 1218 | 9,500-10,500 | 10,000 | 65.4 | 73.1 (+7.7, 4.1 to 10.6) | 72.3 | 80.5 (+8.2, 5.1 to 9.4) |
-| PHerc. 1218 | 14,500-15,500 | 10,000 | 67.7 | 74.7 (+7.0, 5.5 to 8.3) | 69.2 | 74.7 (+5.6, 3.4 to 7.7) |
-| PHerc. 1545 | 8,500-9,500 | 10,000 / 6,000 | 65.9 | 73.3 (+7.4, 5.2 to 11.9) | 67.4 | 74.9 (+7.5, 5.6 to 8.8) |
+The last step, `fit/last_step.py`, takes the end state of a fit and the pieces, and solves for one smooth shift of the windings that brings each piece closer to a single winding. Nothing is trained, and it never reads the test sheets.
 
 **What the last step adds.** 8.1 points on average, by area in cm2, to the thirteen fits that had strips but no pieces (95 % range 7.0 to 9.2), and 1.8 to 8.6 to the thirteen that had both.
 
-**The moved fit beside a new one.** In ten windows both fits had the same number of steps, one with the strips alone, one with the pieces as well: in all ten the first one, moved in minutes, comes out above the second before its last step (0125 4,500-5,500 71.2 against 70.0; 0191 6,500-7,500 68.5 against 61.6; 0257 10,500-11,500 51.7 against 49.9; 0358 3,500-4,500 71.2 against 69.4; 0826 10,500-11,500 68.5 against 61.5; 0826 11,500-12,500 64.1 against 59.6; 1203 12,000-13,000 77.4 against 70.5; 1218 9,500-10,500 73.1 against 72.3; 1218 14,500-15,500 74.7 against 69.2; 1545 8,000-9,000 68.6 against 64.5), by 4.1 points on average over all of them; a new fit moved by the step as well gives 2.0 more. So nobody has to fit again to use the pieces. In the other seven the two have different numbers of steps, named in the table. Read on the windings alone, as they are written out for VC3D or into the organisers' checkpoint, the same step gains 5.1 to 7.7 and 5.7 to 8.1 points in four windows on strips that were read in both ways.
-
-**Nine of these scrolls have one window each,** of 1,000 slices, chosen beforehand: of the scroll's windows in the table of prize scrolls and of the pairs then running, the one with the largest area of test sheets. PHerc. 0800 has only a window of 1,500 slices in that table, which would not have ended in time; for it I took 9,500-10,500, the next by area (three more of its sections stand in docs/DETAILS.md: 73.8, 74.9 and 80.6 % after the step). The step and its reading were fixed before the fits were over. The last step adds 4 points or more in seven of the nine, as I had asked for beforehand, and +8.3 over them together, by area in cm2 (6.7 to 9.6). The range over all of them is above zero, as I had asked for too. In 0358 3,500-4,500, 0257 10,500-11,500 and 0191 6,500-7,500 the test sheets (59, 11 and 29) lie in only two of the blocks that are drawn again, so those ranges say little.
-
-**Where the gain comes from.** In the same step the fibre strips, put in the place of the pieces, add 0.6 to 2.1 points (tried on four windows), 6.5 less than the pieces on average (5.4 to 7.5 less). The pieces turned to a wrong place around the scroll change the thirteen fits with strips only by -2.1 to +1.0 points and the thirteen fits with strips and pieces by -3.4 to +0.4. Nine finished fits on strips alone were also moved by one single shift, the best of 21 and chosen with the test sheets themselves: in seven of them the step gives 4.0 to 8.4 points more than that shift; in two, PHerc. 1218, 9,500-10,500 and PHerc. 0257, 10,500-11,500, that shift gives more (+8.2 against +7.7 and +4.1 against +1.0).
-
 **What the pieces add in the fit itself.** In seven of the nine windows whose two fits had the same number of steps the share is higher with strips and pieces than with strips only (by -1.7 to +6.9 points; one random start each; the other four are in the table with both numbers of steps). Over all nine together, by area in cm2, the pieces add +3.1 points (95 % range 1.6 to 4.6).
 
-**Nineteen more sections** of eight scrolls were fitted with strips and pieces together (4,000 to 10,000 steps): 38 to 70 % of the hidden sheet area on one winding after the fit, 40 to 81 % after the last step, which adds 2.2 to 10.6 points. Four of these sections were fitted with the strips alone too: there the last step adds 1.1 to 8.6 points, +5.4 over them together, by area in cm2. How they were chosen, and every one of them: [docs/DETAILS.md](docs/DETAILS.md#more-sections-with-strips-and-pieces).
-
-**Longer fits.** Twenty fits of windows in these tables with more steps: from the start, further from the finished fit ("then ... more") or on a graphics card, and some, as their rows say, with the upright strips moved 4 voxels inwards, the shift that villa offers for upright fibres, which lie on the back of the sheet; each was fixed before its own figure was known. The tables above keep the first fit of each window. Against the first fit the share changes by +1.1 to +10.2 points, and by -0.1 to +8.0 where both are read after the last step; each of them: [docs/DETAILS.md](docs/DETAILS.md#more-sections-with-strips-and-pieces).
-
-**PHerc. 0358:** in slices 3,500-4,500 a fit with the strips alone, 10,000 steps, then 2,500 more on a graphics card, then each quarter of the height by itself for 625 more and put together on processors, all with the upright strips moved 4 voxels inwards (the shift that villa offers for upright fibres), has 75.4 % of the hidden sheet area on one winding, and 79.2 % after the last step moved it onto the pieces (+3.8, 0.8 to 4.6; 59 test sheets in two blocks, 9.7 cm2).
-
-**PHerc. 0800:** in slices 9,500-10,500 a fit with strips and pieces, 10,000 steps, then 2,500 more, has 75.0 % of the hidden sheet area on one winding, and 82.2 % after the last step moved it onto the pieces (+7.2, 5.8 to 7.8; 532 test sheets, 56.8 cm2, the largest test of these three).
-
-**PHerc. 1203:** in slices 12,000-13,000 a fit with strips and pieces, 10,000 steps, then 2,500 more, then 2,500 more with the upright strips moved 4 voxels inwards (the shift that villa offers for upright fibres), has 78.3 % of the hidden sheet area on one winding, and 82.2 % after the last step moved it onto the pieces (+3.9, 3.0 to 6.0; 126 test sheets).
+In docs/DETAILS.md: [every window before and after the step, with its ranges](docs/DETAILS.md#the-pieces-together-with-public-fibre-strips); [how the windows were chosen, what had been asked for beforehand, where the gain comes from, and the two windows in which one single shift gives more](docs/DETAILS.md#the-last-step-a-finished-spiral-fit-moved-onto-the-pieces-in-minutes); [nineteen more sections and twenty longer fits](docs/DETAILS.md#more-sections-with-strips-and-pieces); [which winding each piece gets](docs/DETAILS.md#a-number-for-each-piece).
 <!-- /strips -->
 
 <!-- prize -->
 ## What the pieces add in a bare fit, on twelve prize scrolls
 
-**What is compared.** The organisers' spiral fit, run twice with the same settings, without and with the pieces, one random start each (a second start of thirteen windows is in docs/DETAILS.md). Bare means: the fit without the pieces has the scroll's centre line, the scan's normals and sheet density and the outer shell (six windows were fitted without it, both fits alike: docs/DETAILS.md), and no patches, fibres or winding model. The other fit gets the pieces besides. The settings are in fit/fit_scroll.py, for processors in fit/fit_cpu.py. Gains are computed before rounding. Every window whose two fits have finished is in the table. Direction is the way the scroll turns; where it comes from: docs/DETAILS.md.
+**What is compared.** The organisers' spiral fit, run twice with the same settings, without and with the pieces, one random start each (a second start of thirteen windows is in docs/DETAILS.md). Bare means: the fit without the pieces has the scroll's centre line, the scan's normals and sheet density and the outer shell (six windows were fitted without it, both fits alike: docs/DETAILS.md), and no patches, fibres or winding model. The other fit gets the pieces besides. The settings are in fit/fit_scroll.py, for processors in fit/fit_cpu.py. Gains are computed before rounding.
 
 ![With and without the pieces: the share of hidden sheet area on one winding, for every window](docs/gain.svg)
 
-| scroll | slices | direction | steps | computed on | without the pieces | with the pieces | gain (95 % range) | test sheets (cm2) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PHerc. 0125 | 4,500-5,500 | CW | 10,000 | processors | 19.5 | 48.9 | +29.5 (19.8 to 41.3) | 101 (15.7) |
-| PHerc. 0125 | 9,000-10,000 | CW | 10,000 | processors | 19.6 | 35.7 | +16.1 (8.6 to 25.9) | 104 (15.0) |
-| PHerc. 0191 | 6,500-7,500 | CW | 10,000 | processors | 20.2 | 33.5 | +13.3 (10.9 to 16.2) | 29 (4.7) |
-| PHerc. 0211 | 4,500-5,500 | ACW | 10,000 | processors | 15.8 | 61.7 | +45.9 (29.1 to 48.1) | 33 (5.5) |
-| PHerc. 0211 | 8,500-9,500 | ACW | 10,000 | processors | 9.0 | 57.1 | +48.1 (31.2 to 49.6) | 23 (3.8) |
-| PHerc. 0257 | 10,500-11,500 | CW | 10,000 | processors | 13.9 | 43.3 | +29.4 (25.5 to 30.9) | 11 (1.8) |
-| PHerc. 0358 | 3,500-4,500 | ACW | 10,000 | processors | 11.1 | 48.7 | +37.5 (34.8 to 38.3) | 59 (9.7) |
-| PHerc. 0800 | 11,000-12,500 | CW | 30,000 | graphics card | 34.6 | 70.6 | +35.9 (27.5 to 45.6) | 862 (106.9) |
-| PHerc. 0813 | 4,500-5,500 | CW | 10,000 | processors | 11.9 | 46.2 | +34.2 (20.4 to 46.0) | 59 (8.7) |
-| PHerc. 0813 | 6,000-7,000 | CW | 10,000 | graphics card | 7.2 | 24.0 | +16.8 (13.4 to 23.3) | 121 (17.7) |
-| PHerc. 0813 | 10,500-11,500 | CW | 10,000 | graphics card | 16.6 | 45.1 | +28.4 (19.0 to 34.9) | 120 (15.4) |
-| PHerc. 0826 | 3,000-4,000 | ACW | 10,000 | processors | 18.1 | 52.0 | +33.9 (26.1 to 40.8) | 107 (14.3) |
-| PHerc. 0826 | 10,500-11,500 | ACW | 10,000 | graphics card | 14.1 | 35.2 | +21.1 (5.4 to 25.4) | 108 (14.6) |
-| PHerc. 0826 | 11,500-12,500 | ACW | 10,000 | graphics card | 14.8 | 31.8 | +17.0 (9.4 to 27.9) | 133 (18.2) |
-| PHerc. 1203 | 4,500-5,500 | CW | 10,000 | processors | 25.3 | 51.3 | +26.0 (16.3 to 35.8) | 93 (13.5) |
-| PHerc. 1203 | 12,000-13,000 | CW | 10,000 | processors | 13.6 | 53.5 | +39.9 (32.0 to 44.0) | 126 (18.6) |
-| PHerc. 1218 | 6,000-7,000 | CW | 10,000 | processors | 7.4 | 28.2 | +20.8 (9.7 to 27.3) | 85 (9.0) |
-| PHerc. 1218 | 9,500-10,500 | CW | 10,000 | graphics card | 32.2 | 61.6 | +29.4 (24.4 to 32.8) | 89 (10.0) |
-| PHerc. 1218 | 14,500-15,500 | CW | 10,000 | graphics card | 28.5 | 57.8 | +29.2 (25.1 to 32.0) | 111 (11.6) |
-| PHerc. 1447 | 5,000-7,000 | ACW | 10,000 | processors | 19.3 | 69.1 | +49.8 (45.3 to 58.3) | 481 (63.0) |
-| PHerc. 1447 | 5,500-6,500 | ACW | 10,000 | graphics card | 24.7 | 65.9 | +41.2 (36.2 to 51.1) | 347 (36.4) |
-| PHerc. 1447 | 9,500-10,500 | ACW | 10,000 | processors | 29.1 | 67.5 | +38.4 (33.4 to 51.0) | 160 (18.1) |
-| PHerc. 1545 | 8,500-9,500 | ACW | 10,000 | graphics card | 22.6 | 53.9 | +31.2 (21.7 to 37.9) | 115 (14.1) |
-| PHerc. 1545 | 10,000-11,000 | ACW | 10,000 | graphics card | 12.4 | 27.7 | +15.3 (9.5 to 20.5) | 104 (13.4) |
-| PHerc. 1545 | 12,000-13,000 | ACW | 10,000 | processors | 13.7 | 30.0 | +16.3 (10.5 to 29.3) | 105 (11.1) |
+The share rises in all twenty-five windows, by 13 to 50 points; in twenty-two of the twenty-five it at least doubles. It also rises in one fit over twice the usual height: on 1447, 2,000 slices at once, 19.3 -> 69.1. Whole test sheets, and the places where the sheets lie closest together: [the table of claims](#what-is-claimed-and-how-to-check-it). [The table of all windows, with ranges and test sheets](docs/DETAILS.md#the-table-of-prize-scrolls-how-to-read-it).
 
-The share rises in all twenty-five windows, by 13 to 50 points; in twenty-two of the twenty-five it at least doubles. It also rises in one fit over twice the usual height: on 1447, 2,000 slices at once, 19.3 -> 69.1.
+![PHerc. 1447, one slice: the windings of the organisers' fit without the pieces (left) and with them (right) over the scan, test sheets in red](docs/cross_1447.jpg)
 
-**Whole test sheets.** Of 3,205 whole test sheets in the 24 windows that don't overlap, 314 keep at least half of their area on one winding without the pieces and 1,806 with them: 1,542 only with, 50 only without (509 and 33 of these on 0800). 862 of the sheets lie in the one window on 0800. Without 0800: 116 -> 1,132 of 2,343 at half or more, and 2 -> 255 at 90 % (every window: docs/DETAILS.md).
+PHerc. 1447, slice 6,000, 8 x 8 mm: the organisers' spiral fit without the pieces (left) and with them (right). Thin lines are its windings, red the public test sheets, which it never saw: of the 36 here, 10 follow one winding for at least half of their length without the pieces, all 36 with them. The place is the one on this slice where most test sheets cross, fixed before anything was drawn; the window has the largest gain of the 25 (19.3 -> 69.1 %). The same on twelve scrolls, one place each: 153 -> 310 of 373 test sheets, more on every scroll ([table and pictures](docs/DETAILS.md#in-cross-section)).
 
-**Also where the sheets lie closest together** (the closest third of each window's test sheets) the share rises in all twenty-four places (the overlapping window counted once), from 19.7 to 43.8 % on average.
-
-### One winding, unrolled
-
-The middle winding by number, not chosen by eye, from the fit with the pieces, in three rows. White: torn there and cut out, or the window ends. The share is that of the fit before the cut. Eleven more, one a scroll: docs/DETAILS.md.
-
-![PHerc. 0800, winding 85](docs/winding_0800.jpg)
-
-PHerc. 0800, slices 11,000-12,500: winding 85 of 10 to 160, 95 x 14 mm. The cut takes 9 % of this window's surface. Share: 70.6 %.
-
-The bar is 5 mm. Scans: Vesuvius Challenge - CT Scans of Herculaneum Papyri (Angelotti et al.), CC BY-NC 4.0; unrolled by me with the fit named above.
+Unrolled windings, one a scroll: [docs/DETAILS.md](docs/DETAILS.md#windings-unrolled).
 <!-- /prize -->
 
 ## How the pieces are made, and how clean they are
@@ -234,8 +151,6 @@ The bar is 5 mm. Scans: Vesuvius Challenge - CT Scans of Herculaneum Papyri (Ang
 ![One slice each through PHerc. 0175A, 0139, 0306B, 0800, 1447 and 0332: the scan in grey, the pieces as coloured lines](docs/six_scrolls.jpg)
 
 One slice through six of the 35 scrolls. Every coloured line is a piece on one sheet; neighbours as a rule have different colours. Grey ground without a line has no piece: [why, and all 35](docs/DETAILS.md#all-35-scrolls).
-
-**The pieces are small.** Most patches are 1 to 3 mm across. A joined piece is made of one patch or of several that belong to one sheet; the middle one has 0.05 to 0.09 cm2, depending on the scroll, the largest 63 cm2 (PHerc. MAN B). More sizes: docs/DETAILS.md.
 <!-- /six -->
 
 "Off" is a mistake: two points of one true sheet lie on one of the pieces, and the piece has left the sheet between them. The true sheets are public traced sheets that I did not make and never gave to the cutter. A point counts as on the sheet within 6 voxels and as off it from 9 voxels on (looked for up to 47 voxels from the sheet).
@@ -255,20 +170,12 @@ Against 341 of the organisers' own hand-checked patches on Scroll 1, in 12 place
 <!-- /patches -->
 
 <!-- edges -->
-### Cleaner pieces: points away from an edge
-
-Mistakes are more frequent near the edges of a piece. `python packs/to_tifxyz.py ... --from-edge 3` leaves out every point nearer than 3 grid steps to an edge; a step is about 0.1 mm, and where two patches of one joined piece meet is no edge.
-
-The area is counted on all 35 packs, the error on the 33 that public test sheets reach: at 3 steps 53 % of the area is left, and 1.1 % of the pairs 1-2 mm apart are off instead of 2.0 %, 1.5 % instead of 2.7 % at 3-4 mm. Every fit and every other figure here is of the packs as they are. What that costs, and all steps from 0 to 5: docs/DETAILS.md.
+**Cleaner pieces for less area:** `python packs/to_tifxyz.py ... --from-edge 3` leaves out the points near an edge of a piece, where mistakes are more frequent. 1.1 % of the pairs 1-2 mm apart are then off instead of 2.0 %, and 53 % of the area is left ([how, and every step](docs/DETAILS.md#fewer-mistakes-for-less-area-points-away-from-an-edge)). Every fit and every other figure here is of the packs as they are.
 <!-- /edges -->
 
 ### Cut more yourself
 
-    cleanpieces PHerc0125 --box 10336:11232,3616:4064,4512:4960      # any other place: z0:z1,y0:y1,x0:x1 in voxels of the scan
-    cleanpieces PHerc0826 --whole --jobs 16                          # a whole scroll; each job takes about 1 GB of memory
-    cleanpieces https://.../some-surface-prediction.ome.zarr --box z0:z1,y0:y1,x0:x1 --um 9.362      # any other surface prediction
-
-The data is streamed from the open bucket. A run that was stopped goes on where it was. What comes out, every option, time and memory: docs/DETAILS.md.
+`cleanpieces PHerc0125 --box 10336:11232,3616:4064,4512:4960` cuts any place (z0:z1,y0:y1,x0:x1 in voxels of the scan), `--whole` a whole scroll, and a web address in the place of the name any other surface prediction. Every option, time and memory: [docs/DETAILS.md](docs/DETAILS.md#the-one-command).
 
 <!-- figure -->
 ## How to read the figure
@@ -291,37 +198,13 @@ On Scroll 1 (PHerc. Paris 4) the fit has the organisers' winding model in every 
 | the model and the organisers' automatic fibre traces | 44.6 | 48.9 |
 | the model and the pieces | **53.7** | **56.7** |
 
-The traces went in as strips of sheet 1.2 mm wide along each fibre; near-copies of the hidden fibres were left out. In the place of the traces the pieces give 9 and 8 points more in the mean of the three. With the pieces each of the three kinds rises against the winding model alone, in both windows. The window at 8,000, and how it is read, was written down before its fits ran. Every kind by itself, for all fits, and the ranges: [docs/DETAILS.md](docs/DETAILS.md#scroll-1-by-the-three-kinds-of-hidden-points).
+In the place of the traces the pieces give 9 and 8 points more in the mean of the three. [Every kind by itself, for all fits, and the ranges](docs/DETAILS.md#scroll-1-by-the-three-kinds-of-hidden-points).
 
-### The last step on Scroll 1
-
-| what the fit got | slices | the fit | then the last step | gain (95 % range) | gain with the same pieces turned by half a turn |
-| --- | --- | --- | --- | --- | --- |
-| the automatic fibre traces | 8,000-9,000 | 48.9 | 65.3 | +16.4 (12.9 to 19.5) | +6.6 (4.2 to 8.9) |
-| the automatic fibre traces | 9,900-10,900 | 44.6 | 53.2 | +8.6 (5.7 to 11.7) | +2.0 (-0.5 to 4.8) |
-| the hand-checked patches | 9,900-10,900 | 58.6 | 59.7 | +1.1 (0.03 to 2.3) | -0.5 (-1.8 to 0.9) |
-| the hand-checked patches and the traces | 9,900-10,900 | 59.0 | 66.1 | +7.1 (4.8 to 9.4) | -1.5 (-4.0 to 1.0) |
-| the hand-checked patches and the traces | 8,000-9,000 | 73.7 | 76.9 | +3.2 (1.7 to 4.7) | -3.3 (-6.4 to -0.3) |
-| the hand-checked patches and the traces | 13,400-14,400 | 70.1 | 73.8 | +3.7 (1.0 to 7.8) | -1.5 (-3.8 to 0.9) |
-| the hand-checked patches and public fibre strips | 8,000-9,000 | 72.2 | 73.5 | +1.2 (0.02 to 2.4) | -2.6 (-5.0 to -0.4) |
-| the pieces | 8,000-9,000 | 56.7 | 59.7 | +3.0 (1.5 to 4.8) | -2.9 (-5.7 to -0.5) |
-
-All these fits were finished before the step ran, and the step never saw the marks. In the two fits with the traces alone the turned pieces gain as well, more than the +1.0 that I had allowed beforehand; there only the difference counts: 9.8 (7.1 to 12.2) at 8,000 and 6.6 (3.5 to 9.6) at 9,900. The fit with the traces at 8,000 lies a little to one side of the marks: one constant shift of 0.20 of a turn, chosen with the marks, already gives 63.0 there; the step reaches 65.3 without them. The step and its setting were worked out at 9,900, on another fit and with a look at the marks there; the other windows were new to it. In full: [docs/DETAILS.md](docs/DETAILS.md#the-last-step-on-scroll-1).
+**The last step** gives the eight finished fits of this scroll that it was tried on +1.1 to +16.4 points. In the two fits with the traces alone the turned pieces gain as well, more than the +1.0 that I had allowed beforehand; there only the difference counts: 9.8 (7.1 to 12.2) at 8,000 and 6.6 (3.5 to 9.6) at 9,900. [Every fit, the controls, and the limits that were set beforehand and not met](docs/DETAILS.md#the-last-step-on-scroll-1).
 <!-- /inputs -->
 
 <!-- outside -->
-**Outside the prize list** the share (%) rises too, in every window there whose two fits have finished:
-
-| scroll | judged by | windows | without the pieces | with them | gain (95 % range) |
-| --- | --- | --- | --- | --- | --- |
-| PHerc. 0139 | the test sheets of the table above | 1 | 28.2 | 68.6 | +40.4 (29.1 to 47.8) |
-| PHerc. 0139 | the organisers' own hand-traced fibres (126 pieces) | 1 | 30.1 | 47.3 | +17.2 (12.8 to 21.5) |
-| PHerc. 0332 | a later set of public test sheets, 3.7 cm2 | 1 | 46.0 | 90.3 | +44.3 (37.2 to 56.7) |
-| PHerc. 0332 | the organisers' own hand-traced lines (14) | 1 | 35.0 | 57.0 | +22.1 (16.5 to 29.2) |
-| PHerc. 0332 | the organisers' own hand-traced lines (32) | 1 | 28.5 | 44.8 | +16.4 (12.9 to 21.2) |
-| PHerc. MANB | a later set of public test sheets | 9 | 24 to 37 | 48 to 64 | +22 to +33 |
-
-The later set was read in places chosen as clear, so 0332 and MANB do not compare with the table of prize scrolls. On lines and fibres the figure is the share of points within half a winding of the middle value; no fit of mine was given either. The lines on 0332 run through about three turns each and are cuts of two traced sheets (12 and 2 lines in slices 3,500-4,500, 19 and 13 lines in slices 2,500-3,500). On 0139 most of the gain is on fibres that run up the scroll (+29.5); along the turns it is +5.0 (0.5 to 9.8). Every window: docs/DETAILS.md.
+**Outside the prize list** the share (%) rises too, in every window there whose two fits have finished: 28.2 -> 68.6 on PHerc. 0139, 46.0 -> 90.3 on PHerc. 0332 (3.7 cm2 of test sheets) and 24 to 37 -> 48 to 64 on PHerc. MANB (nine windows). On the organisers' own hand-traced lines and fibres, which no fit of mine was given, it rises by 16.4 to 22.1 points. The test sheets of 0332 and MANB were read in places chosen as clear, so these do not compare with the prize scrolls. [Every window](docs/DETAILS.md#three-scrolls-outside-the-prize-list).
 <!-- /outside -->
 
 ## How to check this in ten minutes
@@ -333,21 +216,7 @@ On an ordinary laptop with Python 3.10 or newer, in the folder of this README; n
 3. `cleanpieces PHerc0125` (a minute and a half) streams one block from the open bucket and cuts it. It must end with 25 patches, about 2.35 cm2. `cross_section.png` in the new folder under `out` shows the organisers' prediction on the left and the pieces on the right.
 4. `python check_claims.py` (about three minutes) runs all tests, cuts a stored block again, carries points into a new volume and back, and goes through the table of claims below. Every line says OK, or NOT CHECKED HERE with the reason and the command; again 0 NOT OK.
 5. `python packs/get.py PHercMAN5`, then `python packs/check.py pieces` (29 MB, then seconds): a whole scroll's pieces. The first must say "sum right", the second 6,320 patches, 294.5 cm2, "as in docs/rolls.json". `python packs/errors.py pieces/PHercMAN5.parquet` (15 MB, half a minute) then reads its error rates again: "2 of 2 rates as in docs/rolls.json".
-<!-- check6 -->
-6. With 12 minutes more on four processors, git and 6 GB of free memory, still without a graphics card: the last step itself.
-
-       pip install torch --extra-index-url https://download.pytorch.org/whl/cpu
-       pip install numpy scipy numba einops pillow tqdm pyarrow huggingface_hub
-       python fit/last_step.py PHerc1218_z14500_strips --score --control --out moved
-
-   It fetches a finished fit that had fibre strips and none of my pieces, and the pieces of its window (27 MB), then the organisers' code and the public test sheets. It must print `test sheets 67.72 -> 74.68`; for the control, every piece turned by half a turn around the centre line, 67.72 -> 68.28.
-<!-- /check6 -->
-7. With a graphics card, and 35 minutes on two T4 cards more: the gain of the bare fit itself.
-
-       python packs/get.py PHerc1218
-       python fit/fit_scroll.py PHerc1218 pieces/PHerc1218.parquet
-
-   This runs the organisers' spiral fit twice on 1,000 slices, without and with the pieces, and scores both on public test sheets that neither fit reads. It wants a fresh Linux machine or notebook session (as root, about 12 GB of disk). `fit_out/out/scores.json` must come close to the row 1218, 14,500-15,500 of the table of the bare fit above. `--try` makes six steps without a graphics card, to see that everything runs.
+6. With 12 minutes more on four processors, still without a graphics card: [the last step itself](#2-move-a-fit-that-you-already-have-onto-the-pieces). With a graphics card: [the gain of the bare fit](docs/DETAILS.md#see-the-gain-yourself-one-command).
 
 <!-- claims -->
 ### What is claimed, and how to check it
@@ -377,17 +246,9 @@ On an ordinary laptop with Python 3.10 or newer, in the folder of this README; n
 
 ## Good to know
 
-- Turn numbers: `python packs/turn_numbers.py pieces/PHerc0826.parquet --public` gives each patch the turn it has in a publicly available unrolling of the whole scroll, in that unrolling's own count. I did not make that unrolling; its address and data terms are in the head of the program.
 - The pieces are made by a program and were not checked by hand. There is a surface where the prediction has one. This does not read text.
 - How much of the prediction is kept depends on the place: least in very dense blocks and where a flat grid can not follow a piece.
 - Not bit for bit the same everywhere: the versions of numba, numpy and scipy and the processor change a little (docs/DETAILS.md).
-
-## Tests
-
-    pip install ".[test]"                   # brings pytest and pyarrow
-    pytest tests                            # all of them, about three minutes
-    pytest tests/test_made_up_sheets.py     # no network
-    python check_claims.py                  # the table of claims, line by line
 
 ## Licence and credit
 
