@@ -252,7 +252,7 @@ def windings(at):
     A = {f"{r['scroll']}, slices {r['slices']}:": r['cm2'] for f in ('prize.json', 'others.json') for r in read(f)}; first = max(WINDINGS, key=lambda w: A[w[2].split(':')[0] + ':']); rest = [w for w in WINDINGS if w != first]; name = first[2].split(',')[0]
     if at == 'readme': return 'One winding, unrolled', f"The middle winding by number, not chosen by eye, from the fit with the pieces, in three rows. White: torn there and cut out, or the window ends. The share is that of the fit before the cut. {NUM[len(rest)]} more, one a scroll: {MORE}.", [first]
     if at == 'page': return WINDINGS_TITLE, WINDINGS_TEXT, WINDINGS
-    return WINDINGS_TITLE, f"{WINDINGS_TEXT} The picture of {name} stands in the README.", [(f, a, c.replace('the table above', 'the table in the README')) for f, a, c in rest]
+    return WINDINGS_TITLE, f"{WINDINGS_TEXT} The picture of {name} stands above.", [(f, a, c.replace('the table above', 'the table of prize scrolls')) for f, a, c in rest]
 
 
 WINDINGS_CREDIT = 'The bar is 5 mm. Scans: Vesuvius Challenge - CT Scans of Herculaneum Papyri (Angelotti et al.), CC BY-NC 4.0; unrolled by me with the fit named above.'
@@ -684,7 +684,7 @@ def shown_text(readme):
     """Where the first table does not show every window with strips: which one it shows, where the others are, and the gains over all of them"""
     W, here = moved_alone(), top_windows(); S = strips_alone(); n = len(W) - len(here)
     if not n: return ''
-    return f"The table has one window a scroll, chosen by the area of its test sheets and not by its result ({'[how](#with-public-fibre-strips-and-the-last-step)' if readme else 'how: further down'}); {low(n)} more stand {'[below](#with-public-fibre-strips-and-the-last-step) and in [docs/DETAILS.md](docs/DETAILS.md#more-sections-with-strips-and-pieces)' if readme else 'further down'}. Over all {low(len(W))} the step gives {span1([s['gain'] for s in S], '+')} points, with the pieces turned {span1([s['turned_pieces_gain'] for s in S], '+')}."
+    return f"The table has one window a scroll, chosen by the area of its test sheets and not by its result ({f'[how]({MORE}{anchor(LAST_TITLE)})' if readme else 'how: further down'}); {low(n)} more stand {'there, too' if readme else 'further down'}. Over all {low(len(W))} the step gives {span1([s['gain'] for s in S], '+')} points, with the pieces turned {span1([s['turned_pieces_gain'] for s in S], '+')}."
 
 
 SETTING_FROM = "The step's setting was chosen on Scroll 1, slices 9,900-10,900, on another fit and with a look at that window's marks; every other row was new to it."
@@ -768,15 +768,15 @@ def top(at):
     """What stands first in the README and on the page, counted from the json files: the claim, what this is, every finished fit before and after the last step, the command to try it, the bare fits, the cross-section and what can be taken from here"""
     R, O = read('rolls.json'), groups()[1]; readme = at == 'readme'; c = one_command(); L = lambda t, a, page: f'[{t}]({a})' if readme else page; assert last_pooled()['range'][0] > 0
     M = moved_surfaces(); after = f' and, after the last step, of {len(M)} sections with strips and pieces' if M else ''
-    return [('p', f'**{claim()}**'), ('p', opening()), ('table', TOP_HEAD, top_rows()),
+    return [('p', f'**{claim()}**'), ('p', opening()), ('table', TOP_HEAD, top_rows()), *([('p', longer_first())] if readme and longer_first() else []),
             ('img', ('docs/' if readme else '') + 'last_step_sheets.png', sheets_picture()[0]), ('p', sheets_picture()[1]),
             ('p', ' '.join(x for x in ('**' + gains_text('row of this table') + '** The test sheets and the marks are public, I did not make them, and neither a fit nor the step ever reads them. ' + SETTING_FROM, shown_text(readme)) if x)),
             *([('p', browser_text())] if browser_text() else []),
-            ('ul', [x for x in (moved_or_new('top'), one_shift_line(), counted_text(), f"**Which fits.** {other_fits_text()} {steps_text()} More readings, also those where a limit set beforehand was not met: {L('Scroll 1', 'docs/DETAILS.md' + anchor(SCROLL1_TITLE), 'Scroll 1')} and {L('PHerc. 0332', 'docs/DETAILS.md' + anchor(FR20_TITLE), 'PHerc. 0332')}{'' if readme else ', both in docs/DETAILS.md'}.") if x]),
-            ('p', '**Try it in 12 minutes**, on four ordinary processors, with git and 6 GB of free memory:'), ('pre', '\n'.join(LAST_INSTALL + [c['command']])),
+            ('ul', [x for x in (moved_or_new('top'), one_shift_line(), '' if readme else counted_text(), f"**Which fits.** {other_fits_text()} {steps_text()} More readings, also those where a limit set beforehand was not met: {L('Scroll 1', 'docs/DETAILS.md' + anchor(SCROLL1_TITLE), 'Scroll 1')} and {L('PHerc. 0332', 'docs/DETAILS.md' + anchor(FR20_TITLE), 'PHerc. 0332')}{'' if readme else ', both in docs/DETAILS.md'}.") if x]),
+            ('p', '**Try it in 12 minutes**, on four ordinary processors, with git and 6 GB of free memory' + (' ([what to install first](#2-move-a-fit-that-you-already-have-onto-the-pieces)):' if readme else ':')), ('pre', '\n'.join(([] if readme else LAST_INSTALL) + [c['command']])),
             ('p', f"It fetches a finished fit with fibre strips and the pieces of its window, moves the fit and reads the test sheets before and after. It must print `test sheets {c['prints']}`, and {c['turned']} for the pieces turned to a wrong place."),
             ('p', bare_text(L('every window', '#what-the-pieces-add-in-a-bare-fit-on-twelve-prize-scrolls', 'every window: further down'))),
-            ('img', ('docs/' if readme else '') + 'cross_1447.jpg', CROSS_ALT), ('p', cross_text(readme)), ('p', 'What you can take from here:'),
+            *([] if readme else [('img', 'cross_1447.jpg', CROSS_ALT), ('p', cross_text(False))]), ('p', 'What you can take from here:'),
             ('ul', [f"**Pieces:** `python packs/get.py PHerc1218` fetches the patches of a scroll, no account needed; one more command writes them as tifxyz folders, for VC3D and for the spiral fit. {round(sum(r['cm2'] for r in O)):,} of the {round(sum(r['cm2'] for r in R)):,} cm2 lie on {len(O)} scans outside the prize list.",
                     f"**The step for a fit of yours:** {L('one command', '#2-move-a-fit-that-you-already-have-onto-the-pieces', 'one command, further down')}, also for a checkpoint of the organisers' `fit_spiral.py`.",
                     f"**A new window in one command:** `python fit/unroll.py PHerc1218 --z 9500` fetches the pieces and the public fibre strips, runs the organisers' spiral fit on four ordinary processors and moves the result onto the pieces: every winding as a tifxyz folder, after {UNROLL_TIME}. No graphics card, no account.",
@@ -1202,6 +1202,13 @@ OWN_FIT = 'python fit/last_step.py CHECKPOINT --umbilicus umbilicus.json --piece
 LAST_TIME = '6 to 8 minutes for the step, 12 with the download, the scoring and the control'
 
 
+def villa_text(short=False):
+    """The step as a change to villa: one line for the README, in full for DETAILS.md"""
+    v = next(r for r in read('last_step_villa.json')['fits'] if (r['scroll'], r['slices'], r['fit_with']) == ('PHerc. 1218', '14,500-15,500', 'strips'))
+    if short: return f"**As a change to villa:** [fit/villa](fit/villa), proposed to villa as [pull request 3247]({VILLA_PR}): it writes an ordinary checkpoint, with which the fit above goes from {v['before']:.1f} to {v['after']:.1f} % instead of {v['after_by_last_step_py']:.1f} % ([why]({MORE}{anchor(LAST_TITLE)}))."
+    return f"**As a change to villa:** [fit/villa](fit/villa) holds the step as one patch file for villa's `spiral-fitting`, for its main of 31 December 2026: a program, `refine_spiral_checkpoint.py`, with a test and a section for the README there. It reads a finished checkpoint and a folder of tifxyz patches and writes an ordinary checkpoint, so villa's other programs can go on with it. It is proposed to villa as [pull request 3247]({VILLA_PR}). A checkpoint holds the shift only at the windings: with it the fit above goes from {v['before']:.1f} to {v['after']:.1f} %, with `fit/last_step.py`, which shifts every point, to {v['after_by_last_step_py']:.1f} %."
+
+
 def try_text():
     """README, "Move a fit that you already have onto the pieces": the commands and what goes in and comes out"""
     c = one_command(); v = next(r for r in read('last_step_villa.json')['fits'] if (r['scroll'], r['slices'], r['fit_with']) == ('PHerc. 1218', '14,500-15,500', 'strips')); assert c['prints'] == f"{v['before']:.2f} -> {v['after_by_last_step_py']:.2f}"
@@ -1210,7 +1217,7 @@ def try_text():
         ('ul', ["**In:** a checkpoint of the organisers' `fit_spiral.py` with its umbilicus (control points in voxels of the fitted scan), or the `state.npz` of `fit/fit_scroll.py --cpu`, then without `--umbilicus`; and the pieces of the same scan. The organisers' code is fetched with git, at the commit that all fits here were made with; `--villa FOLDER` takes yours.",
                 f"**Out:** `windings.zip`, every winding as a tifxyz folder with a point every 10 voxels; {numbers_short()}; `shift.npz` and `last_step.json`.",
                 f"**Time:** {LAST_TIME}, for 1,000 slices on four processors with 6 GB of free memory. Nothing is trained. Where more than 0.5 % of the cells would fold or nearly do, they are held open at a quarter of their height{held_text()}; above 5 % nothing is written.",
-                f"**As a change to villa:** [fit/villa](fit/villa) holds the step as one patch file for villa's `spiral-fitting`, for its main of 31 December 2026: a program, `refine_spiral_checkpoint.py`, with a test and a section for the README there. It reads a finished checkpoint and a folder of tifxyz patches and writes an ordinary checkpoint, so villa's other programs can go on with it. It is proposed to villa as [pull request 3247]({VILLA_PR}). A checkpoint holds the shift only at the windings: with it the fit above goes from {v['before']:.1f} to {v['after']:.1f} %, with `fit/last_step.py`, which shifts every point, to {v['after_by_last_step_py']:.1f} %."])])
+                villa_text(True)])])
 
 
 def check_text():
@@ -1362,6 +1369,66 @@ def input_kinds():
     return ['window', 'what the fit gets', 'mean'] + INPUT_KINDS, rows, f"In the two windows the pieces have {' and '.join(str(r['cm2_pieces']) for r in I)} cm2 of papyrus, the traces {' and '.join(format(r['cm2_traces'], ',') for r in I)}. The traces went in as narrow strips of sheet, 1.2 mm wide, laid along each fibre; near-copies of the hidden fibres were left out. Pieces less traces, in the mean of the three kinds: {and_(['{:.1f} points ({}{:.1f} to {:.1f})'.format(r['pieces_minus_traces'][0], '' if i else 'before rounding; 5 to 95 %: ', *r['pieces_minus_traces'][1:]) for i, r in enumerate(I)])}. Every figure measured on Scroll 1: docs/inputs.json."
 
 
+# The README says in short what DETAILS.md has in full. What stood in the README before stands in DETAILS.md word for word, in the parts that here() writes
+
+
+def here(t):
+    """A text of the README as it stands in DETAILS.md: its links and pictures as seen from the folder docs"""
+    t = re.sub(r'\[docs/DETAILS\.md\]\(docs/DETAILS\.md(#[^)]*)\)', r'[here](\1)', t).replace('](docs/DETAILS.md#', '](#').replace('](docs/', '](').replace('](fit/', '](../fit/'); return t.replace('is in ' + MORE, 'is below').replace(MORE, 'below')
+
+
+def more(words, title): return f'[{words}]({MORE}{anchor(title)})'
+
+
+def longer_first():
+    """The README's line under its first table: of the windows in that table the longer fit that is highest after the last step, where it is above every figure of its own row"""
+    best = {}
+    for w in longer():
+        for x in (w.get('strips_fit'), w.get('both_fit')):
+            if x and x['after'] > best.get((w['scroll'], w['slices']), 0): best[w['scroll'], w['slices']] = x['after']
+    row = {(w['scroll'], w['slices']): max(x['after'] for x in (w.get('strips_fit'), w.get('both_fit')) if x) for w in top_windows()}; L = sorted(((v, *k) for k, v in best.items() if k in row and round(v, 1) > round(row[k], 1)), reverse=True)
+    if not L: return ''
+    said = [f"{s} {'(slices ' if i == 0 else '('}{z}) {'has ' if i == 0 else ''}{v:.1f}" for i, (v, s, z) in enumerate(L)]
+    return f"**The best longer fits of these windows end higher:** after the last step {and_(said)} % of the hidden sheet area on one winding; {more('how long, and what else differs', SECTIONS_TITLE)}."
+
+
+def sentence(t, start): L = [s for s in re.split(r'(?<=[.]) (?=[A-Z])', t) if s.startswith(start)]; assert len(L) == 1, (start, len(L)); return L[0]
+
+
+def strips_first():
+    """The README's part on fibre strips and the last step"""
+    n, k = len([w for w in sections()['windows'] if w['wave'] != 5]), len(longer()); last = max((w['both_fit']['after'], w) for w in strip_windows() if w.get('both_fit'))[1]; two = len([s for s in strips_alone() if s['gain'] < 0]); assert not two
+    return [('p', strips_given().replace('where the table says so', f"where {more('the table', STRIPS_TITLE)} says so")), ('p', f"The last step, `fit/last_step.py`, takes the end state of a fit and the pieces, and solves for one smooth shift of the windings that brings each piece closer to a single winding. Nothing is trained, and it never reads the test sheets."), ('p', adds_text()), ('p', pieces_beside_strips()),
+            ('p', f"In docs/DETAILS.md: {more('every window before and after the step, with its ranges', STRIPS_TITLE)}; {more('how the windows were chosen, what had been asked for beforehand, where the gain comes from, and the two windows in which one single shift gives more', LAST_TITLE)}; {more(f'{low(n)} more sections and {low(k)} longer fits', SECTIONS_TITLE)}; {more('which winding each piece gets', NUMBERS_TITLE)}.")]
+
+
+def prize_first():
+    """The README's part on the bare fits: what is compared, the chart, the sums and one place in cross-section"""
+    return [('h2', PRIZE_TITLE), ('p', prize_text('readme')[0].split(' Every window whose two fits')[0]), ('img', 'docs/gain.svg', GAIN_ALT), ('p', f"{whole_text('line')[0]} Whole test sheets, and the places where the sheets lie closest together: [the table of claims]({anchor(CLAIMS_TITLE)}). {more('The table of all windows, with ranges and test sheets', PRIZE_MORE)}."), ('img', 'docs/cross_1447.jpg', CROSS_ALT), ('p', cross_text()), ('p', f"Unrolled windings, one a scroll: {more('docs/DETAILS.md', WINDINGS_TITLE)}.")]
+
+
+def edges_first():
+    E = read('edges.json'); T = E[3]; edge_text('readme'); return f"**Cleaner pieces for less area:** `python packs/to_tifxyz.py ... --from-edge 3` leaves out the points near an edge of a piece, where mistakes are more frequent. {100 * T['off_1_2mm']:.1f} % of the pairs 1-2 mm apart are then off instead of {100 * E[0]['off_1_2mm']:.1f} %, and {T['cm2'] / E[0]['cm2'] * 100:.0f} % of the area is left ({more('how, and every step', EDGE_MORE)}). Every fit and every other figure here is of the packs as they are."
+
+
+def scroll1_first():
+    """The README's part on Scroll 1: the table of what the fit got, and the last step in two sentences"""
+    F = read('last_step_scroll1.json')['fits']; words = step1(True)[-1][1]; assert each_kind_rises()
+    return [('table', *marks_table()), ('p', f"In the place of the traces the pieces give {marks_gain()} more in the mean of the three. {more('Every kind by itself, for all fits, and the ranges', KINDS_MORE)}."),
+            ('p', f"**The last step** gives the {low(len(F))} finished fits of this scroll that it was tried on {span1([r['last_step']['gain'][0] for r in F], '+')} points. {sentence(words, 'In the two fits with the traces alone')} {more('Every fit, the controls, and the limits that were set beforehand and not met', SCROLL1_TITLE)}.")]
+
+
+def outside_first():
+    """The README's part on the scrolls outside the prize list"""
+    O = read('others.json'); by = {}; L = [l['half']['gain'] for l in read('lines.json')] + [read('fibres.json')[0]['all']['half']['gain']]
+    for r in O: by.setdefault(r['scroll'], []).append(r)
+    lev = lambda V: f'{V[0]:.1f}' if len(V) == 1 else f'{min(V):.0f} to {max(V):.0f}'; each = [f"{lev([r['without'] for r in v])} -> {lev([r['with'] for r in v])} on {n}" + (f" ({low(len(v))} windows)" if len(v) > 1 else '') + (f" ({v[0]['cm2']:.1f} cm2 of test sheets)" if len(v) == 1 and v[0]['cm2'] < 10 else '') for n, v in by.items()]; new = [n[7:] for n, v in by.items() if v[0]['test_sheets'] == 'larger']
+    return f"**Outside the prize list** the share (%) rises too, in every window there whose two fits have finished: {and_(each)}. On the organisers' own hand-traced lines and fibres, which no fit of mine was given, it rises by {span1(L)} points. The test sheets of {and_(new)} were read in places chosen as clear, so these do not compare with the prize scrolls. {more('Every window', OUTSIDE_MORE)}."
+
+
+PRIZE_MORE, EDGE_MORE, KINDS_MORE, OUTSIDE_MORE, NUMBERS_TITLE = 'The table of prize scrolls: how to read it', 'Fewer mistakes for less area: points away from an edge', 'Scroll 1 by the three kinds of hidden points', 'Three scrolls outside the prize list', 'A number for each piece'
+
+
 def put(name, parts):
     """Writes the parts between their marks into a file; every mark of the file must be there once"""
     p = os.path.join(HERE, name)
@@ -1424,14 +1491,16 @@ def main():
     # README.md
     E = edge_text('readme'); title, words, first = windings('readme')
     put('../README.md', dict(
-        top=written(top('readme')), files='\n\n'.join(files_text('readme')), frames=frames_text(True), strips=written([('h2', STRIPS_SHORT_TITLE)] + strips_short() + finer_text(True)),
-        prize='\n\n'.join([f'## {PRIZE_TITLE}', *prize_text('readme'), f'![{GAIN_ALT}](docs/gain.svg)', markdown(PRIZE_HEAD, P), *(x.format(where=MORE) for x in whole_text('line')), pressed_text(), f'### {title}', words, pictures(first, 'docs/')]),
-        six=f'![{SIX_ALT}](docs/six_scrolls.jpg)\n\n{six_text("readme")}\n\n{sizes_text(True)}', average=average_text(True), conditions=conditions_text(True) + '\n\n' + place_text(True), patches=patches_text(True), edges=f'### {EDGE_TITLE}\n\n{E[0]}\n\n{E[1]}',
-        figure=written([('h2', FIGURE_TITLE)] + [('p', x) for x in figure_text('readme')]), tryit=try_text(), check6=check_text(), inputs=written(inputs_short() + step1(True)), outside=others_short(), claims=f'### {CLAIMS_TITLE}\n\n{markdown(CLAIMS_HEAD, claims())}\n\n{CLAIMS_TEXT}'))
-    # docs/DETAILS.md
+        top=written(top('readme')), files='\n\n'.join(files_text('readme')), strips=written([('h2', STRIPS_SHORT_TITLE)] + strips_first()),
+        prize=written(prize_first()),
+        six=f'![{SIX_ALT}](docs/six_scrolls.jpg)\n\n{six_text("readme")}', average=average_text(True), conditions=conditions_text(True) + '\n\n' + place_text(True), patches=patches_text(True), edges=edges_first(),
+        figure=written([('h2', FIGURE_TITLE)] + [('p', x) for x in figure_text('readme')]), tryit=try_text(), inputs=written(scroll1_first()), outside=outside_first(), claims=f'### {CLAIMS_TITLE}\n\n{markdown(CLAIMS_HEAD, claims())}\n\n{CLAIMS_TEXT}'))
+    # docs/DETAILS.md, with what stood in the README before
+    bare = '\n\n'.join([*prize_text('readme'), markdown(PRIZE_HEAD, P), *(x.format(where='the next table') for x in whole_text('line')), pressed_text()]); one = f'### {title}\n\n{words}\n\n' + pictures(first, 'docs/'); both = written([('h3', 'Fit and last step in one table')] + strips_short()[1:3] + [('p', cover_text())] + strips_short()[4:5])
+    brief = [x for x in sections_short() if x[1].startswith('**PHerc.')] + sections_short()[:1] + [x for x in sections_short() if x[1].startswith('**Longer')]; now = step1(True)
     title, words, rest = windings('details'); X = others('details'); K = input_kinds(); K_ = model_text()
-    put('DETAILS.md', dict(gallery=gallery(), prize='\n\n'.join(['**Whole test sheets.** ' + whole_text('details'), markdown(WHOLE_HEAD, whole_rows()), pressed_text(True), markdown(PRESSED_HEAD, pressed_rows())] + prize_text('details') + [markdown(AGAIN_HEAD, again_rows()), again_text()] + ([f'### {X[0]}', markdown(*X[1:3]), X[3]] if X else []) + [f'### {MODEL_TITLE}', markdown(MODEL_HEAD, K_[0]), *K_[1]]), windings='\n\n'.join([words, pictures(rest), pair_part(lambda t, f: f'[{t}]({f})'), '### In cross-section', cross_details()]), results=markdown(RESULT_HEAD, result_rows()), first=f'{markdown(*K[:2])}\n\n{K[2]}', step1=written(step1()),
-                           rolls=markdown(ROLL_HEAD, roll_rows()), average=average_text(), patches=patches_text(), conditions=conditions_text() + '\n\n' + place_text() + '\n\n' + reach_text() + '\n\n' + sizes_text(), recuts=markdown(RECUT_HEAD, recut_rows()), files='\n\n'.join(files_text('details')), frames=frames_text(), carried=f'{new_text()}\n\n{markdown(NEW_HEAD, new_rows())}', columns=columns_text(), edges=markdown(EDGE_HEAD, edge_rows()) + '\n\n' + edge_text('details')[1], strips=written(strips_text('details') + finer_text()), fr20=written(fr20_text())))
+    put('DETAILS.md', dict(bare=here(bare), strips2=here(both), brief=here(written(brief)), villa=here(written([('h3', "The step as a change to villa"), ('p', villa_text())])), one=here(one), kinds=here(written(inputs_short())), check6=check_text(), gallery=gallery(), prize='\n\n'.join(['**Whole test sheets.** ' + whole_text('details'), markdown(WHOLE_HEAD, whole_rows()), pressed_text(True), markdown(PRESSED_HEAD, pressed_rows())] + prize_text('details') + [markdown(AGAIN_HEAD, again_rows()), again_text()] + ([f'### {X[0]}', here(others_short()), markdown(*X[1:3]), X[3]] if X else []) + [f'### {MODEL_TITLE}', markdown(MODEL_HEAD, K_[0]), *K_[1]]), windings='\n\n'.join([words, pictures(rest), pair_part(lambda t, f: f'[{t}]({f})'), '### In cross-section', cross_details()]), results=markdown(RESULT_HEAD, result_rows()), first=f'{markdown(*K[:2])}\n\n{K[2]}', step1=here(written(step1()[:1] + now[1:] + [('p', counted_text())])) + '\n\n' + written(step1()[1:]),
+                           rolls=markdown(ROLL_HEAD, roll_rows()), average=average_text(), patches=patches_text(), conditions=conditions_text() + '\n\n' + place_text() + '\n\n' + here(conditions_text(True)) + '\n\n' + reach_text() + '\n\n' + here(sizes_text(True)) + '\n\n' + sizes_text(), recuts=markdown(RECUT_HEAD, recut_rows()), files='\n\n'.join(files_text('details')), frames=here(frames_text(True)) + '\n\n' + frames_text(), carried=f'{new_text()}\n\n{markdown(NEW_HEAD, new_rows())}', columns=columns_text(), edges=here(f'{E[0]}\n\n{E[1]}') + '\n\n' + markdown(EDGE_HEAD, edge_rows()) + '\n\n' + edge_text('details')[1], strips=written(strips_text('details') + finer_text()), fr20=written(fr20_text())))
     # docs/index.html
     X = others('page'); E = edge_text('page'); title, words, all_ = windings('page'); para = lambda L: '\n'.join(f'<p>{rich(p)}</p>' for p in L); plain = lambda t: f'<p>{html.escape(t)}</p>'; away = lambda t, f: f'<a href="{f}">{t}</a>'
     with open(os.path.join(HERE, 'page.html'), encoding='utf-8') as f: page = f.read()
