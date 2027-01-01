@@ -1,0 +1,278 @@
+{
+ "what": "How far, across the papyrus, the pieces lie from public test sheets, in voxels, + = further from the scroll's centre; one figure a piece (packs/place.py). Only distances under limit_voxels count: half of start_spacing_voxels, the spacing of windings that the fit of this window starts from, and at most 7.",
+ "windows": [
+  {
+   "scroll": "PHerc. 0125",
+   "slices": "4,500-5,500",
+   "sheets_set": "older",
+   "start_spacing_voxels": 12.7,
+   "centre_yx": [
+    3906.0,
+    4303.3
+   ],
+   "limit_voxels": 6.35,
+   "pieces": 363,
+   "test_sheets": 98,
+   "places": 129622,
+   "median": -0.09,
+   "quarters": [
+    -0.9,
+    0.78
+   ],
+   "within_1_voxel": 54.8,
+   "within_2_voxels": 78.0
+  },
+  {
+   "scroll": "PHerc. 0191",
+   "slices": "6,500-7,500",
+   "sheets_set": "older",
+   "start_spacing_voxels": 12.8,
+   "centre_yx": [
+    4221.6,
+    5505.8
+   ],
+   "limit_voxels": 6.4,
+   "pieces": 150,
+   "test_sheets": 29,
+   "places": 50459,
+   "median": -0.15,
+   "quarters": [
+    -0.73,
+    0.64
+   ],
+   "within_1_voxel": 64.0,
+   "within_2_voxels": 82.0
+  },
+  {
+   "scroll": "PHerc. 0211",
+   "slices": "4,500-5,500",
+   "sheets_set": "older",
+   "start_spacing_voxels": 11.8,
+   "centre_yx": [
+    3978.1,
+    3511.9
+   ],
+   "limit_voxels": 5.9,
+   "pieces": 157,
+   "test_sheets": 33,
+   "places": 60699,
+   "median": 0.06,
+   "quarters": [
+    -0.54,
+    0.74
+   ],
+   "within_1_voxel": 66.9,
+   "within_2_voxels": 84.7
+  },
+  {
+   "scroll": "PHerc. 0257",
+   "slices": "10,500-11,500",
+   "sheets_set": "older",
+   "start_spacing_voxels": 13.7,
+   "centre_yx": [
+    3764.1,
+    3930.7
+   ],
+   "limit_voxels": 6.85,
+   "pieces": 14,
+   "test_sheets": 7,
+   "places": 4940,
+   "median": -0.14,
+   "quarters": [
+    -0.69,
+    0.74
+   ],
+   "within_1_voxel": 57.1,
+   "within_2_voxels": 85.7
+  },
+  {
+   "scroll": "PHerc. 0332",
+   "slices": "3,500-4,500",
+   "sheets_set": "larger",
+   "start_spacing_voxels": 19.4,
+   "centre_yx": [
+    2141.0,
+    2049.8
+   ],
+   "limit_voxels": 7.0,
+   "pieces": 114,
+   "test_sheets": 50,
+   "places": 45955,
+   "median": -0.34,
+   "quarters": [
+    -0.9,
+    0.2
+   ],
+   "within_1_voxel": 69.3,
+   "within_2_voxels": 84.2
+  },
+  {
+   "scroll": "PHerc. 0358",
+   "slices": "3,500-4,500",
+   "sheets_set": "older",
+   "start_spacing_voxels": 11.2,
+   "centre_yx": [
+    4222.0,
+    3463.0
+   ],
+   "limit_voxels": 5.6,
+   "pieces": 192,
+   "test_sheets": 59,
+   "places": 104164,
+   "median": -0.22,
+   "quarters": [
+    -0.75,
+    0.37
+   ],
+   "within_1_voxel": 69.8,
+   "within_2_voxels": 90.6
+  },
+  {
+   "scroll": "PHerc. 0800",
+   "slices": "11,000-12,500",
+   "sheets_set": "older",
+   "start_spacing_voxels": 16.7,
+   "centre_yx": [
+    5289.5,
+    4196.4
+   ],
+   "limit_voxels": 7.0,
+   "pieces": 2946,
+   "test_sheets": 854,
+   "places": 1362202,
+   "median": -0.14,
+   "quarters": [
+    -0.77,
+    0.52
+   ],
+   "within_1_voxel": 66.7,
+   "within_2_voxels": 85.1
+  },
+  {
+   "scroll": "PHerc. 0813",
+   "slices": "6,000-7,000",
+   "sheets_set": "older",
+   "start_spacing_voxels": 11.8,
+   "centre_yx": [
+    5791.8,
+    4845.2
+   ],
+   "limit_voxels": 5.9,
+   "pieces": 389,
+   "test_sheets": 117,
+   "places": 116190,
+   "median": -0.21,
+   "quarters": [
+    -1.16,
+    0.57
+   ],
+   "within_1_voxel": 55.3,
+   "within_2_voxels": 81.2
+  },
+  {
+   "scroll": "PHerc. 0826",
+   "slices": "3,000-4,000",
+   "sheets_set": "older",
+   "start_spacing_voxels": 13.3,
+   "centre_yx": [
+    3618.8,
+    5167.2
+   ],
+   "limit_voxels": 6.65,
+   "pieces": 360,
+   "test_sheets": 100,
+   "places": 116158,
+   "median": -0.06,
+   "quarters": [
+    -0.85,
+    0.77
+   ],
+   "within_1_voxel": 60.8,
+   "within_2_voxels": 83.3
+  },
+  {
+   "scroll": "PHerc. 1203",
+   "slices": "4,500-5,500",
+   "sheets_set": "older",
+   "start_spacing_voxels": 12.8,
+   "centre_yx": [
+    3286.1,
+    3504.3
+   ],
+   "limit_voxels": 6.4,
+   "pieces": 341,
+   "test_sheets": 89,
+   "places": 117052,
+   "median": -0.03,
+   "quarters": [
+    -0.86,
+    0.97
+   ],
+   "within_1_voxel": 54.3,
+   "within_2_voxels": 78.9
+  },
+  {
+   "scroll": "PHerc. 1218",
+   "slices": "9,500-10,500",
+   "sheets_set": "older",
+   "start_spacing_voxels": 14.1,
+   "centre_yx": [
+    4021.0,
+    4047.0
+   ],
+   "limit_voxels": 7.0,
+   "pieces": 273,
+   "test_sheets": 85,
+   "places": 84482,
+   "median": 0.05,
+   "quarters": [
+    -0.73,
+    0.81
+   ],
+   "within_1_voxel": 58.2,
+   "within_2_voxels": 79.5
+  },
+  {
+   "scroll": "PHerc. 1447",
+   "slices": "5,000-7,000",
+   "sheets_set": "older",
+   "start_spacing_voxels": 16.4,
+   "centre_yx": [
+    4374.2,
+    3643.5
+   ],
+   "limit_voxels": 7.0,
+   "pieces": 1629,
+   "test_sheets": 477,
+   "places": 827409,
+   "median": 0.03,
+   "quarters": [
+    -0.55,
+    0.6
+   ],
+   "within_1_voxel": 70.4,
+   "within_2_voxels": 86.9
+  },
+  {
+   "scroll": "PHerc. 1545",
+   "slices": "8,500-9,500",
+   "sheets_set": "older",
+   "start_spacing_voxels": 11.0,
+   "centre_yx": [
+    3151.8,
+    3254.7
+   ],
+   "limit_voxels": 5.5,
+   "pieces": 375,
+   "test_sheets": 106,
+   "places": 101104,
+   "median": -0.1,
+   "quarters": [
+    -0.66,
+    0.49
+   ],
+   "within_1_voxel": 68.8,
+   "within_2_voxels": 87.2
+  }
+ ]
+}

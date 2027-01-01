@@ -3,9 +3,7 @@
  "chosen_by": "one window of 1,000 slices a scroll, chosen beforehand: of the scroll's windows in docs/prize.json and of the pairs then running, the one with the largest area of public test sheets. PHerc. 0800 has only a window of 1,500 slices in docs/prize.json, which would not have ended in time; for it 9,500-10,500, the next by area",
  "sums_weighted_by": "cm2 of the test sheets",
  "asked": 9,
- "missing": [
-  "PHerc0358 3,500 both"
- ],
+ "missing": [],
  "windows": [
   {
    "scroll": "PHerc. 1203",
@@ -201,7 +199,21 @@
     69.0
    ],
    "strips_steps": 6000,
-   "together": null,
+   "together": 69.383,
+   "together_range": [
+    51.6,
+    74.4
+   ],
+   "together_steps": 6000,
+   "together_minus_strips": 4.151,
+   "together_minus_strips_range": [
+    -0.3,
+    5.4
+   ],
+   "pieces_given": 7749,
+   "pieces_cm2": 355.2,
+   "strips_given": 53557,
+   "strips_cm2": 1839.6,
    "strips_fit": {
     "before": 65.232,
     "after": 71.2,
@@ -217,7 +229,21 @@
     ],
     "folded_pct": 0.004
    },
-   "both_fit": null
+   "both_fit": {
+    "before": 69.383,
+    "after": 76.17,
+    "gain": 6.78,
+    "gain_range": [
+     5.9,
+     9.9
+    ],
+    "turned_pieces_gain": -1.32,
+    "pieces_followed": [
+     73.7,
+     80.52
+    ],
+    "folded_pct": 0.002
+   }
   },
   {
    "scroll": "PHerc. 0125",
@@ -522,19 +548,19 @@
  ],
  "pieces_beside_strips": {
   "these": {
-   "windows": 4,
-   "gain": 2.985,
+   "windows": 5,
+   "gain": 3.209,
    "range": [
-    -0.63,
-    6.14
+    0.23,
+    5.71
    ]
   },
   "all": {
-   "windows": 8,
-   "gain": 2.986,
+   "windows": 9,
+   "gain": 3.094,
    "range": [
-    1.38,
-    4.6
+    1.57,
+    4.63
    ]
   }
  },

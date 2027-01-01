@@ -143,6 +143,38 @@
    "sheets": 24
   },
   {
+   "scroll": "PHerc. 1218",
+   "slices": "11,000-12,500",
+   "fit": "strips and pieces",
+   "pieces": 4559,
+   "with_a_number": 2296,
+   "area_pct": 50.8,
+   "wrong_pct": 1.84,
+   "range": [
+    0.33,
+    4.22
+   ],
+   "by_chance_pct": 80.8,
+   "pairs": 8850938,
+   "sheets": 60
+  },
+  {
+   "scroll": "PHerc. 0813",
+   "slices": "6,000-7,000",
+   "fit": "strips and pieces",
+   "pieces": 5998,
+   "with_a_number": 814,
+   "area_pct": 12.2,
+   "wrong_pct": 1.33,
+   "range": [
+    0.04,
+    5.14
+   ],
+   "by_chance_pct": 72.6,
+   "pairs": 3665729,
+   "sheets": 28
+  },
+  {
    "scroll": "PHerc. 1203",
    "slices": "12,000-13,000",
    "fit": "strips and pieces",
@@ -284,6 +316,22 @@
    "sheets": 37
   },
   {
+   "scroll": "PHerc. 0800",
+   "slices": "11,000-12,000",
+   "fit": "strips and pieces",
+   "pieces": 10034,
+   "with_a_number": 4010,
+   "area_pct": 40.2,
+   "wrong_pct": 0.55,
+   "range": [
+    0.19,
+    1.08
+   ],
+   "by_chance_pct": 81.5,
+   "pairs": 139181983,
+   "sheets": 418
+  },
+  {
    "scroll": "PHerc. 0813",
    "slices": "10,500-11,500",
    "fit": "strips and pieces",
@@ -298,6 +346,22 @@
    "by_chance_pct": 85.0,
    "pairs": 5730088,
    "sheets": 36
+  },
+  {
+   "scroll": "PHerc. 0800",
+   "slices": "10,000-11,000",
+   "fit": "strips and pieces",
+   "pieces": 9607,
+   "with_a_number": 3064,
+   "area_pct": 30.3,
+   "wrong_pct": 0.29,
+   "range": [
+    0.11,
+    0.62
+   ],
+   "by_chance_pct": 82.5,
+   "pairs": 47182939,
+   "sheets": 192
   },
   {
    "scroll": "PHerc. 1545",
@@ -316,6 +380,22 @@
    "sheets": 46
   },
   {
+   "scroll": "PHerc. 0800",
+   "slices": "10,500-11,500",
+   "fit": "strips and pieces",
+   "pieces": 9850,
+   "with_a_number": 3090,
+   "area_pct": 30.5,
+   "wrong_pct": 1.36,
+   "range": [
+    0.18,
+    3.21
+   ],
+   "by_chance_pct": 78.8,
+   "pairs": 61979112,
+   "sheets": 206
+  },
+  {
    "scroll": "PHerc. 1203",
    "slices": "6,500-7,500",
    "fit": "strips and pieces",
@@ -330,6 +410,22 @@
    "by_chance_pct": 81.3,
    "pairs": 7258252,
    "sheets": 44
+  },
+  {
+   "scroll": "PHerc. 1545",
+   "slices": "9,000-10,000",
+   "fit": "strips and pieces",
+   "pieces": 2886,
+   "with_a_number": 1247,
+   "area_pct": 42.7,
+   "wrong_pct": 0.77,
+   "range": [
+    0.06,
+    2.04
+   ],
+   "by_chance_pct": 77.8,
+   "pairs": 7566669,
+   "sheets": 33
   }
  ]
 }
