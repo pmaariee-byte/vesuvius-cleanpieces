@@ -662,6 +662,7 @@
    "last_step_gain": 8.18,
    "finer_gain": 9.8,
    "turned_pieces_gain": -5.76,
+   "second_pass_kept": true,
    "after_the_finer_pass": 82.15
   },
   {
@@ -673,6 +674,7 @@
    "last_step_gain": 7.68,
    "finer_gain": 11.91,
    "turned_pieces_gain": -0.63,
+   "second_pass_kept": true,
    "after_the_finer_pass": 77.35
   },
   {
@@ -684,6 +686,7 @@
    "last_step_gain": 5.57,
    "finer_gain": 6.7,
    "turned_pieces_gain": 0.28,
+   "second_pass_kept": false,
    "after_the_finer_pass": 75.85
   },
   {
@@ -695,6 +698,7 @@
    "last_step_gain": 6.96,
    "finer_gain": 8.49,
    "turned_pieces_gain": 1.32,
+   "second_pass_kept": true,
    "after_the_finer_pass": 76.22
   },
   {
@@ -706,6 +710,7 @@
    "last_step_gain": 7.57,
    "finer_gain": 9.8,
    "turned_pieces_gain": -3.03,
+   "second_pass_kept": true,
    "after_the_finer_pass": 71.29
   },
   {
@@ -717,6 +722,7 @@
    "last_step_gain": 7.14,
    "finer_gain": 8.35,
    "turned_pieces_gain": -3.27,
+   "second_pass_kept": true,
    "after_the_finer_pass": 67.97
   }
  ],
@@ -732,7 +738,36 @@
    "beyond_the_last_step": 1.06,
    "turned_pieces_gain": -4.87,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 82.21
+  },
+  {
+   "line": 9160,
+   "scroll": "PHerc. 0813",
+   "slices": "4,500-5,500",
+   "fit": "strips and pieces",
+   "before": 58.89,
+   "last_step_gain": 3.74,
+   "finer_gain": 4.0,
+   "beyond_the_last_step": 0.26,
+   "turned_pieces_gain": -4.27,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "after_the_finer_pass": 62.89
+  },
+  {
+   "line": 9170,
+   "scroll": "PHerc. 1203",
+   "slices": "12,000-13,000",
+   "fit": "strips and pieces",
+   "before": 79.3,
+   "last_step_gain": 2.68,
+   "finer_gain": 3.16,
+   "beyond_the_last_step": 0.48,
+   "turned_pieces_gain": -2.5,
+   "folded_pct": 0.0,
+   "second_pass_kept": false,
+   "after_the_finer_pass": 82.46
   },
   {
    "line": 9611,
@@ -745,6 +780,7 @@
    "beyond_the_last_step": 0.94,
    "turned_pieces_gain": -0.71,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 51.03
   },
   {
@@ -758,6 +794,7 @@
    "beyond_the_last_step": 2.87,
    "turned_pieces_gain": -1.48,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 76.62
   },
   {
@@ -771,6 +808,7 @@
    "beyond_the_last_step": 1.0,
    "turned_pieces_gain": -1.53,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 71.55
   },
   {
@@ -784,6 +822,7 @@
    "beyond_the_last_step": 2.47,
    "turned_pieces_gain": -4.29,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 77.39
   },
   {
@@ -797,6 +836,7 @@
    "beyond_the_last_step": 1.92,
    "turned_pieces_gain": -3.47,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 75.82
   },
   {
@@ -810,6 +850,7 @@
    "beyond_the_last_step": 1.05,
    "turned_pieces_gain": -0.66,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 72.67
   },
   {
@@ -823,6 +864,7 @@
    "beyond_the_last_step": 2.36,
    "turned_pieces_gain": -4.99,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 78.37
   },
   {
@@ -836,6 +878,7 @@
    "beyond_the_last_step": 1.07,
    "turned_pieces_gain": -0.59,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 69.09
   },
   {
@@ -849,6 +892,7 @@
    "beyond_the_last_step": 0.24,
    "turned_pieces_gain": -0.3,
    "folded_pct": 0.0,
+   "second_pass_kept": false,
    "after_the_finer_pass": 32.06
   },
   {
@@ -861,7 +905,8 @@
    "finer_gain": 4.59,
    "beyond_the_last_step": 0.52,
    "turned_pieces_gain": -3.64,
-   "folded_pct": 0.0
+   "folded_pct": 0.0,
+   "second_pass_kept": false
   },
   {
    "line": 9635,
@@ -873,7 +918,8 @@
    "finer_gain": 8.97,
    "beyond_the_last_step": 2.96,
    "turned_pieces_gain": -1.06,
-   "folded_pct": 0.0
+   "folded_pct": 0.0,
+   "second_pass_kept": true
   },
   {
    "line": 9636,
@@ -886,6 +932,7 @@
    "beyond_the_last_step": 1.21,
    "turned_pieces_gain": -0.08,
    "folded_pct": 0.0,
+   "second_pass_kept": false,
    "after_the_finer_pass": 56.39
   },
   {
@@ -899,6 +946,7 @@
    "beyond_the_last_step": 3.26,
    "turned_pieces_gain": -5.02,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 83.56
   },
   {
@@ -912,6 +960,7 @@
    "beyond_the_last_step": 2.06,
    "turned_pieces_gain": -1.97,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 78.36
   },
   {
@@ -925,6 +974,7 @@
    "beyond_the_last_step": 1.01,
    "turned_pieces_gain": -7.13,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 83.39
   },
   {
@@ -937,7 +987,8 @@
    "finer_gain": 11.22,
    "beyond_the_last_step": 2.67,
    "turned_pieces_gain": -0.24,
-   "folded_pct": 0.0
+   "folded_pct": 0.0,
+   "second_pass_kept": true
   },
   {
    "line": 9657,
@@ -950,6 +1001,7 @@
    "beyond_the_last_step": 0.37,
    "turned_pieces_gain": 0.25,
    "folded_pct": 0.0,
+   "second_pass_kept": false,
    "after_the_finer_pass": 45.4
   },
   {
@@ -963,6 +1015,7 @@
    "beyond_the_last_step": 1.83,
    "turned_pieces_gain": -1.57,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 82.01
   },
   {
@@ -976,6 +1029,7 @@
    "beyond_the_last_step": 2.28,
    "turned_pieces_gain": -1.35,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 76.98
   },
   {
@@ -989,6 +1043,7 @@
    "beyond_the_last_step": -0.17,
    "turned_pieces_gain": -2.11,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 74.04
   },
   {
@@ -1002,6 +1057,7 @@
    "beyond_the_last_step": 0.58,
    "turned_pieces_gain": -2.86,
    "folded_pct": 0.0,
+   "second_pass_kept": false,
    "after_the_finer_pass": 52.74
   },
   {
@@ -1015,6 +1071,7 @@
    "beyond_the_last_step": 0.88,
    "turned_pieces_gain": -6.12,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 78.16
   },
   {
@@ -1028,6 +1085,7 @@
    "beyond_the_last_step": 0.73,
    "turned_pieces_gain": -4.52,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 78.86
   },
   {
@@ -1041,6 +1099,7 @@
    "beyond_the_last_step": 2.68,
    "turned_pieces_gain": 0.01,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 75.87
   },
   {
@@ -1054,6 +1113,7 @@
    "beyond_the_last_step": 1.09,
    "turned_pieces_gain": -0.52,
    "folded_pct": 0.0,
+   "second_pass_kept": false,
    "after_the_finer_pass": 77.04
   },
   {
@@ -1067,6 +1127,7 @@
    "beyond_the_last_step": 0.85,
    "turned_pieces_gain": -1.98,
    "folded_pct": 0.0,
+   "second_pass_kept": false,
    "after_the_finer_pass": 83.07
   },
   {
@@ -1080,6 +1141,7 @@
    "beyond_the_last_step": 1.01,
    "turned_pieces_gain": -5.58,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 81.99
   },
   {
@@ -1093,7 +1155,22 @@
    "beyond_the_last_step": 0.11,
    "turned_pieces_gain": -3.06,
    "folded_pct": 0.0,
+   "second_pass_kept": false,
    "after_the_finer_pass": 61.89
+  },
+  {
+   "line": 9854,
+   "scroll": "PHerc. 0800",
+   "slices": "11,000-12,000",
+   "fit": "strips and pieces",
+   "before": 76.99,
+   "last_step_gain": 6.89,
+   "finer_gain": 8.48,
+   "beyond_the_last_step": 1.59,
+   "turned_pieces_gain": -12.08,
+   "folded_pct": 0.0,
+   "second_pass_kept": true,
+   "after_the_finer_pass": 85.48
   },
   {
    "line": 9910,
@@ -1106,6 +1183,7 @@
    "beyond_the_last_step": 1.32,
    "turned_pieces_gain": -5.41,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 80.52
   },
   {
@@ -1119,6 +1197,7 @@
    "beyond_the_last_step": 1.03,
    "turned_pieces_gain": -4.57,
    "folded_pct": 0.0,
+   "second_pass_kept": true,
    "after_the_finer_pass": 84.93
   },
   {
@@ -1132,6 +1211,7 @@
    "beyond_the_last_step": 0.76,
    "turned_pieces_gain": -2.29,
    "folded_pct": 0.0,
+   "second_pass_kept": false,
    "after_the_finer_pass": 82.31
   },
   {
@@ -1145,6 +1225,7 @@
    "beyond_the_last_step": 0.96,
    "turned_pieces_gain": -2.71,
    "folded_pct": 0.0,
+   "second_pass_kept": false,
    "after_the_finer_pass": 81.83
   },
   {
@@ -1158,6 +1239,7 @@
    "beyond_the_last_step": 0.77,
    "turned_pieces_gain": -2.08,
    "folded_pct": 0.0,
+   "second_pass_kept": false,
    "after_the_finer_pass": 82.91
   },
   {
@@ -1171,6 +1253,7 @@
    "beyond_the_last_step": 0.38,
    "turned_pieces_gain": -2.57,
    "folded_pct": 0.0,
+   "second_pass_kept": false,
    "after_the_finer_pass": 54.91
   }
  ]
