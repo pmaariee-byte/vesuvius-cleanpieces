@@ -18,7 +18,7 @@ A checkpoint of the organisers' `fit_spiral.py` also works, with `--umbilicus um
 
 **A finer second pass:** `--finer` lets every piece take the winding nearest to it after the first pass and solves again on half the steps of angle and height; a pass that does not help a held-out fifth of the pieces is left out. How it was chosen and what it gave: [docs/DETAILS.md](../docs/DETAILS.md#the-last-step-with-a-finer-second-pass).
 **In villa:** the same step as one patch file for villa's own `spiral-fitting`, with a real example: [villa](villa).
-**Measured:** on twenty fits with public fibre strips and no pieces on eleven scrolls +1.0 to +11.4 points of hidden sheet area on one winding (docs/DETAILS.md, "The last step"). A fit that had the pieces alone follows them closely already: +0.4 and +1.3; with the organisers' winding model +0.4 and +0.5.
+**Measured:** on twenty-one finished fits with public fibre strips and no pieces, on eleven scrolls, +1.0 to +11.4 points of hidden sheet area on one winding (docs/DETAILS.md, "The last step"). A fit that had the pieces alone follows them closely already: +0.4 and +1.3; with the organisers' winding model +0.4 and +0.5.
 
 **On the organisers' own fit of PHerc. 0332 (FR20)**, with their hand-traced lines read before and after (`--lines`). Fetch their two files yourself, their terms hold (https://dl.ash2txt.org/LICENSE.txt); the first is 2.27 GB:
 
